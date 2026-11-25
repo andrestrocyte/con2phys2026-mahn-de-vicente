@@ -10,6 +10,27 @@ We asked what the field recordings and spikes tell us about three brain areas ac
 
 The vertical lines mark trial events. The colored traces show the local field in each area. Each tick below them is a spike from a simultaneously recorded unit. Open any notebook to inspect another mouse.
 
+## Watch how we measured it
+
+Start with Q12. On the left, three 200 ms windows move through one recorded trial. On the right, each curve gives decoding performance at that position across the same 9,840 trials. The whiskers mark pointwise 95% intervals across mice.
+
+```mermaid
+flowchart LR
+    A["Same trials and cells"] --> B["Count spikes in 200 ms"]
+    B --> C["Decode C on held-out trials"]
+    C --> D["Plot recall at this position"]
+    D --> E["Move the window"]
+    E --> B
+```
+
+![Sliding 200 ms windows through one trial with cohort decoding curves](docs/movies/q12-segments.gif)
+
+[Browse all seven animated walkthroughs](docs/walkthroughs.md) · [Download the Q12 video](docs/movies/q12-segments.mp4)
+
+For pause and single-frame controls, open `docs/movies/player.html` from your local copy. The player also covers firing rates, broadband power, waveform width, dimensionality and voltage patterns.
+
+## Browse by question
+
 | Notebook | Joint choice | Confidence / 10 |
 |---|---|---:|
 | [Q1 · Whole-session firing rate](notebooks/q01.ipynb) | Area 2 | 8 |
@@ -32,7 +53,9 @@ The vertical lines mark trial events. The colored traces show the local field in
 
 We slid a 200 ms window across outcome using the same 9,840 trials. Each point marks the center of a window. The leftmost window ends at outcome and the rightmost begins there. The windows between them contain spikes from both sides.
 
-![Balanced recall across outcome](docs/figures/questions/q12_outcome_rolling.png)
+![Window crossing outcome in 25 ms steps](docs/movies/q12-outcome.gif)
+
+[Static figure with uncertainty band](docs/figures/questions/q12_outcome_rolling.png)
 
 ## Repository guide
 

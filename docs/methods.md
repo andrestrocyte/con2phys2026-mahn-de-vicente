@@ -74,3 +74,9 @@ The 54 excerpts contain six seconds of nine LFP contacts at 500 Hz, simultaneous
 - [Question definitions](../data/questions.json) connect the joint answer, confidence, formula and analysis scripts. The official form has space for one estimate per row. It uses within-mouse decoding for Q11 and Q12 and the first named measurement for the other questions.
 - [Local and SLURM analyses](../authors/adv/README.md) and [QC and question scripts](../authors/mm/README.md) contain the original implementations, environments and results. Original response documents in those folders are historical records. The [joint form](questionnaire.pdf) is the working questionnaire.
 - [Input fingerprints and settings](../data/q12_rolling_provenance.json) document the rolling analysis. [Source fingerprints](../provenance) identify the original pipelines.
+
+## Rebuild the data walkthroughs
+
+Run `python analysis/movies.py` with FFmpeg (including the libx264 encoder) on the path. To render just the outcome-aligned example, run `python analysis/movies.py q12-outcome`. The script produces GIFs and MP4s at two measurement positions per second. Playback speed is for reading the panels. Each axis gives the actual time, frequency or cutoff.
+
+Q1, Q12 and Q15 read the recorded mouse 1 excerpts. Q2, Q7 and Q13 use the saved mouse 1 intermediate plot arrays under `authors/adv/output/jupyter-notebook/rigorous/figures`. The Q12 cohort curves read the saved rolling-decoder summary. The excerpt animations illustrate individual calculation steps. For example, the Q2 bars integrate the saved released-contact spectrum of one mouse. The questionnaire table summarizes the separately quality-screened contacts across mice. [Walkthroughs](walkthroughs.md) · [Rendering code](../analysis/movies.py)

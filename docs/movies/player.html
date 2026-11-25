@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Con2Phys · Data walkthroughs</title>
+<style>
+* { box-sizing: border-box }
+body { margin: auto; max-width: 1040px; padding: clamp(14px,4vw,42px); color:#25292d; font: 16px/1.5 Helvetica,Arial,sans-serif }
+header { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; border-bottom:1px solid #ccd0d4; padding-bottom:12px }
+h1 { margin:0; font-size:clamp(21px,4vw,30px) }
+select,button { color:inherit; background:white; padding:8px 12px; border:1px solid #a0a7ae; border-radius:5px; font:inherit }
+video { display:block; width:100%; margin:18px 0; background:#fff }
+.controls { display:flex; align-items:center; gap:12px; flex-wrap:wrap }
+input { flex:1; min-width:100px; accent-color:#3c5882 }
+button:disabled { opacity:.45 }
+#caption { max-width:75ch }
+</style>
+<header><h1>Data walkthroughs</h1><label>Question <select id="clip">
+<option value="q12-segments">Q12 · Through each segment</option>
+<option value="q12-outcome">Q12 · Across outcome</option>
+<option value="q01-rate">Q1 · Spike count to rate</option>
+<option value="q02-power">Q2 · Broadband power</option>
+<option value="q07-width">Q7 · Waveform width</option>
+<option value="q13-dimensions">Q13 · Population dimensions</option>
+<option value="q15-patterns">Q15 · Voltage patterns</option>
+</select></label></header>
+<video id="video" controls playsinline preload="auto" aria-label="Recorded data walkthrough"></video>
+<div class="controls">
+<button id="previous">Previous frame</button>
+<input type="range" id="frame" value="0" min="0" max="0" step="1" aria-label="Frame">
+<button id="next">Next frame</button>
+<output id="position" for="frame"></output>
+</div>
+<p id="caption"></p>
+<script>
+const clip = document.querySelector('#clip'), video = document.querySelector('#video'),
+      frame = document.querySelector('#frame'), position = document.querySelector('#position'),
+      previous = document.querySelector('#previous'), next = document.querySelector('#next');
+const captions = {
+  'q12-segments':'Left: one recorded trial. Unit rows are grouped by area. The three shaded windows sit before stimulus, between stimulus and outcome, and after outcome. Right: recall across the same 18 mice at each position. Whiskers are pointwise 95% mouse intervals.',
+  'q12-outcome':'Zero is outcome. At the first frame the window ends at outcome. At the last frame it starts there. Every other frame contains activity on both sides. Whiskers are pointwise 95% mouse intervals.',
+  'q01-rate':'The shaded interval grows from the start of a six-second excerpt. Each vertical tick is a recorded spike. The rate can fall as time passes without a spike.',
+  'q02-power':'The cursor is a frequency cutoff. Follow the matching area colors from the spectra into the bars. The spectrum is on a logarithmic axis. Power is summed in linear units.',
+  'q07-width':'Time zero marks the spike trough. The gray band extends to the cutoff for the following peak. The right panel counts all classifiable units in each area of this mouse.',
+  'q13-dimensions':'Each heatmap column contains the spike counts for seven cells in one eligible 100 ms bin. The curves use all eligible bins. Read the fraction of total variance captured at the selected rank.',
+  'q15-patterns':'The five dots are 4 ms apart. Rank 1 is the lowest voltage in this window. A different ordering contributes a different pattern to the entropy calculation.'
+};
+function update(index) {
+  frame.value = index;
+  position.value = (index+1)+' / '+(Number(frame.max)+1);
+  previous.disabled = !video.readyState || index===0;
+  next.disabled = !video.readyState || index>=Number(frame.max);
+}
+function seek(index) {
+  video.pause();
+  const i = Math.max(0,Math.min(Number(frame.max),index));
+  video.currentTime=(i+.25)/2;
+  update(i);
+}
+function loadClip() {
+  video.pause();
+  video.src=clip.value+'.mp4';
+  frame.max=0;
+  update(0);
+  document.querySelector('#caption').textContent=captions[clip.value];
+}
+video.addEventListener('loadedmetadata',()=>{frame.max=Math.round(video.duration*2)-1; update(0)});
+video.addEventListener('timeupdate',()=>update(Math.min(Number(frame.max),Math.floor(video.currentTime*2))));
+clip.addEventListener('change',loadClip);
+frame.addEventListener('input',()=>seek(Number(frame.value)));
+previous.addEventListener('click',()=>seek(Number(frame.value)-1));
+next.addEventListener('click',()=>seek(Number(frame.value)+1));
+if (Object.hasOwn(captions,location.hash.slice(1))) clip.value=location.hash.slice(1);
+loadClip();
+</script>
+</html>

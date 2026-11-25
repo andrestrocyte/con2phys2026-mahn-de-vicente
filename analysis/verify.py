@@ -68,7 +68,7 @@ def verify():
     for line in (ROOT/'provenance/adv.sha256').read_text().splitlines():
         sha,path=line.split('  ',1)
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==sha,path
-    for path in [ROOT/'README.md',ROOT/'ANSWERS.md',ROOT/'docs/methods.md']:
+    for path in [ROOT/'README.md',ROOT/'ANSWERS.md',ROOT/'docs/methods.md',ROOT/'docs/walkthroughs.md']:
         for url in re.findall(r'\]\(([^)]+)\)',path.read_text()):
             if not url.startswith(('https://','http://')):
                 assert (path.parent/url).exists(),url

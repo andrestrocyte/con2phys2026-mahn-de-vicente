@@ -34,6 +34,18 @@ def notebook(item):
         C('cohort_plot(item)\nplt.show()\ndisplay(estimates(item).round(4).reset_index(drop=True))'),
         M('## Decide what the difference supports\n\n'+item['check']+'\n\n| Method and interval | Paired difference or resampled contrast | Interval | Units |\n|---|---|---|---|\n'+'\n'.join(item['contrasts'])),
     ]
+    movies = {
+        1: [('q01-rate','Count spikes over an expanding interval')],
+        2: [('q02-power','Sum the included frequency bins')],
+        7: [('q07-width','Move the waveform cutoff')],
+        12: [('q12-segments','Slide the window through each segment'),
+             ('q12-outcome','Move the window across outcome')],
+        13: [('q13-dimensions','Add population dimensions in order')],
+        15: [('q15-patterns','Follow five voltage samples')],
+    }
+    for name,title in movies.get(q,[]):
+        cells.append(M(f'### {title}\n\n![{title}](../docs/movies/{name}.gif)\n\n'
+                       f'[Video](../docs/movies/{name}.mp4) · [Walkthrough guide](../docs/walkthroughs.md)'))
     if q==12:
         cells += [M('### Move the window across the trial\n\nIn the left panel the same 9,840 trials support every position. The 200 ms window starts at the beginning of each segment at 0% and ends at the final event at 100%. On the right we move in 50 ms steps. Later points require longer segments, so progressively fewer trials qualify. Shading shows pointwise 95% mouse intervals.'),
                   C("display(Image(filename=str(root/'docs/figures/questions/q12_rolling.png'), width=830))"),
