@@ -53,7 +53,9 @@ def verify():
             assert widgets[4+i*3]['/V']==f'{v[0]:.4g}'
             assert widgets[5+i*3]['/V']==f'{v[1]:.4g} to {v[2]:.4g}'
         assert all(w['/V'] for w in widgets[4:])
-    expected={chr(96+x['q'])+str(x['confidence']) for x in QUESTIONS}
+        assert x['detail'] in '\n'.join(c.source for c in doc.cells),q
+    expected={chr(96+x['q'])+str(10*i+x[key]) for x in QUESTIONS
+              for i,key in enumerate(('confidence','experience','consensus'))}
     checked=set()
     for page in pdf.pages[15:]:
         for ref in page['/Annots']:
@@ -68,8 +70,9 @@ def verify():
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==sha,path
     for path in [ROOT/'README.md',ROOT/'ANSWERS.md',ROOT/'docs/methods.md']:
         for url in re.findall(r'\]\(([^)]+)\)',path.read_text()):
-            assert (path.parent/url).exists(),url
-    print('Verified 15 forms, 15 confidence marks, 15 executed notebooks and both sets of numerical estimates.')
+            if not url.startswith(('https://','http://')):
+                assert (path.parent/url).exists(),url
+    print('Verified 15 forms, 45 questionnaire ratings, 15 executed notebooks and both sets of numerical estimates.')
 
 
 if __name__=='__main__':

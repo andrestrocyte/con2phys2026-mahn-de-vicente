@@ -25,7 +25,7 @@ def notebook(item):
     links = ' · '.join('['+m['name']+'](../'+m['script']+')' for m in item['methods'])
     cells = [
         M(f"# Q{q} · {item['title']}\n\n{item['question']}\n\n**Our answer · {item['answer']}**\n\n{item['reason']}"),
-        M('## From the recording to the measurement\n\n'+steps+'\n\n'+item['guide']+'\n\n'+equations),
+        M('## From the recording to the measurement\n\n'+steps+'\n\n'+item['detail']+'\n\n'+item['guide']+'\n\n'+equations),
         M('## Inspect one trial\n\nWe show six seconds around stimulus delivery. Vertical lines mark trial events. The bottom panel shows spikes from the units recorded at the same time. Change the mouse (1–18) or excerpt (0–2) to inspect another trial.'),
         C(SETUP+f"\nitem = QUESTIONS[{q-1}]\nraw_trial(mouse=1, window=1)\nplt.show()"),
         M('## Follow the measurement\n\n'+item['caption']),
@@ -47,8 +47,13 @@ def sheet():
            '[Completed questionnaire](docs/questionnaire.pdf) · [How we ran the analyses](docs/methods.md)','']
     for x in QUESTIONS:
         q=x['q']
-        lines.extend([f"## Q{q} · {x['title']}",'',x['question'],'',f"**{x['answer']} · confidence {x['confidence']}/10**",'',x['reason'],'',x['check'],'',
+        lines.extend([f"## Q{q} · {x['title']}",'',x['question'],'',f"**{x['answer']} · confidence {x['confidence']}/10**",'',x['reason'],'',x['detail'],'',x['check'],'',
                       f"[Recording, equations and estimates](notebooks/q{q:02d}.ipynb)",''])
+    lines.extend(['## Questionnaire ratings', '', 'All ratings use the form’s 1–10 scale. Expected consensus is our prediction of how often other teams would choose the same answer.', '',
+                  '| Question | Confidence | Prior experience | Expected consensus |','|---|---:|---:|---:|'])
+    for x in QUESTIONS:
+        lines.append(f"| Q{x['q']} · {x['title']} | {x['confidence']} | {x['experience']} | {x['consensus']} |")
+    lines.append('')
     (ROOT/'ANSWERS.md').write_text('\n'.join(lines))
 
 if __name__ == '__main__':

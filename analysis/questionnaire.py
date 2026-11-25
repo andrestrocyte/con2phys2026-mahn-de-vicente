@@ -66,14 +66,16 @@ def main():
             mean,lo,hi=(float(row[source+' '+k]) for k in ['mean','low','high'])
             values.extend([f'{mean:.4g}',f'{lo:.4g} to {hi:.4g}',SHORT_UNITS[q-1]])
         name=next(m['name'] for m in x['methods'] if m['source']==source)
-        values.append('\n'.join(textwrap.wrap(plain(x['reason']+' '+x['check']+' The estimates above use '+name.lower()+'.'),96)))
+        paragraphs = [x['reason'], x['detail'], x['check']+' The table uses '+name.lower()+'.']
+        values.append('\n\n'.join('\n'.join(textwrap.wrap(plain(t),104)) for t in paragraphs))
         fields_to_set={}
         for r,value in zip(widgets[4:],values,strict=True):
             w=r.get_object()
             w[N('/DA')]=TextStringObject('/Helv 9 Tf 0 g')
             fields_to_set[w['/T']]=value
         pdf.update_page_form_field_values(page,fields_to_set,auto_regenerate=False)
-    checks={chr(96+x['q'])+str(x['confidence']) for x in questions}
+    checks = {chr(96+x['q']) + str(offset+x[key]) for x in questions
+              for offset,key in [(0,'confidence'),(10,'experience'),(20,'consensus')]}
     for page in pdf.pages[15:]:
         for r in page['/Annots']:
             w=r.get_object()

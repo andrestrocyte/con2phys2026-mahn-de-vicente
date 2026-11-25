@@ -27,7 +27,7 @@
       }
     ],
     "reason": "We counted spikes over the entire recording, including quiet minutes. After removing duplicates and poorly isolated units, mean rates were 8.22, 5.48 and 7.35 Hz in Areas 1, 2 and 3. We chose this screen because counting one cell twice would give it extra weight.",
-    "check": "Area 2 also had the lowest mean across all released units. Requiring a unit to fire in at least 90% of minutes raised its Area 2 mean to 6.32 Hz and made the separation uncertain. That rule favors cells that fire more consistently.",
+    "check": "Requiring a unit to fire in at least 90% of minutes raised its Area 2 mean to 6.32 Hz and made the separation uncertain. That rule favors cells that fire more consistently.",
     "equations": [
       "r_u=\\frac{N_u}{T},\\qquad \\bar r_{ma}=\\frac{1}{U_{ma}}\\sum_{u=1}^{U_{ma}}r_u"
     ],
@@ -44,7 +44,10 @@
     "form_source": "MM",
     "guide": "For each unit we divide its spike count by recording time in seconds. We average the resulting rates within each mouse and area, then give each mouse equal weight.",
     "rating_reason": "Both unit sets pick Area 2. The stringent presence filter weakens the separation.",
-    "caption": "Follow the minute-by-minute rates and then the cumulative distribution. The median is the rate at which that curve reaches one half."
+    "caption": "Follow the minute-by-minute rates and then the cumulative distribution. The median is the rate at which that curve reaches one half.",
+    "detail": "We kept 1,247 units after screening for contamination and duplicates. For each unit we divided its spike count by the full recording time, averaged within mouse and area, then gave each mouse equal weight. Resampling mice and their units put Area 2 below the next lowest area by 0.47 to 3.35 Hz (95% interval). As a check, we counted every released unit on the field recording’s clock. The means were 7.99, 5.31 and 6.99 Hz. Taking the median cell also put Area 2 lowest.",
+    "experience": 10,
+    "consensus": 9
   },
   {
     "q": 2,
@@ -91,7 +94,10 @@
     "form_source": "MM",
     "guide": "The spectrum describes how much voltage variation lies at each frequency. Adding up its area from 1 to 100 Hz gives power in squared microvolts.",
     "rating_reason": "The lead survives contact screening, rereferencing and line-frequency checks.",
-    "caption": "This plot distinguishes a contact with high total power from a frequency band that contributes that power. The broadband estimate is the area under the spectrum."
+    "caption": "This plot distinguishes a contact with high total power from a frequency band that contributes that power. The broadband estimate is the area under the spectrum.",
+    "detail": "For the table we removed contacts with unusual spectra or poor agreement with their neighbors and suppressed each mouse’s mains peaks. We estimated power in overlapping 2 s windows, took the median spectrum across windows and summed its power from 1 to 100 Hz. To see how much those choices mattered, we used 4 s windows and averaged all released contacts. Power then rose to 58,537 µV² in Area 3, but Area 2 was still well below it at 11,383 µV². We averaged contacts within each mouse before comparing mice.",
+    "experience": 5,
+    "consensus": 9
   },
   {
     "q": 3,
@@ -126,7 +132,10 @@
     "form_source": "MM",
     "guide": "We selected the usable contact with the strongest 110–140 Hz power. A candidate exceeded three standard deviations for at least 15 ms. We required over three times as much power as at 70–90 Hz and an accompanying slow deflection exceeding three standard deviations. We divided accepted events by exposure in minutes.",
     "rating_reason": "Filtering removed much of the usual ripple band, leaving event identity uncertain.",
-    "caption": "The detector summary shows the accepted sharp-wave-associated events. Read the frequency band and event definition alongside the regional rates."
+    "caption": "The detector summary shows the accepted sharp-wave-associated events. Read the frequency band and event definition alongside the regional rates.",
+    "detail": "We first checked the usable bandwidth. At 150–200 Hz, the largest and smallest regional median power densities differed by only a factor of 1.03 and all three spectra had reached a common noise floor. We therefore screened the usable contact with the strongest 110–140 Hz power in each mouse and area. A candidate had to exceed three standard deviations for at least 15 ms, carry over three times as much power as at 70–90 Hz, and coincide with a slow deflection exceeding three standard deviations on the second contact. We counted accepted events per recording minute.",
+    "experience": 3,
+    "consensus": 4
   },
   {
     "q": 4,
@@ -156,7 +165,7 @@
       }
     ],
     "reason": "We counted spikes in 100 ms bins. After removing slow rate changes, the mean signed correlation was 0.026 in Area 1, 0.078 in Area 2 and 0.082 in Area 3. Oppositely signed pairs can cancel in this average.",
-    "check": "We also counted increases and decreases as equally strong relationships and subtracted the value obtained by shifting spike counts within short blocks. Areas 2 and 3 both showed stronger coupling than Area 1 descriptively. We could not separate the two leaders.",
+    "check": "Areas 2 and 3 both showed stronger coupling than Area 1 descriptively. We could not separate the two leaders.",
     "equations": [
       "s_{\\mathrm{signed}}=\\tanh\\!\\left(\\left\\langle\\operatorname{atanh}(r_{ij})\\right\\rangle_{\\mathrm{pairs}}\\right),\\qquad\ns_{\\mathrm{magnitude}}=\\left\\langle |r_{ij}|\\right\\rangle_{\\mathrm{pairs}}-\\left\\langle |r_{ij}^{\\mathrm{shift}}|\\right\\rangle_{\\mathrm{pairs,shifts}}"
     ],
@@ -173,7 +182,10 @@
     "form_source": "MM",
     "guide": "In the signed measure we remove a 10 s moving average, transform each correlation to Fisher z, average and transform back. For magnitude we remove a 5 s block average and compare absolute correlations with those after shifts within the same block.",
     "rating_reason": "The two summaries leave Areas 2 and 3 close.",
-    "caption": "The second spike train in the example is drawn below zero for visibility. The scatterplot uses both cells’ actual counts after local centering."
+    "caption": "The second spike train in the example is drawn below zero for visibility. The scatterplot uses both cells’ actual counts after local centering.",
+    "detail": "The signed analysis asks whether two units tend to fire more, or less, together than their recent rates would predict. We subtracted a 10 s moving mean from each unit and averaged correlations on the Fisher z scale before converting back to r. For a different question, how strongly the cells were related in either direction, we centered counts within 5 s blocks and used the absolute correlation. Shifting counts within each block gave a baseline for the apparent strength that occurs by chance. Above that baseline the means were 0.027, 0.074 and 0.089 in Areas 1, 2 and 3.",
+    "experience": 8,
+    "consensus": 6
   },
   {
     "q": 5,
@@ -220,7 +232,10 @@
     "form_source": "MM",
     "guide": "For each 2 s window we take the imaginary part of the cross-spectrum. The sign tells us which field leads at that frequency. Large imaginary components get more weight. Reversing the order of the two areas gives the same squared index.",
     "rating_reason": "Contact selection and frequency band change the leading pair, and our experience with this measure is limited.",
-    "caption": "The filtered traces in this example can look alike even at zero lag. Follow them to the frequency-resolved lag measure before ranking any pair."
+    "caption": "The filtered traces in this example can look alike even at zero lag. Follow them to the frequency-resolved lag measure before ranking any pair.",
+    "detail": "We cut the fields into 2 s stretches. At each frequency we asked whether the lag kept the same sign across stretches, giving more weight to stretches with a larger out-of-phase component. The squared index has the same value whichever area we name first. For the broadband estimate we scored each clean contact pair before averaging. The depth-based analysis instead averaged nearby contacts into three traces per area and compared the nine cross-area combinations. Ordinary coherence, which also counts simultaneous fluctuations, put 1–2 first.",
+    "experience": 5,
+    "consensus": 5
   },
   {
     "q": 6,
@@ -249,8 +264,8 @@
         "source": "AdV"
       }
     ],
-    "reason": "We used the past field in one area to predict another and compared the two directions in forward and reversed time. The largest mean net score was for 1 → 2, but its contrast with the runner-up included zero.",
-    "check": "We separately predicted spike counts from past activity and task events. We removed source-area history and measured the loss on held-out data. Matching cell counts changed the leading direction. The field and spike analyses do not establish a unique strongest connection.",
+    "reason": "We asked whether knowing one area’s recent activity helps predict another area a moment later. The questionnaire offers three directions. We tested those directions in the local field and in the spikes recorded from the same three areas.",
+    "check": "The field favored 1 → 2 on average, but the 95% interval for its advantage over 3 → 1 ran from −0.020 to +0.207. In the spike analysis the leading direction changed when we matched the number of units across areas. Neither recording gave us a clear strongest direction. These measurements describe prediction. Establishing a causal connection would require additional evidence.",
     "equations": [
       "D_{A\\to B}=(G_{A\\to B}-G_{B\\to A})_{\\mathrm{forward}}-(G_{A\\to B}-G_{B\\to A})_{\\mathrm{reversed}}",
       "g_{A\\to B}=\\frac{1000}{n\\ln 2}\\bigl(\\ell_{\\mathrm{full}}-\\ell_{\\mathrm{without\\ source}}\\bigr)"
@@ -268,7 +283,10 @@
     "form_source": "MM",
     "guide": "The field calculation uses ten components per area. Reversing time tests sensitivity to signal mixing. In the spike model, the full and reduced Poisson predictions both include the target and third-area histories and task events. The difference in held-out log likelihood gives the gain from source history.",
     "rating_reason": "Neither signal gives a stable leading direction, and our experience with directional measures is limited.",
-    "caption": "In the right-hand forecast, compare the full and reduced predictions against the same observed target spikes. A visible improvement in one example still has to recur across mice."
+    "caption": "In the right-hand forecast, compare the full and reduced predictions against the same observed target spikes. A visible improvement in one example still has to recur across mice.",
+    "detail": "For the field analysis we kept ten components per area and used 80 ms of field history. We compared the forward and backward predictive scores, repeated this in reversed time and averaged the net difference over 1–100 Hz. For the spike analysis we counted activity in 40 ms bins and predicted the next count from the target, the source, the third area and task timing. Removing only source history told us what that area added on held-out blocks. Among the three questionnaire directions, the matched spike model gave its highest mean to 3 → 1 (1.68 bits per 1,000 bins).",
+    "experience": 4,
+    "consensus": 5
   },
   {
     "q": 7,
@@ -315,7 +333,10 @@
     "form_source": "MM",
     "guide": "We divide classified fast-spiking units by all eligible, classifiable units in the same mouse and area. The mixture uses two shape features. The width check uses a trough-to-peak cutoff of 0.35 ms and then asks what changes if units must also reach 10 spikes/s.",
     "rating_reason": "Area 3 leads descriptively, but the inference depends on the cell definition.",
-    "caption": "Locate the trough and the positive peak that follows it. In the cumulative plot, the height at the vertical cutoff is the fraction of classifiable cells below that width."
+    "caption": "Locate the trough and the positive peak that follows it. In the cumulative plot, the height at the vertical cutoff is the fraction of classifiable cells below that width.",
+    "detail": "We measured each isolated unit on its best channel. A mixture fitted to trough-to-peak time and trough half-width identified three waveform groups. We counted the shortest group, averaged the resulting percentages across mice, then repeated the count with a simple 0.35 ms cutoff. The cutoff gave 7.8%, 18.8% and 26.0%. We checked firing because narrow units in Area 1 actually fired more slowly than broad units there (median 5.5 versus 7.2 Hz). Waveform width alone is a particularly uncertain label in that area.",
+    "experience": 7,
+    "consensus": 4
   },
   {
     "q": 8,
@@ -362,7 +383,10 @@
     "form_source": "MM",
     "guide": "We use the phase of the filtered local field at each spike time. Two spikes at the same phase contribute +1 to the average cosine. Two spikes half a cycle apart contribute −1. Requiring different blocks asks whether locking persists beyond one burst.",
     "rating_reason": "The ranking survives two different ways of selecting spike pairs and contacts.",
-    "caption": "Find the spike ticks on the theta cycles, then inspect the distribution of phases. A peak in that distribution is the pattern the PPC statistic summarizes."
+    "caption": "Find the spike ticks on the theta cycles, then inspect the distribution of phases. A peak in that distribution is the pattern the PPC statistic summarizes.",
+    "detail": "We filtered the local field at 4–10 Hz, used the Hilbert phase to locate each spike on the cycle and compared pairs of spike phases within a unit. A pair at the same phase contributes +1, and a pair half a cycle apart contributes −1. For the strongest-contact estimate we required at least 50 spikes per unit. In the second analysis we used several contacts so that finding a single channel with unusually strong theta could not determine the ranking. Across contacts, mean phase consistency was 0.042 in Area 3 and about 0.001–0.002 in the other areas.",
+    "experience": 5,
+    "consensus": 8
   },
   {
     "q": 9,
@@ -410,7 +434,10 @@
     "form_source": "MM",
     "guide": "The slope is the change in log power per unit change in log frequency. A less negative value is flatter. For the spike check we sum firing rates separately for broad and narrow units and add 1 Hz to each sum before taking the log ratio.",
     "rating_reason": "The field proxy separates areas while its biological calibration and the spike denominator remain uncertain.",
-    "caption": "This plot puts firing rate against waveform width beside slopes from individual channels. The two panels measure different things in the same area."
+    "caption": "This plot puts firing rate against waveform width beside slopes from individual channels. The two panels measure different things in the same area.",
+    "detail": "We fitted log power against log frequency on each clean contact, leaving out bins near the removed mains peaks, then averaged within each mouse. On the same 16 mice the Area 1 slope exceeded Area 3 by 0.46 over 30–50 Hz and by 0.84 over 30–70 Hz. We also added the firing rates of broad units and narrow units separately and divided the totals after adding 1 Hz to each. If a mouse yielded no narrow unit, the denominator was exactly 1 Hz. This makes it possible to get a large ratio even when inhibitory cells elsewhere in that area are active.",
+    "experience": 5,
+    "consensus": 3
   },
   {
     "q": 10,
@@ -457,7 +484,10 @@
     "form_source": "MM",
     "guide": "We correlate spike counts at different time lags. After one decay time the exponential part has fallen to about 37% of its initial size. One fit compares each cell with simulated activity in the first second of eligible gaps. The other fits a mouse-area average in the last second.",
     "rating_reason": "Cell selection and the decay baseline affect the ranking.",
-    "caption": "In the example raster, each row is a different inter-trial gap aligned to the next trial. The adjacent autocorrelation curve shows which lags actually constrain a fit."
+    "caption": "In the example raster, each row is a different inter-trial gap aligned to the next trial. The adjacent autocorrelation curve shows which lags actually constrain a fit.",
+    "detail": "For the cell-level estimate we used 50 ms spike counts in the first second of long inter-trial gaps. We fitted a simulated decay only to units with a measurable positive correlation at the first lag. That gives a timescale for cells that passed the screen. To include the population more broadly we used the final second of eligible gaps, averaged the correlations within each mouse and area, then fitted a decay. The means were 383, 561 and 227 ms. The methods differ in which cells and part of baseline they sample, as well as in when they average.",
+    "experience": 6,
+    "consensus": 5
   },
   {
     "q": 11,
@@ -505,7 +535,10 @@
     "form_source": "AdV",
     "guide": "Balanced accuracy weights both A labels equally. The within-mouse model concatenates the three segments and scores the probability given to the correct label above its training-set prior. Doubling that probability adds one bit for that trial.",
     "rating_reason": "The two decoding designs put different areas first.",
-    "caption": "Follow the gray trial blocks in this example. The running gain uses only held-out predictions. A positive average can coexist with an uncertain difference between areas."
+    "caption": "Follow the gray trial blocks in this example. The running gain uses only held-out predictions. A positive average can coexist with an uncertain difference between areas.",
+    "detail": "We built the pooled decoder from 100 units per area, chose the best 100 ms window using training trials alone, then scored the two A labels equally on held-out pseudo-trials. Accuracy averaged 92.4% in Area 2 and about 85% in the other areas. For the within-mouse decoder we joined the rates from the three trial segments, held out contiguous trial blocks and scored how much probability the spikes added for the correct label over its frequency in training. This keeps the correlations among cells that were recorded together. The table reports this gain in bits per trial.",
+    "experience": 8,
+    "consensus": 4
   },
   {
     "q": 12,
@@ -552,7 +585,10 @@
     "form_source": "AdV",
     "guide": "Each label contributes its own fraction of correct held-out predictions, and we average those fractions. The pooled model uses C=0 and C=2. The within-mouse model retains each observed label, uses log-transformed rates and separates training and test trial blocks.",
     "rating_reason": "Full segments and onset windows give opposite rankings.",
-    "caption": "The duration plot shows how much spike-counting time each full segment provides. In the confusion matrix each row is a true C label. Balanced recall averages the fraction correctly predicted in each row."
+    "caption": "The duration plot shows how much spike-counting time each full segment provides. In the confusion matrix each row is a true C label. Balanced recall averages the fraction correctly predicted in each row.",
+    "detail": "The pooled decoder combined 150 units and used C=0 and C=2, with each label contributing equally. Its first-window accuracies were 57.2%, 69.5% and 83.5% in trial order. The within-mouse decoder kept each mouse’s recorded population and observed labels, trained on separate trial blocks and scored each label equally. With complete segments its recalls were 47.1%, 68.1% and 61.0%. To isolate the effect of window placement we then kept the same units, trials, labels and folds and moved only the 200 ms counting window.",
+    "experience": 8,
+    "consensus": 3
   },
   {
     "q": 13,
@@ -599,7 +635,10 @@
     "form_source": "MM",
     "guide": "The eigenvalues measure how much variation lies along each direction of the unit correlation matrix. Ten equal eigenvalues give ten effective dimensions. Concentrating all variation along one direction gives one.",
     "rating_reason": "Both standardized measurements support Area 1.",
-    "caption": "The heatmap shows the underlying count matrix. A steep eigenvalue curve concentrates variability into a few directions. A flatter curve raises the participation ratio."
+    "caption": "The heatmap shows the underlying count matrix. A steep eigenvalue curve concentrates variability into a few directions. A flatter curve raises the participation ratio.",
+    "detail": "For the trial-level estimate we repeatedly drew ten cells from each eligible area, standardized their rates and measured how the variation was distributed across the directions of their correlation matrix. Ten equally variable directions would give ten dimensions. In a second analysis each observation was a 100 ms count bin, so changes within a trial could also contribute. We matched cell numbers within each mouse and obtained 13.7, 11.6 and 10.1 dimensions. The absolute values depend on how many cells enter and what counts as an observation. We compared the ordering across methods.",
+    "experience": 9,
+    "consensus": 9
   },
   {
     "q": 14,
@@ -629,7 +668,7 @@
       }
     ],
     "reason": "We grouped units whose spike counts varied together. After accounting for the grouping expected in simulated correlation graphs, Area 2 had the lowest mean excess modularity, close to Area 3. Their difference was uncertain.",
-    "check": "Using only positive connections gave the lowest mean in Area 1. Removing slow rate fluctuations moved the lowest mean to Area 2. The graph definition affects the ordering, and neither analysis separated a lowest area.",
+    "check": "The positive-weight graph put Area 1 lowest. After removing slow fluctuations, Area 2 was lowest. Finding structure in one graph is easier than establishing that one area consistently has less of it than the others. We could not establish that ordering here.",
     "equations": [
       "Q=\\frac{1}{2W}\\sum_{ij}\\left(w_{ij}-\\gamma\\frac{k_i k_j}{2W}\\right)\\mathbf{1}\\{c_i=c_j\\}",
       "\\Delta Q^*=Q^*_{\\mathrm{observed}}-\\langle Q^*_{\\mathrm{null}}\\rangle"
@@ -647,7 +686,10 @@
     "form_source": "MM",
     "guide": "In a weighted graph we ask whether units assigned to the same group share more connection weight than expected from their connection strengths. For the signed graph we also subtract the mean optimized score obtained in simulated networks.",
     "rating_reason": "The two graph definitions give different lowest means.",
-    "caption": "The bright blocks in the sorted matrix show cells with similar firing. Because the rows were ordered using the fitted communities, the blocks need a null model or a held-out test."
+    "caption": "The bright blocks in the sorted matrix show cells with similar firing. Because the rows were ordered using the fitted communities, the blocks need a null model or a held-out test.",
+    "detail": "For the signed network we removed each cell’s 10 s moving average, correlated 100 ms spike counts and searched for groups with strong internal connections. Even random networks can appear modular after this search. We therefore ran the same search on 20 simulated correlation matrices with the same size, mean and variance, and subtracted their average score. In the positive-weight analysis we retained only positive connections and checked whether the groups reappeared in held-out blocks. That analysis gave mean modularities of 0.122, 0.150 and 0.185. The signed and positive scores have different baselines.",
+    "experience": 6,
+    "consensus": 4
   },
   {
     "q": 15,
@@ -695,6 +737,9 @@
     "form_source": "MM",
     "guide": "We threshold the field amplitude envelope at its median and count distinct phrases along the resulting binary sequence, normalized by a shuffle. For ordinal entropy we rank five voltage samples spaced 4 ms apart and count how evenly their possible orderings occur.",
     "rating_reason": "The two field measures agree. Some of the difference follows from spectral content.",
-    "caption": "The five marked samples form one ordering. The calculation repeats this throughout task segments and across channels. Increasing the spacing changes which voltage fluctuations can affect the ranks."
+    "caption": "The five marked samples form one ordering. The calculation repeats this throughout task segments and across channels. Increasing the spacing changes which voltage fluctuations can affect the ranks.",
+    "detail": "For trials up to 3 s long we turned each channel’s amplitude envelope into a sequence of above- and below-median values. We counted new phrases across ten sampled channels and divided by the count after shuffling the symbols. For an independent description of local voltage patterns, we took five samples 4 ms apart and recorded their order from lowest to highest. Repeated use of the same order gives low entropy. The normalized entropies were 0.900, 0.825 and 0.836 in Areas 1, 2 and 3. Both measurements therefore place Area 1 first despite counting different features.",
+    "experience": 5,
+    "consensus": 7
   }
 ]
