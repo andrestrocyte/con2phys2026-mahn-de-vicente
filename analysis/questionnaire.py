@@ -65,8 +65,12 @@ def main():
         for row in [r for r in estimates if int(r['q'])==q]:
             mean,lo,hi=(float(row[source+' '+k]) for k in ['mean','low','high'])
             values.extend([f'{mean:.4g}',f'{lo:.4g} to {hi:.4g}',SHORT_UNITS[q-1]])
-        name=next(m['name'] for m in x['methods'] if m['source']==source)
-        paragraphs = [x['reason'], x['detail'], x['check']+' The table uses '+name.lower()+'.']
+        paragraphs = [x['reason'], x['detail'], x['check']]
+        table_notes = {4: 'The table reports signed correlations.', 6: 'The table reports the net directional field scores.',
+                       10: 'The table reports the single-cell estimates.', 11: 'The table gives within-mouse gains in bits per trial.',
+                       12: 'The table gives mean recall for the complete segments.', 14: 'The table gives the signed scores after subtraction of the simulated baseline.'}
+        if q in table_notes:
+            paragraphs[-1] += ' '+table_notes[q]
         values.append('\n\n'.join('\n'.join(textwrap.wrap(plain(t),104)) for t in paragraphs))
         fields_to_set={}
         for r,value in zip(widgets[4:],values,strict=True):

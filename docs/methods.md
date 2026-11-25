@@ -2,6 +2,28 @@
 
 We used extracellular field recordings, spike timestamps, unit-average waveforms and trial events from 18 mice. Area numbers and task variables follow the release. A mouse may contribute to some comparisons and fail the quality or trial requirements for others. The notebook for each question identifies the signal, the calculation, the comparison and its main limitation.
 
+## Which recordings entered each measurement?
+
+The filters below belong to the original screened-unit and clean-field analyses. Where an answer also gives a value for all released units, grouped contacts or a within-mouse decoder, we kept the sampling rule used for that value. Only comparisons explicitly described as matched use the same observations throughout.
+
+**Spikes.** We used intervals shorter than 1.5 ms to estimate contamination and kept units with a Hill estimate of 0.10 or less. Presence is the fraction of one-minute bins containing at least one spike. The usual minimum was 90%. We removed likely duplicates using near-coincident spikes in the cross-correlogram and retained the larger unit of a duplicate group. The saved quality table identifies each unit. [Unit screen](../authors/mm/notebooks/q00_unit_quality.py) · [Selection function](../authors/mm/src/con2phys/quality.py) · [Unit decisions](../authors/mm/results/unit_quality.csv)
+
+**Local field.** We compared each contact’s spectrum with its neighbors and measured how well their voltages correlated. A robust z-score above 5 for spectral deviation or below −5 for neighbor correlation flagged a contact. Pervasive poor agreement excluded all of mouse 2 and Area 1 of mouse 13. We applied a zero-phase notch (Q = 30) at the peaks detected for that mouse, typically 50/100 or 60/120 Hz. The screen also inspected high-amplitude epochs. The shared cleaning function selects channels and applies notches. [Contact screen](../authors/mm/notebooks/q00_lfp_quality.py) · [Cleaning function](../authors/mm/src/con2phys/lfp_clean.py) · [Contact decisions](../authors/mm/results/lfp_channel_qc.csv) · [Detected mains peaks](../authors/mm/results/lfp_line_noise.csv)
+
+| Question | Where we used those filters |
+|---|---|
+| Q1 | Full-session rate uses the contamination and duplicate screens. We deliberately kept intermittent units. The 90% presence rule is a sensitivity check. |
+| Q2, Q3 | Broadband power and the sharp-wave detector use the clean field. For Q3, the second contact and narrowband threshold determine which bursts count. |
+| Q4, Q5 | Signed spike correlations use screened units. The same pair calculations feed the inter-area spike check in Q5. Q5’s broadband lag index uses the clean field. |
+| Q6 | Field prediction uses the clean field. The paired spike model has its own cell-count matching and held-out time blocks. |
+| Q7 | The waveform mixture uses screened units with classifiable, non-inverted waveforms. The direct comparison of classifiers further restricts both to shared units. |
+| Q8 | The strongest-theta measurement uses both screens and requires at least 50 spikes in a unit. |
+| Q9 | The 30–50 Hz spectral fit uses clean contacts and excludes frequency bins within 2 Hz of a notch. The theta-envelope check also requires a DFA exponent above 0.6. |
+| Q10 | The cell-level fit further requires at least 1 Hz and a positive first-lag correlation exceeding the shuffle threshold (z > 1.96). |
+| Q11, Q12 | The pooled decoders draw screened units. Trial windows must fit inside the trial (Q11) or the corresponding segment (Q12). The within-mouse decoders have their own trial and population selection. |
+| Q13, Q14 | The ten-cell trial-rate analysis and signed modularity analysis require at least ten eligible units per mouse and area. The implementations draw from the shared unit-quality list. |
+| Q15 | Envelope complexity uses clean contacts and segments up to 3 s long, taking all available contacts when fewer than ten remain. The separate spike check requires ten screened units and draws from the spike recordings. |
+
 ## What the answer means
 
 We chose the measurement that most directly addresses the question. When two measurements ask about different signals, we report both on their own scales. A field-based result can support a choice even when the spike check is inconclusive. Measures that encode different questions can also give opposite rankings. In Q12 the form asks about trial segments, so the table reports full segments and the text gives the fixed-duration result. In Q3 we chose the detector that requires the sharp wave specified in the question. In Q9 the choice explicitly depends on a spectral proxy for relative excitation.
