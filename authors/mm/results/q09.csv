@@ -1,0 +1,4 @@
+area,mean,ci_low,ci_high,n_mice,n_obs,units
+1,-0.9249114082321579,-1.0307169064091537,-0.8136274692754624,16,373,aperiodic slope 30-50 Hz (log-log; flatter = more excitation)
+2,-1.604129284790256,-1.713824128640541,-1.4918612748013764,17,492,aperiodic slope 30-50 Hz (log-log; flatter = more excitation)
+3,-1.3911721805585526,-1.4730326266446385,-1.3082858706943965,17,674,aperiodic slope 30-50 Hz (log-log; flatter = more excitation)

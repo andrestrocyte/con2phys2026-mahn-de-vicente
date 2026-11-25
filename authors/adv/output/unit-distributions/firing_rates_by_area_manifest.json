@@ -1,0 +1,18 @@
+{
+  "figure": "firing_rates_by_area",
+  "caption": "Left, empirical cumulative distributions of all released units. Right, one mean per mouse and area, paired within mouse; black diamonds show the Q1 equal-mouse averages. No additional quality filter. Log x axis on the left; all rates are positive.",
+  "style_source_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "style_overrides": "Helvetica Neue, black text, existing area palette; figure width 6.75 inches",
+  "plot_script_sha256": "dc0065bb83c5a545a1836b964ab883ce70ad8ef140e318a3fbb483c546b1c045",
+  "source_data": {
+    "unit_firing_rates.csv": "f0bfca26f2da7e7d6f2eb797bb5d2951af0cc264995ce6a7a48054d9b9f35fde",
+    "mouse_area_summary.csv": "1a66d5cc3e2fe28abd45172fd2c8f1feb5ff1b8dd03eb7c953185e40c5546c8a"
+  },
+  "outputs": {
+    "firing_rates_by_area.png": "607512f196942473bca1bf1e8d257bce5fdc3271fcab6a6c95ceed9b55529763",
+    "firing_rates_by_area.svg": "f0e4c966c6285914b515ea1244d2e84b35e5f846a04e099b1cf95d7b5a7ed7f4",
+    "firing_rates_by_area.pdf": "fe70853c378b77dcbe80969f46c89fbe8c1760c964657766cfd07ac357f42d72"
+  },
+  "unit_inclusion": "all released units",
+  "extra_qc_filter": false
+}

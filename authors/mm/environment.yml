@@ -1,0 +1,28 @@
+# Packages we chose directly. Exact versions of every dependency: environment.lock.yml
+# Create:  conda env create -f environment.yml
+# Update after adding packages: conda env update -n con2phys -f environment.yml
+name: con2phys
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5
+  - scipy=1.18
+  - pandas=3.1
+  - matplotlib=3.11
+  - seaborn=0.13
+  - scikit-learn=1.9
+  - jupyterlab=4.6
+  - ipykernel
+  - tqdm
+  - statsmodels=0.15      # mixed models (all Qs)
+  - mne-base=1.13         # LFP tools without the GUI extras
+  - mne-connectivity=0.9  # Q5 coherence/wPLI, Q6 Granger
+  - antropy=0.2           # Q15 complexity
+  - networkx=3.7          # Q14 modularity (Louvain)
+  - pypdf=7.0             # Phase 5: fill questionnaire form
+  - pytest
+  - pip
+  - pip:
+      - specparam==2.0.0rc7  # Q9 aperiodic exponent; not on conda-forge
+      - git+https://github.com/roxana-zeraati/abcTau.git  # Q10 timescales; not on PyPI

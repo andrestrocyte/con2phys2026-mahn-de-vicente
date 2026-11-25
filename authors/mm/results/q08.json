@@ -1,0 +1,84 @@
+{
+  "question": 8,
+  "answer": 3,
+  "top": 3,
+  "runner_up": 2,
+  "diff_ci_top_vs_runner_up": [
+    0.038681111679807624,
+    0.0806396248776884
+  ],
+  "p_top_ranked_first": 1.0,
+  "units": "PPC (dimensionless)",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 0.00037525533423101,
+      "ci_low": 0.00016127064304525477,
+      "ci_high": 0.0008981717451673003
+    },
+    {
+      "area": 2.0,
+      "mean": 0.0005410709813190405,
+      "ci_low": 0.00032754176261157967,
+      "ci_high": 0.0008175645178858994
+    },
+    {
+      "area": 3.0,
+      "mean": 0.05760046621242968,
+      "ci_low": 0.039245212026255624,
+      "ci_high": 0.08120010555280693
+    }
+  ],
+  "method": "Per mouse and area, reference LFP = channel with the highest 4\u201310 Hz Welch power. 4\u201310 Hz zero-phase FIR band-pass (3 cycles of 4 Hz) + Hilbert phase over the whole recording; phase at each spike; pairwise phase consistency (PPC, Vinck et al. 2010, unbiased by spike count) per unit with >= 50 spikes. Mean of mouse means, hierarchical bootstrap 95% CI (mice, units). LFP after a quality screen: channels whose spectrum deviates from their probe neighbours or that correlate poorly with them were removed (robust z beyond 5), mouse 2 (all areas) and area 1 of mouse 13 were excluded (poor neighbour correlation throughout), and each mouse's own mains peaks (50/100 Hz or 60/120 Hz) were removed with a zero-phase notch (Q = 30).",
+  "checks": {
+    "units_excluded_lt50_spikes": 0,
+    "pct_units_ppc_gt_0.005": {
+      "1": 1.0,
+      "2": 1.4,
+      "3": 86.6
+    },
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": -0.00017,
+        "ci_low": -0.00057,
+        "ci_high": 0.00044,
+        "p_boot": 0.461
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": -0.0572,
+        "ci_low": -0.08073,
+        "ci_high": -0.03894,
+        "p_boot": 0.0
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -0.05704,
+        "ci_low": -0.08064,
+        "ci_high": -0.03868,
+        "p_boot": 0.0
+      }
+    ],
+    "lmm": {
+      "contrast": "3 - 2",
+      "estimate": 0.05578234382830561,
+      "ci": [
+        0.04167745847472057,
+        0.06988722918189065
+      ],
+      "p": 9.094701633990591e-15,
+      "answer": 3,
+      "group_means": {
+        "2": 0.0005355031690663482,
+        "1": 0.00036306900296625695,
+        "3": 0.05631784699737196
+      },
+      "nested_mouse_x_group": true,
+      "converged": true
+    }
+  }
+}

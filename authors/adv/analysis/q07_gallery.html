@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Q7 · Waveform width and putative cell classes</title>
+<style>
+  *{box-sizing:border-box}body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;background:#fff;max-width:1100px;margin:55px auto;padding:0 26px;line-height:1.55}header{border-top:2px solid #111;padding-top:24px}h1{font-size:39px;font-weight:500;line-height:1.14;max-width:850px;margin:18px 0}h2{font-size:23px;font-weight:500;margin:0 0 14px}h3{font-size:17px;font-weight:500;margin:0 0 9px}p{max-width:900px}small{letter-spacing:.08em}a{color:#000;text-underline-offset:3px}section,figure{margin:48px 0 0;border-top:1px solid #ccc;padding-top:24px}figure img{display:block;width:100%;height:auto}figcaption{font-size:14px;max-width:1000px}.controls{display:flex;gap:22px;flex-wrap:wrap;align-items:end;margin:16px 0}.controls label{display:flex;flex-direction:column;gap:7px;min-width:145px}.controls select,.controls button{font:inherit;color:#000;background:#fff;border:1px solid #aaa;border-radius:3px;padding:7px 11px}.controls button{cursor:pointer}.cut-control{flex:1;min-width:220px}input[type=range]{width:100%;accent-color:#222}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:9px 18px 9px 0;border-bottom:1px solid #ddd;font-weight:400}th{font-weight:500}.readout{font-variant-numeric:tabular-nums;min-height:26px}.note{padding-left:18px;border-left:3px solid #222}svg{display:block;width:100%;height:260px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#000}.muted{color:#555}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #333;outline-offset:3px}@media(max-width:600px){body{margin:25px auto;padding:0 17px}h1{font-size:30px}td,th{padding-right:9px;font-size:14px}.controls{gap:12px}.controls label{flex:1;min-width:110px}}@media print{section,figure{break-before:page}.controls{display:none}body{margin:0}}
+</style>
+<header>
+  <small>CON²PHYS / Q7 / PRIVATE LOCAL ANALYSIS</small>
+  <h1>Waveform width and putative cell classes</h1>
+  <p>The primary calculation estimates the <strong>fraction of recorded units with narrow mean waveforms</strong>. It does not measure interneurons per unit volume or directly identify inhibitory neurons.</p>
+  <p>At the original 0.35 ms cutoff, Area 3 has the highest mean fraction, but its paired difference from Area 2 remains uncertain. A different cutoff changes which units receive the proxy label.</p>
+  <p class="note">The supplied waveforms contain 128 samples at <strong>30 kHz</strong>, distinct from the 500 Hz LFP. Classification uses the delay from the negative trough to the following peak. Each mouse contributes one equally weighted area percentage.</p>
+  <p><a href="README.md">Methods and interpretation</a> · <a href="unit_features.csv">Every unit</a> · <a href="paired_comparisons.csv">Paired comparisons</a> · <a href="conclusion.json">Quantitative conclusion</a></p>
+</header>
+<section>
+  <h2>Move the cutoff across the same recorded waveforms</h2>
+  <div class="controls">
+    <label class="cut-control" for="q7-cutoff">Trough-to-peak cutoff: <output id="q7-cutoff-value" class="readout">0.35 ms</output><input id="q7-cutoff" type="range" min="0.20" max="0.65" step="0.01" value="0.35"></label>
+    <button type="button" id="q7-primary">0.35 ms</button>
+    <button type="button" id="q7-alternate">0.45 ms</button>
+  </div>
+  <div style="display:flex;gap:24px;flex-wrap:wrap" aria-label="Area colors"><span><span style="display:inline-block;width:18px;height:3px;background:#3C5488;vertical-align:middle;margin-right:7px"></span>Area 1</span><span><span style="display:inline-block;width:18px;height:3px;background:#007563;vertical-align:middle;margin-right:7px"></span>Area 2</span><span><span style="display:inline-block;width:18px;height:3px;background:#B54129;vertical-align:middle;margin-right:7px"></span>Area 3</span></div>
+  <div id="q7-curve-container"><svg id="q7-curve" role="img" aria-label="Mean narrow-waveform fraction across 18 equally weighted mice as a function of cutoff"></svg></div>
+  <table aria-label="Cohort fractions at selected cutoff"><thead><tr><th>Area</th><th>Mean narrow fraction</th><th>95% mouse-bootstrap interval</th></tr></thead><tbody id="q7-estimates"></tbody></table>
+  <p id="q7-comparison" class="readout" aria-live="polite"></p>
+  <p class="muted">Intervals compare recorded waveform fractions. They do not validate the biological cell label; cutoff-grid intervals are pointwise.</p>
+</section>
+<section>
+  <h2>Inspect a supplied unit-average waveform</h2>
+  <div class="controls">
+    <label for="q7-mouse">Mouse<select id="q7-mouse"></select></label>
+    <label for="q7-area">Area<select id="q7-area"><option value="1">Area 1</option><option value="2">Area 2</option><option value="3" selected>Area 3</option></select></label>
+    <label for="q7-unit">Cluster ID<select id="q7-unit"></select></label>
+  </div>
+  <div id="q7-wave-container"><svg id="q7-wave" role="img" aria-label="Selected recorded mean action-potential waveform with trough and following peak"></svg></div>
+  <p id="q7-unit-detail" class="readout" aria-live="polite"></p>
+  <p class="muted">Widths retain the original 33.3 µs sample spacing. A narrow proxy assignment does not establish transmitter identity; firing rate is shown for context.</p>
+</section>
+<!-- Q7_FIGURES -->
+<script id="q7-data" type="application/json"><!-- Q7_DATA --></script>
+<script>
+(() => {
+  const data=JSON.parse(document.getElementById('q7-data').textContent);
+  const colors=['#3C5488','#007563','#B54129'];
+  const byId=id=>document.getElementById(id);
+  const slider=byId('q7-cutoff'),mouse=byId('q7-mouse'),area=byId('q7-area'),unit=byId('q7-unit');
+  const el=(name,attrs={},text)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',name);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(text!==undefined)e.textContent=text;return e;};
+  const line=(svg,x1,y1,x2,y2,attrs={})=>svg.append(el('line',{x1,y1,x2,y2,stroke:'#999','stroke-width':.7,...attrs}));
+  const label=(svg,x,y,t,attrs={})=>svg.append(el('text',{x,y,fill:'#111','font-size':13,...attrs},t));
+  const close=(a,b)=>Math.abs(a-b)<1e-7;
+  function plotFrame(svg,container,xmin,xmax,ymin,ymax,xlabel,ylabel,xticks,yticks){
+    const W=Math.max(280,container.clientWidth),H=260,l=60,r=W-22,top=30,b=H-49;
+    svg.replaceChildren();svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    const X=x=>l+(x-xmin)/(xmax-xmin)*(r-l),Y=y=>b-(y-ymin)/(ymax-ymin)*(b-top);
+    line(svg,l,top,l,b,{stroke:'#111'});line(svg,l,b,r,b,{stroke:'#111'});
+    xticks.forEach(v=>{line(svg,X(v),b,X(v),b+4,{stroke:'#111'});label(svg,X(v),b+21,String(v),{'text-anchor':'middle'});});
+    yticks.forEach(v=>{line(svg,l-4,Y(v),l,Y(v),{stroke:'#111'});label(svg,l-9,Y(v)+4,String(v),{'text-anchor':'end'});});
+    label(svg,(l+r)/2,H-8,xlabel,{'text-anchor':'middle'});label(svg,l,17,ylabel);
+    return {X,Y,l,r,top,b};
+  }
+  function curve(){
+    const svg=byId('q7-curve'),c=Number(slider.value);
+    const {X,Y,top,b}=plotFrame(svg,byId('q7-curve-container'),.2,.65,0,100,'Trough-to-peak cutoff (ms)','Mean narrow fraction (%)',[.2,.35,.45,.6],[0,25,50,75,100]);
+    [1,2,3].forEach(a=>{
+      const rows=data.cohort.filter(r=>r.area===a);
+      const path=rows.map((r,j)=>j?`H${X(r.cutoff_ms)} V${Y(r.mean_percent)}`:`M${X(r.cutoff_ms)},${Y(r.mean_percent)}`).join(' ');
+      svg.append(el('path',{d:path,fill:'none',stroke:colors[a-1],'stroke-width':2}));
+      const r=rows.find(r=>close(r.cutoff_ms,c));
+      svg.append(el('circle',{cx:X(c),cy:Y(r.mean_percent),r:4,fill:colors[a-1]}));
+    });
+    line(svg,X(c),top,X(c),b,{'stroke-dasharray':'4 4',stroke:'#111'});
+  }
+  function updateCutoff(){
+    const c=Number(slider.value);byId('q7-cutoff-value').textContent=c.toFixed(2)+' ms';
+    byId('q7-estimates').replaceChildren();
+    data.cohort.filter(r=>close(r.cutoff_ms,c)).forEach(r=>{
+      const tr=document.createElement('tr');
+      [`Area ${r.area}`,r.mean_percent.toFixed(2)+'%',`${r.ci95_low.toFixed(2)}–${r.ci95_high.toFixed(2)}%`].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td);});
+      byId('q7-estimates').append(tr);
+    });
+    const p=data.contrasts.find(r=>close(r.cutoff_ms,c)&&r.first===3&&r.second===2);
+    byId('q7-comparison').textContent=`Area 3 − Area 2: ${p.mean_difference_pp.toFixed(2)} percentage points; paired 98.33% interval ${p.ci98_33_low.toFixed(2)} to ${p.ci98_33_high.toFixed(2)}.`;
+    curve();wave();
+  }
+  function available(){return data.units.filter(r=>r.m===Number(mouse.value)&&r.a===Number(area.value));}
+  function updateUnits(){
+    const old=Number(unit.value),rows=available();unit.replaceChildren();
+    rows.forEach(r=>{const o=document.createElement('option');o.value=r.id;o.textContent=r.id+(r.ok?'':' (unclassifiable)');unit.append(o);});
+    if(rows.some(r=>r.id===old))unit.value=String(old);
+    wave();
+  }
+  function wave(){
+    const row=available().find(r=>r.id===Number(unit.value));if(!row)return;
+    const svg=byId('q7-wave'),c=Number(slider.value);
+    const points=row.v.map((v,i)=>({x:(i-row.tr)/30,v})).filter(p=>p.x>=-.4&&p.x<=1.6);
+    const low=Math.min(...points.map(p=>p.v)),high=Math.max(...points.map(p=>p.v)),span=Math.max(1,high-low);
+    const ymin=low-span*.13,ymax=high+span*.45;
+    const {X,Y,l,r,top,b}=plotFrame(svg,byId('q7-wave-container'),-.4,1.6,ymin,ymax,'Time from trough (ms)','Voltage (µV)',[0,.5,1,1.5],[Math.round(low),0,Math.round(high)]);
+    line(svg,l,Y(0),r,Y(0),{stroke:'#bbb'});
+    svg.append(el('path',{d:points.map((p,i)=>(i?'L':'M')+X(p.x)+','+Y(p.v)).join(' '),fill:'none',stroke:colors[row.a-1],'stroke-width':2}));
+    const width=row.samples/30;
+    [[0,row.v[row.tr]],[width,row.v[row.pk]]].forEach(([x,y])=>svg.append(el('circle',{cx:X(x),cy:Y(y),r:4,fill:'#111'})));
+    const yy=Y(high+span*.20);line(svg,X(0),yy,X(width),yy,{stroke:'#111','stroke-width':1.2});
+    line(svg,X(0),yy-4,X(0),yy+4,{stroke:'#111'});line(svg,X(width),yy-4,X(width),yy+4,{stroke:'#111'});
+    label(svg,(X(0)+X(width))/2,yy-8,width.toFixed(3)+' ms',{'text-anchor':'middle'});
+    line(svg,X(c),top,X(c),b,{stroke:'#888','stroke-dasharray':'4 4'});
+    const assignment=!row.ok?'Unclassifiable under the original waveform rule':(row.samples<=c*30+1e-8?'Narrow-waveform proxy':'Broad-waveform proxy');
+    byId('q7-unit-detail').textContent=`Mouse ${row.m} · Area ${row.a} · cluster ${row.id} · ${row.hz.toFixed(2)} Hz overall · ${assignment}.`;
+  }
+  for(let m=1;m<=18;m++){const o=document.createElement('option');o.value=m;o.textContent=String(m).padStart(2,'0');mouse.append(o);}
+  mouse.value='1';updateUnits();const first=available().find(r=>r.ok&&r.samples<=10);if(first)unit.value=String(first.id);
+  slider.addEventListener('input',updateCutoff);mouse.addEventListener('change',updateUnits);area.addEventListener('change',updateUnits);unit.addEventListener('change',wave);
+  byId('q7-primary').addEventListener('click',()=>{slider.value='.35';updateCutoff();});
+  byId('q7-alternate').addEventListener('click',()=>{slider.value='.45';updateCutoff();});
+  new ResizeObserver(()=>{curve();wave();}).observe(byId('q7-curve-container'));
+  updateCutoff();
+})();
+</script>
+</html>

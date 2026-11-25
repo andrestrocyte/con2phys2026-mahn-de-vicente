@@ -1,0 +1,100 @@
+{
+  "question": 14,
+  "answer": "Not enough data / no differences",
+  "top": 2,
+  "runner_up": 3,
+  "diff_ci_top_vs_runner_up": [
+    -0.051313773873341295,
+    0.04635087413896506
+  ],
+  "p_top_ranked_first": 0.5558,
+  "units": "Q* - null Q* (dimensionless)",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 0.05902087502187106,
+      "ci_low": 0.022394528842041746,
+      "ci_high": 0.09620084111995653
+    },
+    {
+      "area": 2.0,
+      "mean": 0.0004240268747247268,
+      "ci_low": -0.0410537028021325,
+      "ci_high": 0.044009491872227045
+    },
+    {
+      "area": 3.0,
+      "mean": 0.004123911959070201,
+      "ci_low": -0.03525973392695212,
+      "ci_high": 0.048555110014764584
+    }
+  ],
+  "method": "Per mouse and area, all well-isolated units without duplicates (areas with < 10 units skipped) form one network: Pearson correlations of 100 ms spike counts over the whole recording after subtracting a 10 s moving average. Signed modularity Q* (Rubinov & Sporns 2011) maximized with generalized Louvain (best of 50 random node orders; matches the exact maximum on 10-node networks). Null: 20 random correlation matrices of the same size with the same mean and variance of the correlations (Hirschberger-Qi-Steuer, Zalesky et al. 2012), Q* maximized the same way; measure = Q* - mean null Q*, which removes the dependence of Q* on network size and on the overall correlation level. Mean over mice, bootstrap 95% CI over mice. Checks: raw Q*; the earlier estimate on random 10-unit networks (exact Q*, circular-shift null).",
+  "checks": {
+    "raw_q_answer": "Not enough data / no differences",
+    "raw_q_means": {
+      "1": 0.2353,
+      "2": 0.1717,
+      "3": 0.2096
+    },
+    "null_q_means": {
+      "1": 0.1762,
+      "2": 0.1713,
+      "3": 0.2054
+    },
+    "n_units_mean": {
+      "1": 31.5,
+      "2": 24.0,
+      "3": 15.7
+    },
+    "n10_exact_answer": "Not enough data / no differences",
+    "n10_exact_means": {
+      "1": -0.1554,
+      "2": -0.2162,
+      "3": -0.1944
+    },
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": 0.05863,
+        "ci_low": -0.00667,
+        "ci_high": 0.11864,
+        "p_boot": 0.078
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": 0.05505,
+        "ci_low": -0.00941,
+        "ci_high": 0.11591,
+        "p_boot": 0.0944
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -0.00357,
+        "ci_low": -0.05131,
+        "ci_high": 0.04635,
+        "p_boot": 0.8762
+      }
+    ],
+    "lmm": {
+      "contrast": "2 - 3",
+      "estimate": -0.0036998851756828827,
+      "ci": [
+        -0.06603231688249094,
+        0.05863254653112517
+      ],
+      "p": 0.9073845273700831,
+      "answer": "Not enough data / no differences",
+      "group_means": {
+        "3": 0.004123911943749215,
+        "1": 0.05902087502187103,
+        "2": 0.0004240267680663324
+      },
+      "nested_mouse_x_group": false,
+      "converged": true
+    }
+  }
+}

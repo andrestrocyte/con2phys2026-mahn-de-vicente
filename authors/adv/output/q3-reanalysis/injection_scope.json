@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic waveforms added to eight real 5-second backgrounds per area in Mouse 1. Detection within \u00b1150 ms of the injection center.",
+  "positive": "Hann-tapered 100/140/180 Hz sinusoids, 4/6/8 nominal cycles, peak amplitudes 4/8/12 times robust bandpass noise SD.",
+  "negative": "Sham, 2 ms Gaussian, derivative Gaussian, 10 ms step, and broadband noise burst; peak voltage amplitudes matched to sinusoid grid.",
+  "background_selection": "Eight random backgrounds per area with no pre-existing accepted event within \u00b1150 ms of the target. Sham acceptance is therefore zero by construction, not an estimate of background false-positive rate.",
+  "sampling": "Injected after the unknown acquisition/preprocessing chain. This tests the released-signal algorithm, not sensitivity to neural sources before acquisition filtering.",
+  "generalization": "Benchmarks on selected Mouse 1 backgrounds; not ground-truth precision or false-positive rates for the cohort.",
+  "configuration": "q3-lfp-independent-v1",
+  "cases": 960
+}

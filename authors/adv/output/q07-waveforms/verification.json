@@ -1,0 +1,9 @@
+{
+  "released_units": 1449,
+  "classifiable_units": 1448,
+  "reconstructed_original_estimates": 108,
+  "maximum_reconstruction_error": 7.105427357601002e-15,
+  "unit_rates": "All 1449 match independently retained firing-rate table.",
+  "autocorrelogram": "Offset-based counts match brute-force distinct-pair histogram; self-pairs excluded.",
+  "hashes": "All five figure outputs, source tables and plotting-script hashes verified."
+}

@@ -1,0 +1,21 @@
+{
+  "offline": true,
+  "externalRequests": [],
+  "errors": [],
+  "overflow": false,
+  "invalidGeometry": false,
+  "primaryReadout": "Area 1\t7.79%\t2.18–15.80%\nArea 2\t18.65%\t14.90–22.95%\nArea 3\t25.39%\t20.70–30.48%",
+  "alternateReadout": "Area 1\t24.30%\t15.71–34.42%\nArea 2\t25.66%\t19.98–31.46%\nArea 3\t40.89%\t35.09–46.99%",
+  "keyboardCutoff": true,
+  "excludedUnitCorrect": true,
+  "recordedUnitDetail": "Mouse 1 · Area 2 · cluster 713 · 29.63 Hz overall · Narrow-waveform proxy.",
+  "decodedFigureImages": 5,
+  "desktopViewport": [
+    1100,
+    1000
+  ],
+  "mobileViewport": [
+    375,
+    1000
+  ]
+}

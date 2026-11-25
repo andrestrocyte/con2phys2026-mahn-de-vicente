@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+authors/adv/source/derived_inputs/
+authors/mm/data/
+authors/mm/cache/

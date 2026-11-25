@@ -1,0 +1,26 @@
+{
+  "figure": "all_candidates_frequency_and_unit_responses",
+  "caption": "All LFP-defined candidates in Mouse 1, including candidates that fail the spike-count gate, so spike recruitment is not forced by the selected event set. Top: mean raw-LFP periodograms in 128 ms Hann windows at candidate peaks and the 32 local controls, frequency spacing 7.8125 Hz; shaded band is 120\u2013200 Hz. Middle: each released unit, ordered by cluster ID, with mean 20 ms-bin rate minus its own control-window mean rate. Shared symmetric color scale uses the largest within-area 98th percentile; extreme colors saturate. Bottom: mean rate across all released local units; dashed line is the control mean. Descriptive within-mouse estimates without inferential confidence intervals; differences do not classify intrinsic cell type or prove phase locking.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black labels",
+  "width_in": 6.75,
+  "height_in": 7.4,
+  "data_tables": {
+    "all_candidate_unit_peth.csv": "9daa8df29dd1efa19c7eb76640c47b5d1b82617fa5a92c19a9ecd5ad63aad7a8",
+    "all_candidate_raw_psd.csv": "5d919ab281a39cd386c9ab6bafb9c406cf4787f205f7c470ea9e051df5b4ae8b",
+    "all_mouse01_candidates.csv": "c041955fd59cdccaf5dc567d0c845bbe3111cc9588c852081a81e315a72c96d6"
+  },
+  "source_sha256": {
+    "m01.npz": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+    "m01_lfp.npz": "34da926e0490b42d56f38800e60c72cbda116802eecb8dfd04f7b344f4c5a042",
+    "fields.py": "8988eabdc92c28f46c51210bc5554be5678d2dfa1e34a2b06d5fba305468cb5d"
+  },
+  "plot_script_sha256": "eeaed97ad386af46ede63f0ea6dc86599099e415e4b83589345262869d9fab82",
+  "outputs_sha256": {
+    "all_candidates_frequency_and_unit_responses.png": "a5da4818edf9f38800f6214e052d3dfce0f51641d7190b6bdd60f7b2f46ec01e",
+    "all_candidates_frequency_and_unit_responses.pdf": "f2f763fdf68d890bd8136804934015e57dfa0f472f5b0ba2ea9d9fffa8da0c08",
+    "all_candidates_frequency_and_unit_responses.svg": "3bf5250f61fd1764be06850994104e701a21873ba4be234d56a52927878d1148"
+  },
+  "inclusion": "All released units in the same anonymous area; no new quality filter",
+  "scope": "Mouse 1, descriptive candidate inspection; no claim of anatomical or physiological ripple identity"
+}

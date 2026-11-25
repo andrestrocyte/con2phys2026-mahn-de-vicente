@@ -1,0 +1,135 @@
+{
+  "question": 11,
+  "answer": "Not enough data / no differences",
+  "top": 2,
+  "runner_up": 1,
+  "diff_ci_top_vs_runner_up": [
+    -0.480000000000006,
+    16.134999999999984
+  ],
+  "p_top_ranked_first": 0.9,
+  "units": "balanced accuracy (%)",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 85.60000000000001,
+      "ci_low": 81.2375,
+      "ci_high": 90.22
+    },
+    {
+      "area": 2.0,
+      "mean": 92.38,
+      "ci_low": 82.8625,
+      "ci_high": 97.82499999999999
+    },
+    {
+      "area": 3.0,
+      "mean": 85.21500000000002,
+      "ci_low": 79.6275,
+      "ci_high": 90.2525
+    }
+  ],
+  "method": "Pseudo-populations of 100 units per area pooled across mice (likely duplicate units removed). Spike counts in 100 ms windows aligned to stimulus (-0.6 to +0.4 s) and outcome (-0.3 to +1.0 s), only windows fully inside a trial (no inter-trial intervals). Trials split into 5 folds within each mouse and class; pseudo-trials built separately for train/test (equal numbers per class, so accuracy = balanced accuracy, chance 50%). L2 logistic regression on z-scored counts. The best window was chosen on an inner split of the training trials only, then scored on held-out trials. 20 resamples of units and folds; mean and 2.5\u201397.5 percentiles.",
+  "checks": {
+    "most_chosen_windows": {
+      "1": {
+        "outcome+0.3": 31,
+        "outcome+0.2": 29,
+        "outcome+0.4": 14,
+        "outcome+0.1": 11,
+        "outcome+0.6": 8
+      },
+      "2": {
+        "outcome+0.6": 33,
+        "outcome+0.5": 21,
+        "outcome+0.4": 16,
+        "outcome+0.7": 14,
+        "outcome+0.2": 7
+      },
+      "3": {
+        "outcome+0.4": 24,
+        "outcome+0.1": 22,
+        "outcome+0.5": 14,
+        "outcome+0.3": 13,
+        "outcome+0.7": 13
+      }
+    },
+    "timecourse_pct": {
+      "1": {
+        "stim-0.6": 49.9,
+        "stim-0.5": 53.5,
+        "stim-0.4": 50.3,
+        "stim-0.3": 55.4,
+        "stim-0.2": 50.4,
+        "stim-0.1": 50.7,
+        "stim-0.0": 51.1,
+        "stim+0.1": 56.2,
+        "stim+0.2": 62.2,
+        "stim+0.3": 67.2,
+        "outcome-0.3": 55.1,
+        "outcome-0.2": 58.4,
+        "outcome-0.1": 58.3,
+        "outcome+0.0": 69.8,
+        "outcome+0.1": 78.4,
+        "outcome+0.2": 83.5,
+        "outcome+0.3": 85.0,
+        "outcome+0.4": 85.4,
+        "outcome+0.5": 85.0,
+        "outcome+0.6": 84.0,
+        "outcome+0.7": 80.9,
+        "outcome+0.8": 76.2,
+        "outcome+0.9": 75.3
+      },
+      "2": {
+        "stim-0.6": 53.2,
+        "stim-0.5": 52.7,
+        "stim-0.4": 53.1,
+        "stim-0.3": 50.1,
+        "stim-0.2": 54.5,
+        "stim-0.1": 53.2,
+        "stim-0.0": 56.1,
+        "stim+0.1": 66.6,
+        "stim+0.2": 75.7,
+        "stim+0.3": 72.2,
+        "outcome-0.3": 59.4,
+        "outcome-0.2": 60.6,
+        "outcome-0.1": 60.0,
+        "outcome+0.0": 70.8,
+        "outcome+0.1": 77.3,
+        "outcome+0.2": 85.3,
+        "outcome+0.3": 88.0,
+        "outcome+0.4": 92.5,
+        "outcome+0.5": 92.4,
+        "outcome+0.6": 91.7,
+        "outcome+0.7": 91.2,
+        "outcome+0.8": 88.9,
+        "outcome+0.9": 87.0
+      },
+      "3": {
+        "stim-0.6": 51.7,
+        "stim-0.5": 56.7,
+        "stim-0.4": 49.1,
+        "stim-0.3": 51.5,
+        "stim-0.2": 52.6,
+        "stim-0.1": 49.0,
+        "stim-0.0": 54.4,
+        "stim+0.1": 70.1,
+        "stim+0.2": 75.9,
+        "stim+0.3": 78.0,
+        "outcome-0.3": 58.6,
+        "outcome-0.2": 59.2,
+        "outcome-0.1": 67.4,
+        "outcome+0.0": 82.1,
+        "outcome+0.1": 80.3,
+        "outcome+0.2": 77.0,
+        "outcome+0.3": 85.4,
+        "outcome+0.4": 85.2,
+        "outcome+0.5": 83.1,
+        "outcome+0.6": 82.5,
+        "outcome+0.7": 84.0,
+        "outcome+0.8": 81.2,
+        "outcome+0.9": 81.4
+      }
+    }
+  }
+}

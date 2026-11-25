@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Individual mice and cohort means",
+      "x": "",
+      "y": "Hz"
+    },
+    "panel2": {
+      "title": "Paired differences and 98.33% intervals",
+      "x": "Hz",
+      "y": ""
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.75
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q01_paired_evidence.pdf": "96608c1b1b1af5d46f576f138eefe2d9d346037bde1498c21ab8c3a2e5712cdc",
+    "q01_paired_evidence.png": "ff0bba84d79d266456480b6386bcbeb2fce52e8890d8a72973cdd5b2efd47849",
+    "q01_paired_evidence.svg": "1866c317afbe3f1965d99e70170a43b5317378be697530fdc69343f17b1c1595",
+    "q01_paired_evidence_plot_data.npz": "f023060d3ed8e7009b4313d564ca621990c7a051fb6ac45dd484c623e29d4730"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "figure_inches": [
+    6.75,
+    2.55
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_script_sha256": "a91ee8059c9dbf5fde48be640494b26487b316e0737a347d0c5b7023509c302c",
+  "inputs": {
+    "results/evidence_review/estimates.csv": "3b8a347de5ad792cd0377d1efb428365303dd85cad9309a2b33b965e1f4569cf",
+    "results/evidence_review/per_mouse.csv": "eb5ba7335cfa631f0d444dbd5d4eae9e6d5151885e979af4ecfe3f6aa0e73cb3"
+  },
+  "outputs": {
+    "q14_followup_plot_data.csv": "765ed7cd7c2b01bb4c083dfc6d6f7de7997257dd038e4a0c8d96bb103c6b045b",
+    "q14_followup.png": "63d1b7c60ce2bc7a3111c273227a33d9fbcaf71561ba639cf1725bab91dcd9b2",
+    "q14_followup.pdf": "b441a973a97288f28f076c7d2e13a219211667b83eee533072bb0c38b6b7b8f2",
+    "q14_followup.svg": "096bb7a16e0152fba41bfee77477ac2473b23c70c2a1b9eb08a9e896540acf9e"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Power varies across channels",
+      "x": "Released channel index",
+      "y": "1\u2013100 Hz power (\u00b5V\u00b2)"
+    },
+    "panel2": {
+      "title": "Mean Welch spectra across channels",
+      "x": "Frequency (Hz)",
+      "y": "PSD (\u00b5V\u00b2/Hz)"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q02_mouse01_intermediate.pdf": "479ed5513d1b402f64e25f05d251bd20e1879cb38f7f786447ef41b51a101e2a",
+    "q02_mouse01_intermediate.png": "29aaa5c8ab128f8c81e5ff8b57af55ef1546872cba815b7beb41f093741bdd3d",
+    "q02_mouse01_intermediate.svg": "98d5a76df6404d8ad01742aafd9ece8a5555ba91300140b5b791ab2cde856f3c",
+    "q02_mouse01_intermediate_plot_data.npz": "a8bc28f39604dcf4e9a966f6382b6d51b71f64345d8d3745abb281b8d701e7e6"
+  }
+}

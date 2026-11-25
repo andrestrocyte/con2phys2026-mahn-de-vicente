@@ -1,0 +1,700 @@
+[
+  {
+    "q": 1,
+    "title": "Whole-session firing rate",
+    "question": "Which brain area has the lowest firing rate over the entire recording?",
+    "answer": "Area 2",
+    "methods": [
+      {
+        "name": "Isolated units",
+        "steps": [
+          "All spike times",
+          "Filter contamination and duplicates",
+          "Average units within mouse"
+        ],
+        "script": "authors/mm/notebooks/q01_firing_rate.py",
+        "source": "MM"
+      },
+      {
+        "name": "All recorded units",
+        "steps": [
+          "Spikes on LFP clock",
+          "Count over whole session",
+          "Pair area means within mouse"
+        ],
+        "script": "authors/adv/analysis/rigorous/spike_metrics.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We counted spikes over the entire recording, including quiet minutes. After removing duplicates and poorly isolated units, mean rates were 8.22, 5.48 and 7.35 Hz in Areas 1, 2 and 3. We chose this screen because counting one cell twice would give it extra weight.",
+    "check": "Area 2 also had the lowest mean across all released units. Requiring a unit to fire in at least 90% of minutes raised its Area 2 mean to 6.32 Hz and made the separation uncertain. That rule favors cells that fire more consistently.",
+    "equations": [
+      "r_u=\\frac{N_u}{T},\\qquad \\bar r_{ma}=\\frac{1}{U_{ma}}\\sum_{u=1}^{U_{ma}}r_u"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q01_mouse01_intermediate.png",
+    "contrasts": [
+      "| Isolated units · 95% | Area 2 minus Area 3 | −3.355 to −0.4665 | Hz |",
+      "| All recorded units · 98.33% | Area 2 minus Area 1 | −4.493 to −1.067 | Hz · 18 paired mice |",
+      "| All recorded units · 98.33% | Area 2 minus Area 3 | −3.003 to −0.4313 | Hz · 18 paired mice |"
+    ],
+    "mm_control": "good_units_means_hz",
+    "mm_measure": "Presence in ≥90% of minutes",
+    "mm_unit": "Hz",
+    "confidence": 8,
+    "form_source": "MM",
+    "guide": "For each unit we divide its spike count by recording time in seconds. We average the resulting rates within each mouse and area, then give each mouse equal weight.",
+    "rating_reason": "Both unit sets pick Area 2. The stringent presence filter weakens the separation.",
+    "caption": "Follow the minute-by-minute rates and then the cumulative distribution. The median is the rate at which that curve reaches one half."
+  },
+  {
+    "q": 2,
+    "title": "Broadband LFP power",
+    "question": "Which brain area has the highest broadband LFP power (1–100 Hz) over the entire recording?",
+    "answer": "Area 3",
+    "methods": [
+      {
+        "name": "Clean-contact power",
+        "steps": [
+          "Screen channels and notch mains",
+          "Median Welch spectrum, 2 s",
+          "Integrate 1–100 Hz"
+        ],
+        "script": "authors/mm/notebooks/q02_lfp_power.py",
+        "source": "MM"
+      },
+      {
+        "name": "All-contact power",
+        "steps": [
+          "Use every release column",
+          "Mean Welch spectrum, 4 s",
+          "Integrate 1–100 Hz"
+        ],
+        "script": "authors/adv/analysis/rigorous/lfp.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We integrated each usable contact’s spectrum from 1 to 100 Hz, then compared areas across mice. Area 3 had about 52,792 µV², versus 8,632 in Area 2 and 1,156 in Area 1. Screening contacts matters because one noisy electrode can contribute a great deal of power.",
+    "check": "Area 3 stayed highest when we subtracted neighboring contacts, used the middle contact alone or excluded frequencies near the mains supply. Absolute power depends on the reference.",
+    "equations": [
+      "P_{1:100}=\\int_{1\\,\\mathrm{Hz}}^{100\\,\\mathrm{Hz}} S_{xx}(f)\\,df"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q02_mouse01_intermediate.png",
+    "contrasts": [
+      "| Clean-contact power · 95% | Area 3 minus Area 2 | 3.94e+04 to 4.891e+04 | µV² |",
+      "| All-contact power · 98.33% | Area 3 minus Area 1 | 4.823e+04 to 6.378e+04 | µV² · 18 paired mice |",
+      "| All-contact power · 98.33% | Area 3 minus Area 2 | 4.055e+04 to 5.38e+04 | µV² · 18 paired mice |"
+    ],
+    "mm_control": "bipolar_means",
+    "mm_measure": "Neighboring-contact difference",
+    "mm_unit": "µV²",
+    "confidence": 10,
+    "form_source": "MM",
+    "guide": "The spectrum describes how much voltage variation lies at each frequency. Adding up its area from 1 to 100 Hz gives power in squared microvolts.",
+    "rating_reason": "The lead survives contact screening, rereferencing and line-frequency checks.",
+    "caption": "This plot distinguishes a contact with high total power from a frequency band that contributes that power. The broadband estimate is the area under the spectrum."
+  },
+  {
+    "q": 3,
+    "title": "Hippocampal-type ripples",
+    "question": "Which brain area (if any) has the highest density of ripples (i.e. ”hippocampal” ripples traditionally occurring during sharp wave-ripples)?",
+    "answer": "Area 3",
+    "methods": [
+      {
+        "name": "Sharp-wave-associated bursts",
+        "steps": [
+          "Clean LFP, strongest channel",
+          "110–140 Hz superlet burst",
+          "Require nearby sharp wave"
+        ],
+        "script": "authors/mm/notebooks/q03_ripples.py",
+        "source": "MM"
+      }
+    ],
+    "reason": "We counted a burst only when a narrow 110–140 Hz oscillation coincided with a sharp deflection on another contact 100–200 µm away. We chose this detector because the question specifically asks about ripples associated with sharp waves. It gave 1.84 events/min in Area 3, 1.10 in Area 1 and 0.48 in Area 2.",
+    "check": "On the 16 mice shared by Areas 3 and 1, the excess was 0.75 events/min (paired 95% interval 0.24 to 1.24). We have very low confidence in identifying hippocampal ripples here. Much of the usual rodent ripple band (roughly 150–250 Hz) was filtered out before release. The slower events we could measure co-occurred with sharp waves, but their frequency and anatomical origin leave their identity uncertain.",
+    "equations": [
+      "R=\\frac{\\sum_e \\mathbf{1}\\{\\text{event }e\\text{ passes the detector}\\}}{T_{\\mathrm{usable}}\\;(\\mathrm{min})}"
+    ],
+    "example": "authors/mm/results/figures/q03_ripple_band.png",
+    "contrasts": [
+      "| Sharp-wave-associated bursts · 95% | Area 3 minus Area 1 | 0.2519 to 1.207 | valid 110-140 Hz events per min |"
+    ],
+    "mm_control": "candidates_per_min",
+    "mm_measure": "Before spectrum/sharp-wave validation",
+    "mm_unit": "candidates/min",
+    "confidence": 1,
+    "form_source": "MM",
+    "guide": "We selected the usable contact with the strongest 110–140 Hz power. A candidate exceeded three standard deviations for at least 15 ms. We required over three times as much power as at 70–90 Hz and an accompanying slow deflection exceeding three standard deviations. We divided accepted events by exposure in minutes.",
+    "rating_reason": "Filtering removed much of the usual ripple band, leaving event identity uncertain.",
+    "caption": "The detector summary shows the accepted sharp-wave-associated events. Read the frequency band and event definition alongside the regional rates."
+  },
+  {
+    "q": 4,
+    "title": "Spike-count interactions at 100 ms",
+    "question": "In which brain area are pairwise spike train interactions strongest at the 100 ms timescale?",
+    "answer": "Not enough data / no differences",
+    "methods": [
+      {
+        "name": "Signed correlation",
+        "steps": [
+          "QC-passing spike trains",
+          "Remove 10 s moving mean",
+          "Fisher-average signed r"
+        ],
+        "script": "authors/mm/notebooks/q04_pairwise_interactions.py",
+        "source": "MM"
+      },
+      {
+        "name": "Shift-corrected magnitude",
+        "steps": [
+          "100 ms spike counts",
+          "Remove 5 s block mean",
+          "Absolute r above shift floor"
+        ],
+        "script": "authors/adv/analysis/rigorous/spike_metrics.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We counted spikes in 100 ms bins. After removing slow rate changes, the mean signed correlation was 0.026 in Area 1, 0.078 in Area 2 and 0.082 in Area 3. Oppositely signed pairs can cancel in this average.",
+    "check": "We also counted increases and decreases as equally strong relationships and subtracted the value obtained by shifting spike counts within short blocks. Areas 2 and 3 both showed stronger coupling than Area 1 descriptively. We could not separate the two leaders.",
+    "equations": [
+      "s_{\\mathrm{signed}}=\\tanh\\!\\left(\\left\\langle\\operatorname{atanh}(r_{ij})\\right\\rangle_{\\mathrm{pairs}}\\right),\\qquad\ns_{\\mathrm{magnitude}}=\\left\\langle |r_{ij}|\\right\\rangle_{\\mathrm{pairs}}-\\left\\langle |r_{ij}^{\\mathrm{shift}}|\\right\\rangle_{\\mathrm{pairs,shifts}}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q04_mouse01_intermediate.png",
+    "contrasts": [
+      "| Signed correlation · 95% | Area 3 minus Area 2 | −0.0323 to 0.03665 | Fisher z |",
+      "| Shift-corrected magnitude · 98.33% | Area 3 minus Area 1 | 0.03589 to 0.0835 | absolute r above null · 18 paired mice |",
+      "| Shift-corrected magnitude · 98.33% | Area 3 minus Area 2 | −0.02148 to 0.04687 | absolute r above null · 18 paired mice |"
+    ],
+    "mm_control": "abs_r_means",
+    "mm_measure": "Absolute count correlation",
+    "mm_unit": "mean |r|",
+    "confidence": 6,
+    "form_source": "MM",
+    "guide": "In the signed measure we remove a 10 s moving average, transform each correlation to Fisher z, average and transform back. For magnitude we remove a 5 s block average and compare absolute correlations with those after shifts within the same block.",
+    "rating_reason": "The two summaries leave Areas 2 and 3 close.",
+    "caption": "The second spike train in the example is drawn below zero for visibility. The scatterplot uses both cells’ actual counts after local centering."
+  },
+  {
+    "q": 5,
+    "title": "Undirected functional connectivity",
+    "question": "Which brain area pair has the strongest undirected functional connectivity?",
+    "answer": "Not enough data / no differences",
+    "methods": [
+      {
+        "name": "Clean-contact wPLI²",
+        "steps": [
+          "Clean channel pairs",
+          "2 s Fourier windows",
+          "1–100 Hz debiased wPLI²"
+        ],
+        "script": "authors/mm/notebooks/q05_undirected_fc.py",
+        "source": "MM"
+      },
+      {
+        "name": "Depth-group wPLI²",
+        "steps": [
+          "Depth-group mean fields",
+          "Nine cross-depth pairs",
+          "4–30 Hz debiased wPLI²"
+        ],
+        "script": "authors/adv/analysis/rigorous/lfp.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We measured whether one area’s field consistently led or lagged another. The 1–100 Hz contact-pair analysis gave very similar scores for 1–2 and 1–3 (0.146 and 0.145). A consistent lag counts in either direction, so this measure compares pairs.",
+    "check": "When we averaged contacts by depth and focused on 4–30 Hz, 1–3 and 2–3 were almost tied (0.1605 and 0.1607). Band and contact grouping changed together. We could not identify a strongest pair across these choices.",
+    "equations": [
+      "\\widehat{\\mathrm{wPLI}^2}(f)=\n\\frac{(\\sum_k I_k)^2-\\sum_k I_k^2}{(\\sum_k |I_k|)^2-\\sum_k I_k^2}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q05_mouse01_intermediate.png",
+    "contrasts": [
+      "| Clean-contact wPLI² · 95% | 1 ↔ 2 minus 1 ↔ 3 | −0.02391 to 0.02554 | debiased wPLI (dimensionless) |",
+      "| Depth-group wPLI² · 98.33% | 2 ↔ 3 minus 1 ↔ 2 | 0.01675 to 0.08215 | debiased squared wPLI · 18 paired mice |",
+      "| Depth-group wPLI² · 98.33% | 2 ↔ 3 minus 1 ↔ 3 | −0.02459 to 0.02326 | debiased squared wPLI · 18 paired mice |"
+    ],
+    "mm_control": "spike_count_r",
+    "mm_measure": "Across-area spike-count correlation",
+    "mm_unit": "Pearson r",
+    "confidence": 2,
+    "form_source": "MM",
+    "guide": "For each 2 s window we take the imaginary part of the cross-spectrum. The sign tells us which field leads at that frequency. Large imaginary components get more weight. Reversing the order of the two areas gives the same squared index.",
+    "rating_reason": "Contact selection and frequency band change the leading pair, and our experience with this measure is limited.",
+    "caption": "The filtered traces in this example can look alike even at zero lag. Follow them to the frequency-resolved lag measure before ranking any pair."
+  },
+  {
+    "q": 6,
+    "title": "Directed functional connectivity",
+    "question": "Which brain area pair has the strongest directed functional connectivity?",
+    "answer": "Not enough data / no differences",
+    "methods": [
+      {
+        "name": "Field prediction",
+        "steps": [
+          "Clean LFP, ten PCs per area",
+          "Forward and reversed Granger",
+          "Compare net directions"
+        ],
+        "script": "authors/mm/notebooks/q06_directed_fc.py",
+        "source": "MM"
+      },
+      {
+        "name": "Spike prediction",
+        "steps": [
+          "Matched spike populations",
+          "Fit held-out Poisson models",
+          "Score gain from source history"
+        ],
+        "script": "authors/adv/analysis/rigorous/directed.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We used the past field in one area to predict another and compared the two directions in forward and reversed time. The largest mean net score was for 1 → 2, but its contrast with the runner-up included zero.",
+    "check": "We separately predicted spike counts from past activity and task events. We removed source-area history and measured the loss on held-out data. Matching cell counts changed the leading direction. The field and spike analyses do not establish a unique strongest connection.",
+    "equations": [
+      "D_{A\\to B}=(G_{A\\to B}-G_{B\\to A})_{\\mathrm{forward}}-(G_{A\\to B}-G_{B\\to A})_{\\mathrm{reversed}}",
+      "g_{A\\to B}=\\frac{1000}{n\\ln 2}\\bigl(\\ell_{\\mathrm{full}}-\\ell_{\\mathrm{without\\ source}}\\bigr)"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q06_mouse01_intermediate.png",
+    "contrasts": [
+      "| Field prediction · 95% | 1 → 2 minus 3 → 1 | −0.02033 to 0.207 | net TRGC (dimensionless, 1–100 Hz mean) |",
+      "| Spike prediction · 98.33% | 3 → 1 minus 1 → 2 | −1.825 to 6.38 | bits/1,000 bins · 18 paired mice |",
+      "| Spike prediction · 98.33% | 3 → 1 minus 3 → 2 | −3.632 to 6.125 | bits/1,000 bins · 18 paired mice |"
+    ],
+    "mm_control": "plain_gc_means",
+    "mm_measure": "Ordinary spectral Granger",
+    "mm_unit": "Granger score",
+    "confidence": 1,
+    "form_source": "MM",
+    "guide": "The field calculation uses ten components per area. Reversing time tests sensitivity to signal mixing. In the spike model, the full and reduced Poisson predictions both include the target and third-area histories and task events. The difference in held-out log likelihood gives the gain from source history.",
+    "rating_reason": "Neither signal gives a stable leading direction, and our experience with directional measures is limited.",
+    "caption": "In the right-hand forecast, compare the full and reduced predictions against the same observed target spikes. A visible improvement in one example still has to recur across mice."
+  },
+  {
+    "q": 7,
+    "title": "Putative fast-spiking cells",
+    "question": "Which brain area has the highest density of putative fast-spiking interneurons based on spike waveform and/or spike train features?",
+    "answer": "Not enough data / no differences",
+    "methods": [
+      {
+        "name": "Waveform mixture",
+        "steps": [
+          "Isolated units, mean waveforms",
+          "Width and half-width mixture",
+          "Count shortest component"
+        ],
+        "script": "authors/mm/notebooks/q07_fast_spiking.py",
+        "source": "MM"
+      },
+      {
+        "name": "Width cutoff",
+        "steps": [
+          "Classifiable waveforms",
+          "Sweep trough-to-peak cutoff",
+          "Check minimum firing rate"
+        ],
+        "script": "authors/adv/analysis/rigorous/spike_metrics.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We measured the time from trough to peak and the width of the trough. The shortest-waveform mixture accounted for about 8%, 18% and 24% of sampled units in Areas 1, 2 and 3. Area 3 led on average, but its difference from Area 2 included zero.",
+    "check": "On 1,132 shared units, the mixture and the fixed-width rule agreed on 1,123 classifications. Adding a minimum firing rate strengthened the Area 3 lead for that narrower cell definition. Our denominator counts sampled units. Converting it to cells per tissue volume would require a measure of sampling yield.",
+    "equations": [
+      "F_{ma}=100\\frac{\\#\\{\\text{units classified as putatively fast-spiking}\\}}{\\#\\{\\text{eligible, classifiable units}\\}}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q07_mouse01_intermediate.png",
+    "contrasts": [
+      "| Waveform mixture · 95% | Area 3 minus Area 2 | −5.438 to 17.32 | % of units |",
+      "| Width cutoff · 98.33% | Area 3 minus Area 1 | 5.892 to 27.95 | % of classifiable units · 18 paired mice |",
+      "| Width cutoff · 98.33% | Area 3 minus Area 2 | −1.132 to 15.83 | % of classifiable units · 18 paired mice |"
+    ],
+    "mm_control": "fixed_0.4ms_means",
+    "mm_measure": "Width <0.40 ms",
+    "mm_unit": "% of units",
+    "confidence": 5,
+    "form_source": "MM",
+    "guide": "We divide classified fast-spiking units by all eligible, classifiable units in the same mouse and area. The mixture uses two shape features. The width check uses a trough-to-peak cutoff of 0.35 ms and then asks what changes if units must also reach 10 spikes/s.",
+    "rating_reason": "Area 3 leads descriptively, but the inference depends on the cell definition.",
+    "caption": "Locate the trough and the positive peak that follows it. In the cumulative plot, the height at the vertical cutoff is the fraction of classifiable cells below that width."
+  },
+  {
+    "q": 8,
+    "title": "Theta phase locking",
+    "question": "In which brain area are spikes most strongly phase-locked to its own LFP in the 4–10 Hz range?",
+    "answer": "Area 3",
+    "methods": [
+      {
+        "name": "Strong-theta contact",
+        "steps": [
+          "Choose strongest theta contact",
+          "Take phase at spike times",
+          "Average unit PPC"
+        ],
+        "script": "authors/mm/notebooks/q08_phase_locking.py",
+        "source": "MM"
+      },
+      {
+        "name": "Across-block spike pairs",
+        "steps": [
+          "Use each LFP contact",
+          "Pair spikes across 2 s blocks",
+          "Compare area-level PPC"
+        ],
+        "script": "authors/adv/analysis/rigorous/lfp.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We assigned each spike a position in the local 4–10 Hz cycle. If spikes repeatedly arrived at similar positions, their pairwise phase consistency was high. Using the clean contact with the strongest theta rhythm, Area 3 scored 0.0576 compared with 0.0005 in Area 2.",
+    "check": "Area 3 also led when we averaged over contacts and required the two spikes in each pair to come from different two-second blocks. This checks whether one brief burst drives the apparent locking.",
+    "equations": [
+      "\\mathrm{PPC}=\\frac{1}{|\\mathcal P|}\\sum_{(i,j)\\in\\mathcal P}\\cos(\\phi_i-\\phi_j)"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q08_mouse01_intermediate.png",
+    "contrasts": [
+      "| Strong-theta contact · 95% | Area 3 minus Area 2 | 0.03868 to 0.08064 | PPC (dimensionless) |",
+      "| Across-block spike pairs · 98.33% | Area 3 minus Area 1 | 0.02646 to 0.0574 | PPC · 18 paired mice |",
+      "| Across-block spike pairs · 98.33% | Area 3 minus Area 2 | 0.0244 to 0.05589 | PPC · 18 paired mice |"
+    ],
+    "mm_control": "pct_units_ppc_gt_0.005",
+    "mm_measure": "Units with PPC >0.005",
+    "mm_unit": "% of units",
+    "confidence": 9,
+    "form_source": "MM",
+    "guide": "We use the phase of the filtered local field at each spike time. Two spikes at the same phase contribute +1 to the average cosine. Two spikes half a cycle apart contribute −1. Requiring different blocks asks whether locking persists beyond one burst.",
+    "rating_reason": "The ranking survives two different ways of selecting spike pairs and contacts.",
+    "caption": "Find the spike ticks on the theta cycles, then inspect the distribution of phases. A peak in that distribution is the pattern the PPC statistic summarizes."
+  },
+  {
+    "q": 9,
+    "title": "Excitation relative to inhibition",
+    "question": "Which brain area has the highest excitation-inhibition ratio (i.e., the strongest relative excitation)?",
+    "answer": "Area 1",
+    "methods": [
+      {
+        "name": "Spectral slope",
+        "steps": [
+          "Clean and notch LFP",
+          "Fit 30–50 Hz spectral slope",
+          "Check envelope-based fE/I"
+        ],
+        "script": "authors/mm/notebooks/q09_ei_ratio.py",
+        "source": "MM"
+      },
+      {
+        "name": "Broad/narrow spike output",
+        "steps": [
+          "Classify broad and narrow spikes",
+          "Compare output and PSD slope",
+          "Check sampling and spike pairs"
+        ],
+        "script": "authors/adv/analysis/rigorous/spike_metrics.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We selected Area 1 using the spectral proxy for relative excitation. Its 30–50 Hz slope was the flattest (−0.92 versus −1.60 and −1.39), and the ordering held over 30–70 Hz on the same mice. This answer depends on the link between a flatter spectrum and greater relative excitation.",
+    "check": "The broad-to-narrow spike-output ratio also ranked Area 1 first, but 11 of 18 mice yielded no narrow unit there. A small denominator can inflate the ratio. A theta-envelope estimate was inconclusive. Neither field nor spike recordings give us excitatory and inhibitory synaptic currents directly.",
+    "equations": [
+      "\\log_{10} S_{xx}(f)=c+\\beta\\log_{10} f",
+      "L=\\log_2\\frac{\\sum_{u\\in\\mathrm{broad}}r_u+s}{\\sum_{u\\in\\mathrm{narrow}}r_u+s}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q09_mouse01_intermediate.png",
+    "contrasts": [
+      "| Spectral slope · 95% | Area 1 minus Area 3 | 0.3977 to 0.555 | aperiodic slope 30-50 Hz (log-log; flatter = more excitation) |",
+      "| Broad/narrow spike output · 98.33% | Area 1 minus Area 2 | 2.66 to 5.711 | log₂ output proxy · 18 paired mice |",
+      "| Broad/narrow spike output · 98.33% | Area 1 minus Area 3 | 3.452 to 6.887 | log₂ output proxy · 18 paired mice |"
+    ],
+    "mm_control": "fei_means",
+    "mm_measure": "Theta-envelope functional E/I",
+    "mm_unit": "fE/I index",
+    "confidence": 3,
+    "form_source": "MM",
+    "guide": "The slope is the change in log power per unit change in log frequency. A less negative value is flatter. For the spike check we sum firing rates separately for broad and narrow units and add 1 Hz to each sum before taking the log ratio.",
+    "rating_reason": "The field proxy separates areas while its biological calibration and the spike denominator remain uncertain.",
+    "caption": "This plot puts firing rate against waveform width beside slopes from individual channels. The two panels measure different things in the same area."
+  },
+  {
+    "q": 10,
+    "title": "Baseline neuronal timescale",
+    "question": "Which brain area has the shortest intrinsic neuronal timescale during baseline activity?",
+    "answer": "Not enough data / no differences",
+    "methods": [
+      {
+        "name": "Single-cell decay",
+        "steps": [
+          "First second of long ITIs",
+          "Select units with positive AC",
+          "Fit unit-level abcTau"
+        ],
+        "script": "authors/mm/notebooks/q10_timescales.py",
+        "source": "MM"
+      },
+      {
+        "name": "Mouse-area decay",
+        "steps": [
+          "Last second of long ITIs",
+          "Average across-trial AC",
+          "Fit decay and vary pedestal"
+        ],
+        "script": "authors/adv/analysis/rigorous/spike_metrics.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We estimated how long a cell’s firing fluctuations persisted during baseline. Among cells with measurable positive autocorrelation, the estimated decay times were about 150 ms in Area 3 and 155 ms in Area 1. About 62% of tested Area 2 cells failed the fitting criterion, versus 7% in Area 1.",
+    "check": "We also averaged correlations within each mouse and area before fitting a decay. Allowing an offset put Area 3 first, while fixing the offset at zero put Area 1 first. We could not identify a shortest area robustly.",
+    "equations": [
+      "C(\\Delta)\\approx A\\exp(-\\Delta/\\tau)+B"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q10_mouse01_intermediate.png",
+    "contrasts": [
+      "| Single-cell decay · 95% | Area 3 minus Area 1 | −0.1883 to 0.1556 | log₁₀ milliseconds |",
+      "| Mouse-area decay · 98.33% | Area 3 minus Area 1 | −432 to 4.984 | ms · 12 paired mice |",
+      "| Mouse-area decay · 98.33% | Area 3 minus Area 2 | −613.1 to −123.5 | ms · 11 paired mice |"
+    ],
+    "mm_control": "post_task_ms",
+    "mm_measure": "Post-task segments",
+    "mm_unit": "ms",
+    "confidence": 5,
+    "form_source": "MM",
+    "guide": "We correlate spike counts at different time lags. After one decay time the exponential part has fallen to about 37% of its initial size. One fit compares each cell with simulated activity in the first second of eligible gaps. The other fits a mouse-area average in the last second.",
+    "rating_reason": "Cell selection and the decay baseline affect the ranking.",
+    "caption": "In the example raster, each row is a different inter-trial gap aligned to the next trial. The adjacent autocorrelation curve shows which lags actually constrain a fit."
+  },
+  {
+    "q": 11,
+    "title": "Information about variable A",
+    "question": "Which brain area contains most information about variable A? Exclude inter-trial intervals. The specific trial segment on which to base the analysis is not given because it cannot be determined a priori for variable A.",
+    "answer": "Not enough data / no differences",
+    "methods": [
+      {
+        "name": "Pooled accuracy",
+        "steps": [
+          "Pool 100 units per area",
+          "Choose window on training trials",
+          "Score balanced accuracy"
+        ],
+        "script": "authors/mm/notebooks/q11_variable_a.py",
+        "source": "MM"
+      },
+      {
+        "name": "Within-mouse information gain",
+        "steps": [
+          "Match units within each mouse",
+          "Train on separated trial blocks",
+          "Score bits above class prior"
+        ],
+        "script": "authors/adv/analysis/rigorous/decode.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We asked how well spikes predicted A on held-out trials. A decoder pooling units across mice and selecting the time window on training trials reached its highest mean accuracy in Area 2. Uncertainty across resamples left the lead unresolved.",
+    "check": "When we kept simultaneously recorded units together and matched their numbers, Area 3 gave the largest gain over the training-set prior. Its advantage over Area 2 was 0.052 bits/trial (paired 98.33% interval −0.016 to +0.123). Both approaches leave the winning area uncertain.",
+    "equations": [
+      "\\mathrm{BA}=\\tfrac12\\bigl(\\Pr(\\hat A=0\\mid A=0)+\\Pr(\\hat A=1\\mid A=1)\\bigr)",
+      "g=\\frac{1}{n}\\sum_{t=1}^{n}\\log_2\\frac{p_{\\mathrm{neural}}(a_t)}{p_0(a_t)}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q11_mouse01_intermediate.png",
+    "contrasts": [
+      "| Pooled accuracy · 95% | Area 2 minus Area 1 | −0.48 to 16.13 | percentage points |",
+      "| Within-mouse information gain · 98.33% | Area 3 minus Area 1 | 0.001577 to 0.1191 | bits/trial · 18 paired mice |",
+      "| Within-mouse information gain · 98.33% | Area 3 minus Area 2 | −0.01562 to 0.1235 | bits/trial · 18 paired mice |"
+    ],
+    "mm_control": "timecourse_pct",
+    "mm_measure": "500–600 ms after outcome",
+    "mm_unit": "balanced accuracy (%)",
+    "confidence": 4,
+    "form_source": "AdV",
+    "guide": "Balanced accuracy weights both A labels equally. The within-mouse model concatenates the three segments and scores the probability given to the correct label above its training-set prior. Doubling that probability adds one bit for that trial.",
+    "rating_reason": "The two decoding designs put different areas first.",
+    "caption": "Follow the gray trial blocks in this example. The running gain uses only held-out predictions. A positive average can coexist with an uncertain difference between areas."
+  },
+  {
+    "q": 12,
+    "title": "Where variable C is best decoded",
+    "question": "During which trial segment is variable C best decoded?",
+    "answer": "Stimulus → outcome",
+    "methods": [
+      {
+        "name": "First 200 ms, pooled",
+        "steps": [
+          "Pool 150 units, C = 0 or 2",
+          "First 200 ms in each segment",
+          "Held-out pseudo-trial accuracy"
+        ],
+        "script": "authors/mm/notebooks/q12_variable_c.py",
+        "source": "MM"
+      },
+      {
+        "name": "Full segment, within mouse",
+        "steps": [
+          "Keep simultaneous trials",
+          "Compare three whole segments",
+          "Repeat at 200 ms on same rows"
+        ],
+        "script": "authors/adv/analysis/rigorous/decode.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We selected stimulus to outcome because the question asks about whole trial segments. On 9,840 trials from 18 mice that could support either comparison, full-segment recall favored stimulus to outcome by 6.32 percentage points. Using only the first 200 ms of each segment reversed the order and favored outcome to trial end by 11.67 points. The pooled decoder also favored post-outcome activity at segment onset.",
+    "check": "Sliding the window on those same trials showed recall rising from 55.2% to 69.2% through stimulus to outcome and falling from 66.8% to 49.2% after outcome. The adjacent pre- and post-outcome windows differed by 2.3 points (paired 95% interval −0.4 to +4.9). Timing within each segment accounts for much of the apparent disagreement.",
+    "equations": [
+      "\\mathrm{BA}=\\frac{1}{K}\\sum_{k=1}^K\\frac{M_{kk}}{\\sum_j M_{kj}}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q12_mouse01_intermediate.png",
+    "contrasts": [
+      "| First 200 ms, pooled · 95% | Outcome → trial end minus Stimulus → outcome | 4.743 to 23.44 | percentage points |",
+      "| Full segment, within mouse · 98.33% | Stimulus → outcome minus Trial start → stimulus | 16.23 to 26.09 | percentage points · 18 paired mice |",
+      "| Full segment, within mouse · 98.33% | Stimulus → outcome minus Outcome → trial end | 2.731 to 12.01 | percentage points · 18 paired mice |"
+    ],
+    "mm_control": "trials_dropped_short_segment",
+    "mm_measure": "Short segments excluded",
+    "mm_unit": "segments",
+    "confidence": 3,
+    "form_source": "AdV",
+    "guide": "Each label contributes its own fraction of correct held-out predictions, and we average those fractions. The pooled model uses C=0 and C=2. The within-mouse model retains each observed label, uses log-transformed rates and separates training and test trial blocks.",
+    "rating_reason": "Full segments and onset windows give opposite rankings.",
+    "caption": "The duration plot shows how much spike-counting time each full segment provides. In the confusion matrix each row is a true C label. Balanced recall averages the fraction correctly predicted in each row."
+  },
+  {
+    "q": 13,
+    "title": "Population dimensionality",
+    "question": "In which brain area is the dimensionality of neural activity highest? Use the segments from stimulus presentation to outcome to answer this question.",
+    "answer": "Area 1",
+    "methods": [
+      {
+        "name": "Trial-rate dimensions",
+        "steps": [
+          "Ten QC-passing units per area",
+          "One rate per trial",
+          "Correlation participation ratio"
+        ],
+        "script": "authors/mm/notebooks/q13_dimensionality.py",
+        "source": "MM"
+      },
+      {
+        "name": "100 ms spike-count dimensions",
+        "steps": [
+          "Within-epoch 100 ms bins",
+          "Match regional unit yield",
+          "Cross-block covariance check"
+        ],
+        "script": "authors/adv/analysis/rigorous/spike_metrics.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We asked how many independent patterns were needed to describe activity between stimulus and outcome. With ten cells per area and one firing rate per trial, Area 1 used 8.68 effective dimensions, compared with 7.78 and 7.74 in Areas 2 and 3.",
+    "check": "Area 1 also led when we used 100 ms bins, matched cell counts and removed the average stimulus response. Standardizing each unit matters. A raw covariance analysis gives large-variance cells extra weight and lost the clear separation.",
+    "equations": [
+      "D_{\\mathrm{PR}}=\\frac{(\\sum_i\\lambda_i)^2}{\\sum_i\\lambda_i^2}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q13_mouse01_intermediate.png",
+    "contrasts": [
+      "| Trial-rate dimensions · 95% | Area 1 minus Area 2 | 0.4821 to 1.372 | participation ratio (of 10 units) |",
+      "| 100 ms spike-count dimensions · 98.33% | Area 1 minus Area 2 | 0.9232 to 3.963 | dimensions · 18 paired mice |",
+      "| 100 ms spike-count dimensions · 98.33% | Area 1 minus Area 3 | 1.622 to 6.096 | dimensions · 18 paired mice |"
+    ],
+    "mm_control": "cov_counts_means",
+    "mm_measure": "Raw-count covariance",
+    "mm_unit": "dimensions",
+    "confidence": 9,
+    "form_source": "MM",
+    "guide": "The eigenvalues measure how much variation lies along each direction of the unit correlation matrix. Ten equal eigenvalues give ten effective dimensions. Concentrating all variation along one direction gives one.",
+    "rating_reason": "Both standardized measurements support Area 1.",
+    "caption": "The heatmap shows the underlying count matrix. A steep eigenvalue curve concentrates variability into a few directions. A flatter curve raises the participation ratio."
+  },
+  {
+    "q": 14,
+    "title": "Whole-recording modularity",
+    "question": "In which brain area is modularity the lowest? Use the entirety of the recording to answer this question.",
+    "answer": "Not enough data / no differences",
+    "methods": [
+      {
+        "name": "Signed, null-corrected graph",
+        "steps": [
+          "Detrend signed spike correlations",
+          "Optimize signed communities",
+          "Subtract matched-null score"
+        ],
+        "script": "authors/mm/notebooks/q14_modularity.py",
+        "source": "MM"
+      },
+      {
+        "name": "Positive-weight graph",
+        "steps": [
+          "Match sizes, positive edges",
+          "Optimize at three resolutions",
+          "Transfer partition across blocks"
+        ],
+        "script": "authors/adv/analysis/rigorous/spike_metrics.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We grouped units whose spike counts varied together. After accounting for the grouping expected in simulated correlation graphs, Area 2 had the lowest mean excess modularity, close to Area 3. Their difference was uncertain.",
+    "check": "Using only positive connections gave the lowest mean in Area 1. Removing slow rate fluctuations moved the lowest mean to Area 2. The graph definition affects the ordering, and neither analysis separated a lowest area.",
+    "equations": [
+      "Q=\\frac{1}{2W}\\sum_{ij}\\left(w_{ij}-\\gamma\\frac{k_i k_j}{2W}\\right)\\mathbf{1}\\{c_i=c_j\\}",
+      "\\Delta Q^*=Q^*_{\\mathrm{observed}}-\\langle Q^*_{\\mathrm{null}}\\rangle"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q14_mouse01_intermediate.png",
+    "contrasts": [
+      "| Signed, null-corrected graph · 95% | Area 2 minus Area 3 | −0.05131 to 0.04635 | Q* - null Q* (dimensionless) |",
+      "| Positive-weight graph · 98.33% | Area 1 minus Area 2 | −0.09132 to 0.03286 | modularity Q · 18 paired mice |",
+      "| Positive-weight graph · 98.33% | Area 1 minus Area 3 | −0.1265 to −0.004883 | modularity Q · 18 paired mice |"
+    ],
+    "mm_control": "raw_q_means",
+    "mm_measure": "Signed modularity before null subtraction",
+    "mm_unit": "signed Q*",
+    "confidence": 4,
+    "form_source": "MM",
+    "guide": "In a weighted graph we ask whether units assigned to the same group share more connection weight than expected from their connection strengths. For the signed graph we also subtract the mean optimized score obtained in simulated networks.",
+    "rating_reason": "The two graph definitions give different lowest means.",
+    "caption": "The bright blocks in the sorted matrix show cells with similar firing. Because the rows were ordered using the fitted communities, the blocks need a null model or a held-out test."
+  },
+  {
+    "q": 15,
+    "title": "Signal complexity during the task",
+    "question": "In which brain area is the neural signal most complex? Use the segments from stimulus presentation to trial end to answer this question.",
+    "answer": "Area 1",
+    "methods": [
+      {
+        "name": "Envelope phrase complexity",
+        "steps": [
+          "Clean multichannel amplitude",
+          "Binarize and count LZ phrases",
+          "Normalize to shuffled symbols"
+        ],
+        "script": "authors/mm/notebooks/q15_complexity.py",
+        "source": "MM"
+      },
+      {
+        "name": "Ordinal pattern entropy",
+        "steps": [
+          "Single-channel voltage ranks",
+          "Count five-sample patterns",
+          "Vary delay and scramble phase"
+        ],
+        "script": "authors/adv/analysis/fields.py",
+        "source": "AdV"
+      }
+    ],
+    "reason": "We counted the variety of patterns in the local field between stimulus and trial end. Area 1 had the highest normalized Lempel–Ziv complexity of the amplitude envelope (0.56 versus 0.30 and 0.43). It also had the greatest diversity of short voltage orderings.",
+    "check": "Scrambling phase while preserving the middle contact’s spectrum reproduced much of the ordinal result. The spectrum therefore accounts for much of what this measure detects. The spike-based control was inconclusive. We select Area 1 for the recorded field.",
+    "equations": [
+      "C_{\\mathrm{LZ}}=\\frac{\\mathrm{LZ76}(\\mathrm{observed\\ bits})}{\\mathrm{LZ76}(\\mathrm{shuffled\\ bits})}",
+      "H_{\\mathrm{ordinal}}=-\\frac{\\sum_{\\pi} p_\\pi\\log_2 p_\\pi}{\\log_2(120)}"
+    ],
+    "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q15_mouse01_intermediate.png",
+    "contrasts": [
+      "| Envelope phrase complexity · 95% | Area 1 minus Area 3 | 0.08274 to 0.162 | normalized LZc (LZc / shuffled LZc) |",
+      "| Ordinal pattern entropy · 98.33% | Area 1 minus Area 2 | 0.06741 to 0.08238 | normalized entropy · 18 paired mice |",
+      "| Ordinal pattern entropy · 98.33% | Area 1 minus Area 3 | 0.05845 to 0.07071 | normalized entropy · 18 paired mice |"
+    ],
+    "mm_control": "spikes_means",
+    "mm_measure": "Spike-train Lempel–Ziv complexity",
+    "mm_unit": "normalized LZ",
+    "confidence": 8,
+    "form_source": "MM",
+    "guide": "We threshold the field amplitude envelope at its median and count distinct phrases along the resulting binary sequence, normalized by a shuffle. For ordinal entropy we rank five voltage samples spaced 4 ms apart and count how evenly their possible orderings occur.",
+    "rating_reason": "The two field measures agree. Some of the difference follows from spectral content.",
+    "caption": "The five marked samples form one ordering. The calculation repeats this throughout task segments and across channels. Increasing the spacing changes which voltage fluctuations can affect the ranks."
+  }
+]

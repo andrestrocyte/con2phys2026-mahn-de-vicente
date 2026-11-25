@@ -1,0 +1,158 @@
+{
+  "primary": [
+    {
+      "cutoff_ms": 0.35,
+      "area": 1,
+      "mean_percent": 7.788983854174038,
+      "ci95_low": 2.1822149481723954,
+      "ci95_high": 15.797794977238013,
+      "mice": 18
+    },
+    {
+      "cutoff_ms": 0.35,
+      "area": 2,
+      "mean_percent": 18.652840470558253,
+      "ci95_low": 14.904388708083697,
+      "ci95_high": 22.950056800995423,
+      "mice": 18
+    },
+    {
+      "cutoff_ms": 0.35,
+      "area": 3,
+      "mean_percent": 25.38639896449863,
+      "ci95_low": 20.69528381546801,
+      "ci95_high": 30.477771544164078,
+      "mice": 18
+    }
+  ],
+  "sensitivity": [
+    {
+      "cutoff_ms": 0.45,
+      "area": 1,
+      "mean_percent": 24.30460931022953,
+      "ci95_low": 15.708592877594342,
+      "ci95_high": 34.420983156205935,
+      "mice": 18
+    },
+    {
+      "cutoff_ms": 0.45,
+      "area": 2,
+      "mean_percent": 25.664981985875812,
+      "ci95_low": 19.984905122495864,
+      "ci95_high": 31.459053530514506,
+      "mice": 18
+    },
+    {
+      "cutoff_ms": 0.45,
+      "area": 3,
+      "mean_percent": 40.894637796911866,
+      "ci95_low": 35.0923613913013,
+      "ci95_high": 46.9907513503977,
+      "mice": 18
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "cutoff_ms": 0.35,
+      "first": 3,
+      "second": 2,
+      "mean_difference_pp": 6.733558493940369,
+      "ci98_33_low": -1.1736924503177715,
+      "ci98_33_high": 15.039249292633682,
+      "mice_first_higher": 14,
+      "ties": 1,
+      "paired_t_p": 0.07203181795336697,
+      "bonferroni_t_p": 0.2160954538601009
+    },
+    {
+      "cutoff_ms": 0.35,
+      "first": 3,
+      "second": 1,
+      "mean_difference_pp": 17.59741511032459,
+      "ci98_33_low": 5.417921848077149,
+      "ci98_33_high": 26.77200706352656,
+      "mice_first_higher": 16,
+      "ties": 0,
+      "paired_t_p": 0.0014412724777610282,
+      "bonferroni_t_p": 0.0043238174332830845
+    },
+    {
+      "cutoff_ms": 0.35,
+      "first": 2,
+      "second": 1,
+      "mean_difference_pp": 10.863856616384219,
+      "ci98_33_low": 0.11745072584809924,
+      "ci98_33_high": 18.56528111797541,
+      "mice_first_higher": 16,
+      "ties": 0,
+      "paired_t_p": 0.013947270083711166,
+      "bonferroni_t_p": 0.041841810251133496
+    },
+    {
+      "cutoff_ms": 0.45,
+      "first": 3,
+      "second": 2,
+      "mean_difference_pp": 15.229655811036046,
+      "ci98_33_low": 4.971735214544126,
+      "ci98_33_high": 25.37699030529661,
+      "mice_first_higher": 15,
+      "ties": 0,
+      "paired_t_p": 0.002988275489524516,
+      "bonferroni_t_p": 0.008964826468573547
+    },
+    {
+      "cutoff_ms": 0.45,
+      "first": 3,
+      "second": 1,
+      "mean_difference_pp": 16.590028486682332,
+      "ci98_33_low": 4.569497699594076,
+      "ci98_33_high": 28.29578506214519,
+      "mice_first_higher": 16,
+      "ties": 0,
+      "paired_t_p": 0.004645110609654512,
+      "bonferroni_t_p": 0.013935331828963535
+    },
+    {
+      "cutoff_ms": 0.45,
+      "first": 2,
+      "second": 1,
+      "mean_difference_pp": 1.3603726756462855,
+      "ci98_33_low": -12.462874181172861,
+      "ci98_33_high": 12.607873420125333,
+      "mice_first_higher": 12,
+      "ties": 0,
+      "paired_t_p": 0.8029467186363838,
+      "bonferroni_t_p": 1
+    }
+  ],
+  "released_units": 1449,
+  "classifiable_units": 1448,
+  "exclusions": [
+    {
+      "mouse": 14,
+      "area": 1,
+      "cluster_id": 250,
+      "released_unit_index": 8,
+      "classifiable": false,
+      "eligibility_reason": "trough_at_or_near_boundary",
+      "trough_sample": 126,
+      "peak_sample": 127,
+      "width_samples": 1,
+      "trough_to_peak_ms": 0.03333333333333333,
+      "narrow_035": false,
+      "narrow_045": false,
+      "trough_uv": -5.069676603852713,
+      "peak_uv": -3.132171400466177,
+      "post_trough_search_samples": 2,
+      "recording_rate_hz": 9.749583412891955,
+      "spikes": 41155,
+      "isi_below_2ms_fraction": 0.03102979054283909,
+      "cv2": 0.9294507897311614,
+      "quality_label": "not supplied",
+      "biological_class": "unvalidated"
+    }
+  ],
+  "conclusion": "Area 3 has the highest mean narrow-waveform fraction. At 0.35 ms it exceeds Area 1 but is not separated from Area 2 by the original paired decision rule. Results depend on the cutoff; this is not a measurement of anatomical interneuron density.",
+  "biological_identity": "Unvalidated. Extracellular waveform width supports a putative class proxy only.",
+  "quality": "No extra sorting-QC filter. One supplied waveform fails the original boundary criterion."
+}

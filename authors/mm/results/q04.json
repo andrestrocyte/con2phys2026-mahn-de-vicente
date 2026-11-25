@@ -1,0 +1,106 @@
+{
+  "question": 4,
+  "answer": "Not enough data / no differences",
+  "top": 3,
+  "runner_up": 2,
+  "diff_ci_top_vs_runner_up": [
+    -0.03230273593182104,
+    0.036649857582625865
+  ],
+  "p_top_ranked_first": 0.5896,
+  "units": "Pearson r (Fisher-z averaged)",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 0.02573126557180368,
+      "ci_low": 0.01929816826195362,
+      "ci_high": 0.03292609743497925
+    },
+    {
+      "area": 2.0,
+      "mean": 0.07847463722709631,
+      "ci_low": 0.051552670191984076,
+      "ci_high": 0.10894086957880184
+    },
+    {
+      "area": 3.0,
+      "mean": 0.08175600874024615,
+      "ci_low": 0.06116745126597976,
+      "ci_high": 0.10281827836143789
+    }
+  ],
+  "method": "All units; spike counts in 100 ms bins over the whole recording, minus a centred 10 s moving average per unit (removes slow drift/arousal). Pearson r for every within-area unit pair; Fisher z averaged (mean of mouse means), hierarchical bootstrap 95% CI (mice, pairs); table back-transformed to r. Checks: pairs subsampled to equal firing-rate distributions across areas; mean |r|.",
+  "checks": {
+    "n_pairs": {
+      "1": 10804,
+      "2": 4508,
+      "3": 2032
+    },
+    "rate_matched_answer": "Not enough data / no differences",
+    "rate_matched_r": {
+      "1": 0.0263,
+      "2": 0.0795,
+      "3": 0.0819
+    },
+    "n_pairs_r_gt_0.8": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "excl_r_gt_0.8_answer": "Not enough data / no differences",
+    "excl_r_gt_0.8_r": {
+      "1": 0.0257,
+      "2": 0.0785,
+      "3": 0.0818
+    },
+    "abs_r_answer": "Not enough data / no differences",
+    "abs_r_means": {
+      "1": 0.0331,
+      "2": 0.0891,
+      "3": 0.1006
+    },
+    "pairwise_z": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": -0.05272,
+        "ci_low": -0.08335,
+        "ci_high": -0.0248,
+        "p_boot": 0.0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": -0.0562,
+        "ci_low": -0.08102,
+        "ci_high": -0.03118,
+        "p_boot": 0.0
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -0.00348,
+        "ci_low": -0.03665,
+        "ci_high": 0.0323,
+        "p_boot": 0.8208
+      }
+    ],
+    "lmm": {
+      "contrast": "3 - 2",
+      "estimate": 0.002573544436352352,
+      "ci": [
+        -0.026055669283728503,
+        0.031202758156433204
+      ],
+      "p": 0.8601481550103836,
+      "answer": "Not enough data / no differences",
+      "group_means": {
+        "2": 0.0793989763308447,
+        "1": 0.025676576782960446,
+        "3": 0.08197252076719705
+      },
+      "nested_mouse_x_group": true,
+      "converged": true
+    }
+  }
+}

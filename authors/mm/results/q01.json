@@ -1,0 +1,90 @@
+{
+  "question": 1,
+  "answer": 2,
+  "top": 2,
+  "runner_up": 3,
+  "diff_ci_top_vs_runner_up": [
+    -3.354655661585167,
+    -0.46652422237661123
+  ],
+  "p_top_ranked_first": 0.9945,
+  "units": "Hz",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 8.220969614538953,
+      "ci_low": 6.922297474702049,
+      "ci_high": 9.855111890545954
+    },
+    {
+      "area": 2.0,
+      "mean": 5.4844690636200335,
+      "ci_low": 4.550166775033374,
+      "ci_high": 6.437428269170435
+    },
+    {
+      "area": 3.0,
+      "mean": 7.350425202052214,
+      "ci_low": 6.186903745370738,
+      "ci_high": 8.630774209716439
+    }
+  ],
+  "method": "1,247 single units: Hill et al. (2011) contamination <= 0.1 and duplicates removed (cross-correlogram shared-spike test). No presence criterion for this question: it removes units that are silent for parts of the recording (mostly low-rate units) and so biases a firing-rate comparison upward. Firing rate per unit = spike count / full recording duration (LFP length). Mean = mean of per-mouse area means (each mouse weighted equally); 95% CI from a hierarchical bootstrap (10,000 resamples of mice, then units within mice; same mouse draw for all areas). Answer only if the CI of the difference between the lowest and second-lowest area excludes 0. Checks: log10 rates; 'good' units only (1,153; also present in >= 90% of minutes).",
+  "checks": {
+    "log10_rate_answer": 2,
+    "geometric_mean_hz": {
+      "1": 6.206,
+      "2": 3.279,
+      "3": 4.928
+    },
+    "good_units_answer": "Not enough data / no differences",
+    "good_units_means_hz": {
+      "1": 8.324,
+      "2": 6.321,
+      "3": 7.534
+    },
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": 2.7564,
+        "ci_low": 1.1337,
+        "ci_high": 4.6936,
+        "p_boot": 0.0006
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": 0.8818,
+        "ci_low": -1.1613,
+        "ci_high": 3.1106,
+        "p_boot": 0.4022
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -1.8746,
+        "ci_low": -3.3547,
+        "ci_high": -0.4665,
+        "p_boot": 0.0104
+      }
+    ],
+    "lmm": {
+      "contrast": "2 - 3",
+      "estimate": -1.5205803948742493,
+      "ci": [
+        -3.020520719406237,
+        -0.02064007034226134
+      ],
+      "p": 0.046929683106726655,
+      "answer": 2,
+      "group_means": {
+        "3": 7.22872246262543,
+        "1": 8.131431404396688,
+        "2": 5.70814206775118
+      },
+      "nested_mouse_x_group": true,
+      "converged": true
+    }
+  }
+}

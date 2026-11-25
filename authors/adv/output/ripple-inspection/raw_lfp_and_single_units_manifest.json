@@ -1,0 +1,27 @@
+{
+  "figure": "raw_lfp_and_single_units",
+  "caption": "Earliest passing and earliest failing LFP candidate in Mouse 1 Area 1, with all 59 released local units. Raw LFP is median-centered only; filtering is applied only in the separately labeled bandpass row. Spectrogram uses raw LFP (128 ms Hann, 8 ms step, no FFT zero padding), shared colors; dashed white lines bracket 120\u2013200 Hz. Shading marks the envelope-defined LFP event. Vertical dashed rust lines delimit the \u00b125 ms spike-count window; horizontal rust lines mark the event-specific control-count 90th percentile. Event inclusion is unchanged. Examples are candidates, not confirmed physiological ripples.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black labels",
+  "width_in": 6.75,
+  "height_in": 8.8,
+  "data_tables": {
+    "example_traces.csv": "70a74117a708b91423bf4e037ffddcc58c9317994ebb4e3d1f15fdd0724fd5df",
+    "example_time_frequency.csv": "9f539ef06aba9699061f885fea2fc7791f8f09c67c096714ce39ee91c657f217",
+    "example_spikes.csv": "9f0afc9825a075b81108f4a95f48b60edc38642fa8b36cb2ba9798e62fe73671",
+    "example_population_counts.csv": "cbfc5c1ee2c2e86b8e54538da367f29d3d104e275a99d3b0c746d5a1e1c86ae5"
+  },
+  "source_sha256": {
+    "m01.npz": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+    "m01_lfp.npz": "34da926e0490b42d56f38800e60c72cbda116802eecb8dfd04f7b344f4c5a042",
+    "fields.py": "8988eabdc92c28f46c51210bc5554be5678d2dfa1e34a2b06d5fba305468cb5d"
+  },
+  "plot_script_sha256": "eeaed97ad386af46ede63f0ea6dc86599099e415e4b83589345262869d9fab82",
+  "outputs_sha256": {
+    "raw_lfp_and_single_units.png": "fac778e65daab29178ffa797ce64a036d28e2c995db8f564bd97f93b33b052c4",
+    "raw_lfp_and_single_units.pdf": "a63dfa6e84da5adc95efc70635dc44974eb012f9ddc7d93947ca8ce9deb4e0ca",
+    "raw_lfp_and_single_units.svg": "3650c59b09863f981d826e3d4cb3c6e33efdd1f2d5627518ca5a8bdb578a9f9c"
+  },
+  "inclusion": "All released units in the same anonymous area; no new quality filter",
+  "scope": "Mouse 1, descriptive candidate inspection; no claim of anatomical or physiological ripple identity"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "mouse": 1,
+    "units": 88,
+    "trials": 408,
+    "full_middle_power_relative_error": 5.279961001747324e-08
+  },
+  {
+    "mouse": 2,
+    "units": 79,
+    "trials": 850,
+    "full_middle_power_relative_error": 1.7862781842570286e-07
+  },
+  {
+    "mouse": 3,
+    "units": 85,
+    "trials": 478,
+    "full_middle_power_relative_error": 4.3163228546916343e-08
+  },
+  {
+    "mouse": 4,
+    "units": 57,
+    "trials": 505,
+    "full_middle_power_relative_error": 3.7431142851929167e-08
+  },
+  {
+    "mouse": 5,
+    "units": 129,
+    "trials": 424,
+    "full_middle_power_relative_error": 6.574587052554648e-08
+  },
+  {
+    "mouse": 6,
+    "units": 67,
+    "trials": 471,
+    "full_middle_power_relative_error": 2.8263923312898953e-07
+  },
+  {
+    "mouse": 7,
+    "units": 93,
+    "trials": 476,
+    "full_middle_power_relative_error": 2.423349421132315e-07
+  },
+  {
+    "mouse": 8,
+    "units": 90,
+    "trials": 663,
+    "full_middle_power_relative_error": 1.0565800057094066e-07
+  },
+  {
+    "mouse": 9,
+    "units": 133,
+    "trials": 580,
+    "full_middle_power_relative_error": 9.41824992439777e-08
+  },
+  {
+    "mouse": 10,
+    "units": 41,
+    "trials": 663,
+    "full_middle_power_relative_error": 1.1919112907765594e-07
+  },
+  {
+    "mouse": 11,
+    "units": 73,
+    "trials": 641,
+    "full_middle_power_relative_error": 1.0661684735069343e-07
+  },
+  {
+    "mouse": 12,
+    "units": 42,
+    "trials": 437,
+    "full_middle_power_relative_error": 4.0291670444503325e-08
+  },
+  {
+    "mouse": 13,
+    "units": 114,
+    "trials": 571,
+    "full_middle_power_relative_error": 1.2850262631758369e-08
+  },
+  {
+    "mouse": 14,
+    "units": 44,
+    "trials": 505,
+    "full_middle_power_relative_error": 5.823606707977547e-09
+  },
+  {
+    "mouse": 15,
+    "units": 62,
+    "trials": 458,
+    "full_middle_power_relative_error": 1.0304104081093612e-07
+  },
+  {
+    "mouse": 16,
+    "units": 100,
+    "trials": 626,
+    "full_middle_power_relative_error": 8.820497665595894e-09
+  },
+  {
+    "mouse": 17,
+    "units": 104,
+    "trials": 994,
+    "full_middle_power_relative_error": 1.84271878755915e-07
+  },
+  {
+    "mouse": 18,
+    "units": 48,
+    "trials": 623,
+    "full_middle_power_relative_error": 1.5839570322029317e-08
+  }
+]

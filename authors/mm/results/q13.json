@@ -1,0 +1,151 @@
+{
+  "question": 13,
+  "answer": 1,
+  "top": 1,
+  "runner_up": 2,
+  "diff_ci_top_vs_runner_up": [
+    0.4821359405059487,
+    1.3718331231390062
+  ],
+  "p_top_ranked_first": 0.9994,
+  "units": "participation ratio (of 10 units)",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 8.684333438242206,
+      "ci_low": 8.4845097602123,
+      "ci_high": 8.880681859718733
+    },
+    {
+      "area": 2.0,
+      "mean": 7.783797774627894,
+      "ci_low": 7.3765949032816565,
+      "ci_high": 8.157610334319262
+    },
+    {
+      "area": 3.0,
+      "mean": 7.738383485622227,
+      "ci_low": 7.21626434256638,
+      "ci_high": 8.213657319965701
+    }
+  ],
+  "method": "Within each mouse: firing rate of each unit in every valid trial's stimulus -> outcome window (count / window length). One unit dropped from every within-area pair with 100 ms count correlation r > 0.8 (likely duplicates). 100 random draws of 10 units per area; participation ratio (sum l)^2 / sum l^2 of the units' correlation matrix across trials, averaged over draws. Mouse-area combinations with < 10 units skipped. Mean over mice, bootstrap 95% CI over mice. Check: covariance PR on raw counts.",
+  "checks": {
+    "skipped_mouse_area_n": [
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        4,
+        2,
+        6
+      ],
+      [
+        6,
+        3,
+        8
+      ],
+      [
+        7,
+        2,
+        3
+      ],
+      [
+        10,
+        2,
+        5
+      ],
+      [
+        12,
+        2,
+        8
+      ],
+      [
+        14,
+        2,
+        3
+      ],
+      [
+        16,
+        3,
+        5
+      ],
+      [
+        18,
+        3,
+        9
+      ]
+    ],
+    "duplicates_dropped_per_mouse": {
+      "1": 12,
+      "2": 16,
+      "3": 14,
+      "4": 8,
+      "5": 9,
+      "6": 16,
+      "7": 42,
+      "8": 25,
+      "9": 39,
+      "10": 9,
+      "11": 11,
+      "12": 6,
+      "13": 26,
+      "14": 11,
+      "15": 10,
+      "16": 9,
+      "17": 24,
+      "18": 9
+    },
+    "cov_counts_answer": "Not enough data / no differences",
+    "cov_counts_means": {
+      "1": 1.315,
+      "2": 1.227,
+      "3": 1.282
+    },
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": 0.9016,
+        "ci_low": 0.4821,
+        "ci_high": 1.3718,
+        "p_boot": 0.0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": 0.9483,
+        "ci_low": 0.3348,
+        "ci_high": 1.5628,
+        "p_boot": 0.0012
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": 0.0468,
+        "ci_low": -0.6151,
+        "ci_high": 0.7373,
+        "p_boot": 0.904
+      }
+    ],
+    "lmm": {
+      "contrast": "1 - 2",
+      "estimate": 0.9005774539489051,
+      "ci": [
+        0.38122556794762075,
+        1.4199293399501896
+      ],
+      "p": 0.0006771736833880125,
+      "answer": 1,
+      "group_means": {
+        "2": 7.783755984293301,
+        "1": 8.684333438242206,
+        "3": 7.73841297145863
+      },
+      "nested_mouse_x_group": false,
+      "converged": false
+    }
+  }
+}

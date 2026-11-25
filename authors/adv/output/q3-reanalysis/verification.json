@@ -1,0 +1,10 @@
+{
+  "psd": "Direct two-taper FFT scaling matches independent SciPy periodograms to numerical precision.",
+  "native_context": "All saved matched accepted-event controls independently checked against original trial CSVs for epoch, within-epoch tercile and A/B/C labels.",
+  "spikes": "All saved matched accepted-event and control spike counts, pre-event counts, and increase tags recomputed from retained spike times.",
+  "exclusion": "Control distance, sample size, accepted-event exclusion and rate denominators checked.",
+  "matched_events": 5505,
+  "control_windows": 166444,
+  "figure_hashes": "All figure, table, plot-script, analysis-script and frozen-configuration hashes verified.",
+  "script_sha256": "6ef4da843834b80352d88dbef2aa1556494a8df15d5879ad451a0c90b4052565"
+}

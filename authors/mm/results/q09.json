@@ -1,0 +1,134 @@
+{
+  "question": 9,
+  "answer": 1,
+  "top": 1,
+  "runner_up": 3,
+  "diff_ci_top_vs_runner_up": [
+    0.3977003621660945,
+    0.5549951798871177
+  ],
+  "p_top_ranked_first": 1.0,
+  "units": "aperiodic slope 30-50 Hz (log-log; flatter = more excitation)",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": -0.9249114082321579,
+      "ci_low": -1.0307169064091537,
+      "ci_high": -0.8136274692754624
+    },
+    {
+      "area": 2.0,
+      "mean": -1.604129284790256,
+      "ci_low": -1.713824128640541,
+      "ci_high": -1.4918612748013764
+    },
+    {
+      "area": 3.0,
+      "mean": -1.3911721805585526,
+      "ci_low": -1.4730326266446385,
+      "ci_high": -1.3082858706943965
+    }
+  ],
+  "method": "Aperiodic (1/f) slope of the LFP power spectrum as an E/I proxy (Gao et al. 2017: more excitation -> flatter spectrum): Welch PSD over the whole recording (2 s Hann windows, median), linear fit of log10 power vs log10 frequency at 30-50 Hz per channel (bins within 2 Hz of a notched mains peak left out); mean of mouse means, hierarchical bootstrap 95% CI (mice, channels). Highest = least negative slope. Check: functional E/I (fE/I, Bruining et al. 2020) on the 4-10 Hz amplitude envelope, 5 s windows, channels with DFA exponent > 0.6 only. fE/I requires long-range temporal correlations; here the envelopes sit at the DFA threshold (median DFA 0.59), so 55% of channels were excluded; fE/I ranked area 3 (0.86) > area 1 (0.83) > area 2 (0.75) (Not enough data / no differences). LFP after a quality screen: channels whose spectrum deviates from their probe neighbours or that correlate poorly with them were removed (robust z beyond 5), mouse 2 (all areas) and area 1 of mouse 13 were excluded (poor neighbour correlation throughout), and each mouse's own mains peaks (50/100 Hz or 60/120 Hz) were removed with a zero-phase notch (Q = 30).",
+  "checks": {
+    "fei_answer": "Not enough data / no differences",
+    "fei_means": {
+      "1": 0.826,
+      "2": 0.746,
+      "3": 0.858
+    },
+    "fei_ci": {
+      "1": [
+        0.748,
+        0.92
+      ],
+      "2": [
+        0.643,
+        0.863
+      ],
+      "3": [
+        0.787,
+        0.956
+      ]
+    },
+    "fraction_channels_excluded_dfa": {
+      "1": 0.603,
+      "2": 0.51,
+      "3": 0.559
+    },
+    "median_dfa_by_area": {
+      "1": 0.581,
+      "2": 0.599,
+      "3": 0.594
+    },
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": 0.6792,
+        "ci_low": 0.591,
+        "ci_high": 0.7672,
+        "p_boot": 0.0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": 0.4663,
+        "ci_low": 0.3977,
+        "ci_high": 0.555,
+        "p_boot": 0.0
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -0.2129,
+        "ci_low": -0.2936,
+        "ci_high": -0.1347,
+        "p_boot": 0.0
+      }
+    ],
+    "fei_pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": 0.0797,
+        "ci_low": -0.0075,
+        "ci_high": 0.1626,
+        "p_boot": 0.0738
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": -0.0333,
+        "ci_low": -0.1456,
+        "ci_high": 0.0752,
+        "p_boot": 0.5402
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -0.113,
+        "ci_low": -0.2485,
+        "ci_high": 0.0154,
+        "p_boot": 0.0844
+      }
+    ],
+    "lmm": {
+      "contrast": "1 - 3",
+      "estimate": 0.4655097842893451,
+      "ci": [
+        0.31616493431994175,
+        0.6148546342587484
+      ],
+      "p": 1.0011139588360358e-09,
+      "answer": 1,
+      "group_means": {
+        "3": -1.3912275174762547,
+        "1": -0.9257177331869096,
+        "2": -1.604618224152538
+      },
+      "nested_mouse_x_group": true,
+      "converged": true
+    }
+  }
+}

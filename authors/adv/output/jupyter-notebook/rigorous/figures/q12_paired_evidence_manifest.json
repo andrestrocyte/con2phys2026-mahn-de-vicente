@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Individual mice and cohort means",
+      "x": "",
+      "y": "balanced recall (%)"
+    },
+    "panel2": {
+      "title": "Paired differences and 98.33% intervals",
+      "x": "balanced recall (%)",
+      "y": ""
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.75
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q12_paired_evidence.pdf": "7b42cef5e79598e1f3e1871d019f40dc21fc8813f0853aa13397a500d2ba287a",
+    "q12_paired_evidence.png": "c742e29b44616b024e081d820450bb26b6913ae5c6cc58d42222420d9399d2b3",
+    "q12_paired_evidence.svg": "319d4c8b5dd1bed508808a63d9dcb696adb988d23e72c311590a826740bb38d5",
+    "q12_paired_evidence_plot_data.npz": "9603d5b1fc064c51e04513ecd08319cdc64ce8eafd5c8748d69c721fe2866f42"
+  }
+}

@@ -1,0 +1,1582 @@
+author,kind,mouse,group,value,unit,lower,upper,q
+MM,mouse,1.0,Area 1,9.607289842845375,Hz,,,1
+MM,mouse,1.0,Area 2,6.369144095925529,Hz,,,1
+MM,mouse,1.0,Area 3,11.348604865351648,Hz,,,1
+MM,mouse,2.0,Area 1,9.672089525500926,Hz,,,1
+MM,mouse,2.0,Area 2,5.483193968243194,Hz,,,1
+MM,mouse,2.0,Area 3,7.783275244060151,Hz,,,1
+MM,mouse,3.0,Area 1,7.355835331076652,Hz,,,1
+MM,mouse,3.0,Area 2,5.423639206150573,Hz,,,1
+MM,mouse,3.0,Area 3,5.7716466608590276,Hz,,,1
+MM,mouse,4.0,Area 1,5.486762733732636,Hz,,,1
+MM,mouse,4.0,Area 2,5.554586841462228,Hz,,,1
+MM,mouse,4.0,Area 3,9.507626632396216,Hz,,,1
+MM,mouse,5.0,Area 1,9.482681720989676,Hz,,,1
+MM,mouse,5.0,Area 2,9.24979331337275,Hz,,,1
+MM,mouse,5.0,Area 3,6.439124949801567,Hz,,,1
+MM,mouse,6.0,Area 1,9.348816679163852,Hz,,,1
+MM,mouse,6.0,Area 2,3.564879515779962,Hz,,,1
+MM,mouse,6.0,Area 3,5.546014187550321,Hz,,,1
+MM,mouse,7.0,Area 1,6.038870791880172,Hz,,,1
+MM,mouse,7.0,Area 2,3.484873735957381,Hz,,,1
+MM,mouse,7.0,Area 3,8.1487552869922,Hz,,,1
+MM,mouse,8.0,Area 1,9.720585966489924,Hz,,,1
+MM,mouse,8.0,Area 2,5.272076446374491,Hz,,,1
+MM,mouse,8.0,Area 3,5.935319648897939,Hz,,,1
+MM,mouse,9.0,Area 1,6.371894104939379,Hz,,,1
+MM,mouse,9.0,Area 2,6.912432515838575,Hz,,,1
+MM,mouse,9.0,Area 3,6.876413755314229,Hz,,,1
+MM,mouse,10.0,Area 1,7.441002468271808,Hz,,,1
+MM,mouse,10.0,Area 2,3.6187473229334817,Hz,,,1
+MM,mouse,10.0,Area 3,4.397557326615897,Hz,,,1
+MM,mouse,11.0,Area 1,5.050500428310991,Hz,,,1
+MM,mouse,11.0,Area 2,5.159686712080408,Hz,,,1
+MM,mouse,11.0,Area 3,6.407653006510585,Hz,,,1
+MM,mouse,12.0,Area 1,11.619969504587534,Hz,,,1
+MM,mouse,12.0,Area 2,5.784351547468619,Hz,,,1
+MM,mouse,12.0,Area 3,8.461840134067433,Hz,,,1
+MM,mouse,13.0,Area 1,5.0119061555541,Hz,,,1
+MM,mouse,13.0,Area 2,3.0479714623438707,Hz,,,1
+MM,mouse,13.0,Area 3,9.939811016904274,Hz,,,1
+MM,mouse,14.0,Area 1,15.908028811355493,Hz,,,1
+MM,mouse,14.0,Area 2,2.9526091426410908,Hz,,,1
+MM,mouse,14.0,Area 3,3.755893457935955,Hz,,,1
+MM,mouse,15.0,Area 1,5.108299531351824,Hz,,,1
+MM,mouse,15.0,Area 2,7.60829861908799,Hz,,,1
+MM,mouse,15.0,Area 3,9.798591303039606,Hz,,,1
+MM,mouse,16.0,Area 1,8.45501416291671,Hz,,,1
+MM,mouse,16.0,Area 2,5.997097521605403,Hz,,,1
+MM,mouse,16.0,Area 3,8.556757649426414,Hz,,,1
+MM,mouse,17.0,Area 1,5.6626838359390925,Hz,,,1
+MM,mouse,17.0,Area 2,6.611644280782742,Hz,,,1
+MM,mouse,17.0,Area 3,6.0091442653386515,Hz,,,1
+MM,mouse,18.0,Area 1,10.635221466795032,Hz,,,1
+MM,mouse,18.0,Area 2,6.625416897112307,Hz,,,1
+MM,mouse,18.0,Area 3,7.623624245877752,Hz,,,1
+MM,reported estimate,,Area 1,8.220969614538953,Hz,6.922297474702049,9.855111890545954,1
+MM,reported estimate,,Area 2,5.4844690636200335,Hz,4.550166775033374,6.437428269170435,1
+MM,reported estimate,,Area 3,7.350425202052214,Hz,6.186903745370738,8.630774209716439,1
+AdV,mouse,1.0,Area 1,9.304282408360462,Hz,,,1
+AdV,mouse,1.0,Area 2,5.689787375668368,Hz,,,1
+AdV,mouse,1.0,Area 3,11.348604865351648,Hz,,,1
+AdV,mouse,2.0,Area 1,8.599095517152051,Hz,,,1
+AdV,mouse,2.0,Area 2,5.136099880613764,Hz,,,1
+AdV,mouse,2.0,Area 3,6.440245459785564,Hz,,,1
+AdV,mouse,3.0,Area 1,7.535896406847825,Hz,,,1
+AdV,mouse,3.0,Area 2,5.2759998219533815,Hz,,,1
+AdV,mouse,3.0,Area 3,5.251534661485615,Hz,,,1
+AdV,mouse,4.0,Area 1,5.354319199264751,Hz,,,1
+AdV,mouse,4.0,Area 2,5.554586841462229,Hz,,,1
+AdV,mouse,4.0,Area 3,9.619201363991971,Hz,,,1
+AdV,mouse,5.0,Area 1,9.531561084111532,Hz,,,1
+AdV,mouse,5.0,Area 2,9.015495522315938,Hz,,,1
+AdV,mouse,5.0,Area 3,6.103559835295986,Hz,,,1
+AdV,mouse,6.0,Area 1,9.490167640787227,Hz,,,1
+AdV,mouse,6.0,Area 2,3.9541862940191983,Hz,,,1
+AdV,mouse,6.0,Area 3,5.763967368521422,Hz,,,1
+AdV,mouse,7.0,Area 1,6.062350765314777,Hz,,,1
+AdV,mouse,7.0,Area 2,3.191938340501987,Hz,,,1
+AdV,mouse,7.0,Area 3,8.135772150426526,Hz,,,1
+AdV,mouse,8.0,Area 1,9.885800629710706,Hz,,,1
+AdV,mouse,8.0,Area 2,4.263477543748198,Hz,,,1
+AdV,mouse,8.0,Area 3,5.581892083971371,Hz,,,1
+AdV,mouse,9.0,Area 1,5.945834428256297,Hz,,,1
+AdV,mouse,9.0,Area 2,6.106539497217398,Hz,,,1
+AdV,mouse,9.0,Area 3,6.7479584251446765,Hz,,,1
+AdV,mouse,10.0,Area 1,7.213194348993394,Hz,,,1
+AdV,mouse,10.0,Area 2,3.6187473229334817,Hz,,,1
+AdV,mouse,10.0,Area 3,4.181190162316183,Hz,,,1
+AdV,mouse,11.0,Area 1,4.788030294155691,Hz,,,1
+AdV,mouse,11.0,Area 2,4.9961587523864095,Hz,,,1
+AdV,mouse,11.0,Area 3,5.940816014322503,Hz,,,1
+AdV,mouse,12.0,Area 1,11.522355651200511,Hz,,,1
+AdV,mouse,12.0,Area 2,4.91915696348618,Hz,,,1
+AdV,mouse,12.0,Area 3,8.461840134067433,Hz,,,1
+AdV,mouse,13.0,Area 1,4.95170838575271,Hz,,,1
+AdV,mouse,13.0,Area 2,2.9608650071112055,Hz,,,1
+AdV,mouse,13.0,Area 3,9.12549585904749,Hz,,,1
+AdV,mouse,14.0,Area 1,13.902648779624696,Hz,,,1
+AdV,mouse,14.0,Area 2,3.504448728633475,Hz,,,1
+AdV,mouse,14.0,Area 3,3.6882972543865424,Hz,,,1
+AdV,mouse,15.0,Area 1,5.179127974671744,Hz,,,1
+AdV,mouse,15.0,Area 2,8.180057133496335,Hz,,,1
+AdV,mouse,15.0,Area 3,7.702530260182337,Hz,,,1
+AdV,mouse,16.0,Area 1,8.135708374475048,Hz,,,1
+AdV,mouse,16.0,Area 2,6.294507604401897,Hz,,,1
+AdV,mouse,16.0,Area 3,8.358486606970812,Hz,,,1
+AdV,mouse,17.0,Area 1,5.993790150176255,Hz,,,1
+AdV,mouse,17.0,Area 2,6.026719417846182,Hz,,,1
+AdV,mouse,17.0,Area 3,5.919918824281812,Hz,,,1
+AdV,mouse,18.0,Area 1,10.467203428765098,Hz,,,1
+AdV,mouse,18.0,Area 2,6.870782252274532,Hz,,,1
+AdV,mouse,18.0,Area 3,7.425974963516654,Hz,,,1
+AdV,reported estimate,,Area 1,7.992393081534488,Hz,6.8841252743708266,9.167267303482,1
+AdV,reported estimate,,Area 2,5.308864127781676,Hz,4.596405489636879,6.073838538171424,1
+AdV,reported estimate,,Area 3,6.988738127392585,Hz,6.134413509374153,7.867859806813663,1
+MM,mouse,1.0,Area 1,1468.8964351290613,µV²,,,2
+MM,mouse,1.0,Area 2,11523.706714173226,µV²,,,2
+MM,mouse,1.0,Area 3,51413.70430995565,µV²,,,2
+MM,mouse,3.0,Area 1,977.720303192093,µV²,,,2
+MM,mouse,3.0,Area 2,11676.40156400968,µV²,,,2
+MM,mouse,3.0,Area 3,70875.32411307767,µV²,,,2
+MM,mouse,4.0,Area 1,1030.037760570579,µV²,,,2
+MM,mouse,4.0,Area 2,5520.037920632563,µV²,,,2
+MM,mouse,4.0,Area 3,39861.29091253566,µV²,,,2
+MM,mouse,5.0,Area 1,1537.70235446555,µV²,,,2
+MM,mouse,5.0,Area 2,12214.99906351899,µV²,,,2
+MM,mouse,5.0,Area 3,54486.89101735991,µV²,,,2
+MM,mouse,6.0,Area 1,798.0283843108574,µV²,,,2
+MM,mouse,6.0,Area 2,5909.757900365946,µV²,,,2
+MM,mouse,6.0,Area 3,61775.049340778045,µV²,,,2
+MM,mouse,7.0,Area 1,1873.6001576489,µV²,,,2
+MM,mouse,7.0,Area 2,9915.690671140324,µV²,,,2
+MM,mouse,7.0,Area 3,49894.873604342254,µV²,,,2
+MM,mouse,8.0,Area 1,1106.6942234653884,µV²,,,2
+MM,mouse,8.0,Area 2,9030.509903433958,µV²,,,2
+MM,mouse,8.0,Area 3,47310.558973837906,µV²,,,2
+MM,mouse,9.0,Area 1,1069.2669422047989,µV²,,,2
+MM,mouse,9.0,Area 2,14626.321957761424,µV²,,,2
+MM,mouse,9.0,Area 3,63748.62198975086,µV²,,,2
+MM,mouse,10.0,Area 1,1085.0060689641782,µV²,,,2
+MM,mouse,10.0,Area 2,6815.136132197959,µV²,,,2
+MM,mouse,10.0,Area 3,47442.75238499948,µV²,,,2
+MM,mouse,11.0,Area 1,1071.263342577471,µV²,,,2
+MM,mouse,11.0,Area 2,8375.623114325572,µV²,,,2
+MM,mouse,11.0,Area 3,65627.0655239633,µV²,,,2
+MM,mouse,12.0,Area 1,1766.5301270584575,µV²,,,2
+MM,mouse,12.0,Area 2,9486.709868036236,µV²,,,2
+MM,mouse,12.0,Area 3,58840.27829763081,µV²,,,2
+MM,mouse,13.0,Area 1,,µV²,,,2
+MM,mouse,13.0,Area 2,8286.88301686665,µV²,,,2
+MM,mouse,13.0,Area 3,55887.23924008209,µV²,,,2
+MM,mouse,14.0,Area 1,598.3299689751226,µV²,,,2
+MM,mouse,14.0,Area 2,11885.539884021557,µV²,,,2
+MM,mouse,14.0,Area 3,50479.11552732805,µV²,,,2
+MM,mouse,15.0,Area 1,1224.413770804584,µV²,,,2
+MM,mouse,15.0,Area 2,9179.569937950824,µV²,,,2
+MM,mouse,15.0,Area 3,56989.51529207623,µV²,,,2
+MM,mouse,16.0,Area 1,1972.0825596088728,µV²,,,2
+MM,mouse,16.0,Area 2,5578.091915001532,µV²,,,2
+MM,mouse,16.0,Area 3,47422.49602271472,µV²,,,2
+MM,mouse,17.0,Area 1,402.7181298927815,µV²,,,2
+MM,mouse,17.0,Area 2,2454.4789453009766,µV²,,,2
+MM,mouse,17.0,Area 3,48502.351879713664,µV²,,,2
+MM,mouse,18.0,Area 1,519.4306847964759,µV²,,,2
+MM,mouse,18.0,Area 2,4266.360408910129,µV²,,,2
+MM,mouse,18.0,Area 3,26909.443546110655,µV²,,,2
+MM,reported estimate,,Area 1,1156.3575758540733,µV²,928.1295914473144,1395.4999255330297,2
+MM,reported estimate,,Area 2,8632.106995155737,µV²,7158.119171638052,10074.817975861546,2
+MM,reported estimate,,Area 3,52792.151292721,µV²,47342.41401128365,57960.83292770401,2
+AdV,mouse,1.0,Area 1,1680.3907471845446,µV²,,,2
+AdV,mouse,1.0,Area 2,13285.208844138198,µV²,,,2
+AdV,mouse,1.0,Area 3,55220.36798507625,µV²,,,2
+AdV,mouse,2.0,Area 1,17197.703719440404,µV²,,,2
+AdV,mouse,2.0,Area 2,23251.954819075385,µV²,,,2
+AdV,mouse,2.0,Area 3,46368.24586305936,µV²,,,2
+AdV,mouse,3.0,Area 1,1172.0073460117926,µV²,,,2
+AdV,mouse,3.0,Area 2,13483.528101450776,µV²,,,2
+AdV,mouse,3.0,Area 3,79890.15293279852,µV²,,,2
+AdV,mouse,4.0,Area 1,1300.1636017806463,µV²,,,2
+AdV,mouse,4.0,Area 2,6617.038287674385,µV²,,,2
+AdV,mouse,4.0,Area 3,42386.36969080513,µV²,,,2
+AdV,mouse,5.0,Area 1,1791.2162987422498,µV²,,,2
+AdV,mouse,5.0,Area 2,13431.635165206402,µV²,,,2
+AdV,mouse,5.0,Area 3,52301.78606257458,µV²,,,2
+AdV,mouse,6.0,Area 1,1026.0157772993114,µV²,,,2
+AdV,mouse,6.0,Area 2,7595.053572173605,µV²,,,2
+AdV,mouse,6.0,Area 3,68828.78570614017,µV²,,,2
+AdV,mouse,7.0,Area 1,2723.4701549527786,µV²,,,2
+AdV,mouse,7.0,Area 2,12530.44645821433,µV²,,,2
+AdV,mouse,7.0,Area 3,61295.091034553814,µV²,,,2
+AdV,mouse,8.0,Area 1,1897.6915918308043,µV²,,,2
+AdV,mouse,8.0,Area 2,10198.68890291978,µV²,,,2
+AdV,mouse,8.0,Area 3,51235.13082077642,µV²,,,2
+AdV,mouse,9.0,Area 1,1516.9998747917764,µV²,,,2
+AdV,mouse,9.0,Area 2,20330.03111042338,µV²,,,2
+AdV,mouse,9.0,Area 3,84240.1379664971,µV²,,,2
+AdV,mouse,10.0,Area 1,1534.6532041192263,µV²,,,2
+AdV,mouse,10.0,Area 2,8504.596110681106,µV²,,,2
+AdV,mouse,10.0,Area 3,53407.76881486893,µV²,,,2
+AdV,mouse,11.0,Area 1,1614.535042696967,µV²,,,2
+AdV,mouse,11.0,Area 2,10908.071157444963,µV²,,,2
+AdV,mouse,11.0,Area 3,78378.19867031058,µV²,,,2
+AdV,mouse,12.0,Area 1,2231.554664864989,µV²,,,2
+AdV,mouse,12.0,Area 2,12670.09341887615,µV²,,,2
+AdV,mouse,12.0,Area 3,64580.79363270361,µV²,,,2
+AdV,mouse,13.0,Area 1,3706.281347302744,µV²,,,2
+AdV,mouse,13.0,Area 2,10280.090324892686,µV²,,,2
+AdV,mouse,13.0,Area 3,58211.86251549667,µV²,,,2
+AdV,mouse,14.0,Area 1,803.4336986556207,µV²,,,2
+AdV,mouse,14.0,Area 2,16507.419080780714,µV²,,,2
+AdV,mouse,14.0,Area 3,57059.51931109952,µV²,,,2
+AdV,mouse,15.0,Area 1,1566.1469565664277,µV²,,,2
+AdV,mouse,15.0,Area 2,11434.722642440263,µV²,,,2
+AdV,mouse,15.0,Area 3,56827.136563660024,µV²,,,2
+AdV,mouse,16.0,Area 1,2404.726890630522,µV²,,,2
+AdV,mouse,16.0,Area 2,6123.280842373902,µV²,,,2
+AdV,mouse,16.0,Area 3,52567.39685519404,µV²,,,2
+AdV,mouse,17.0,Area 1,731.0520938608178,µV²,,,2
+AdV,mouse,17.0,Area 2,3115.277535936656,µV²,,,2
+AdV,mouse,17.0,Area 3,56688.49291639424,µV²,,,2
+AdV,mouse,18.0,Area 1,569.2630394849018,µV²,,,2
+AdV,mouse,18.0,Area 2,4628.6344666989135,µV²,,,2
+AdV,mouse,18.0,Area 3,34186.67370813044,µV²,,,2
+AdV,reported estimate,,Area 1,2525.961447234252,µV²,1411.0959823141136,4430.387171275194,2
+AdV,reported estimate,,Area 2,11383.098380077869,µV²,9150.357450163649,13790.32260103157,2
+AdV,reported estimate,,Area 3,58537.43950278553,µV²,52939.60470962413,64448.17390918853,2
+MM,mouse,1.0,Area 1,0.2506735359173398,Validated events/min,,,3
+MM,mouse,1.0,Area 2,0.1432420205241941,Validated events/min,,,3
+MM,mouse,1.0,Area 3,0.7162101026209708,Validated events/min,,,3
+MM,mouse,3.0,Area 1,0.2778697239486165,Validated events/min,,,3
+MM,mouse,3.0,Area 2,0.2486202793224464,Validated events/min,,,3
+MM,mouse,3.0,Area 3,2.6178252940422295,Validated events/min,,,3
+MM,mouse,4.0,Area 1,1.2048205020797134,Validated events/min,,,3
+MM,mouse,4.0,Area 2,1.006558900471659,Validated events/min,,,3
+MM,mouse,4.0,Area 3,2.180877617688595,Validated events/min,,,3
+MM,mouse,5.0,Area 1,0.9697619003638916,Validated events/min,,,3
+MM,mouse,5.0,Area 2,0.4002191969755743,Validated events/min,,,3
+MM,mouse,5.0,Area 3,0.9851549464014138,Validated events/min,,,3
+MM,mouse,6.0,Area 1,1.1509823690940924,Validated events/min,,,3
+MM,mouse,6.0,Area 2,0.2708193809633158,Validated events/min,,,3
+MM,mouse,6.0,Area 3,1.9465143006738328,Validated events/min,,,3
+MM,mouse,7.0,Area 1,0.4645300349636272,Validated events/min,,,3
+MM,mouse,7.0,Area 2,0.2477493519806012,Validated events/min,,,3
+MM,mouse,7.0,Area 3,2.312327285152278,Validated events/min,,,3
+MM,mouse,8.0,Area 1,1.448109204673428,Validated events/min,,,3
+MM,mouse,8.0,Area 2,0.6594068699852216,Validated events/min,,,3
+MM,mouse,8.0,Area 3,2.0299387958368587,Validated events/min,,,3
+MM,mouse,9.0,Area 1,1.5266440488479125,Validated events/min,,,3
+MM,mouse,9.0,Area 2,0.4932234619354793,Validated events/min,,,3
+MM,mouse,9.0,Area 3,3.7109193802764633,Validated events/min,,,3
+MM,mouse,10.0,Area 1,0.3644533376283963,Validated events/min,,,3
+MM,mouse,10.0,Area 2,0.2116180670100365,Validated events/min,,,3
+MM,mouse,10.0,Area 3,1.5283527061835975,Validated events/min,,,3
+MM,mouse,11.0,Area 1,0.5491166543420484,Validated events/min,,,3
+MM,mouse,11.0,Area 2,0.2745583271710242,Validated events/min,,,3
+MM,mouse,11.0,Area 3,1.5924382975919404,Validated events/min,,,3
+MM,mouse,12.0,Area 1,3.4450854201369534,Validated events/min,,,3
+MM,mouse,12.0,Area 2,1.6060718506688287,Validated events/min,,,3
+MM,mouse,12.0,Area 3,2.476538273550408,Validated events/min,,,3
+MM,mouse,13.0,Area 1,,Validated events/min,,,3
+MM,mouse,13.0,Area 2,0.0,Validated events/min,,,3
+MM,mouse,13.0,Area 3,1.6600046127561805,Validated events/min,,,3
+MM,mouse,14.0,Area 1,1.5635342127344647,Validated events/min,,,3
+MM,mouse,14.0,Area 2,0.3837765794893686,Validated events/min,,,3
+MM,mouse,14.0,Area 3,3.283421846742376,Validated events/min,,,3
+MM,mouse,15.0,Area 1,0.1829740603773738,Validated events/min,,,3
+MM,mouse,15.0,Area 2,0.0609913534591246,Validated events/min,,,3
+MM,mouse,15.0,Area 3,1.006357332075556,Validated events/min,,,3
+MM,mouse,16.0,Area 1,1.5852223900147675,Validated events/min,,,3
+MM,mouse,16.0,Area 2,1.6090603206916816,Validated events/min,,,3
+MM,mouse,16.0,Area 3,0.7747327469996985,Validated events/min,,,3
+MM,mouse,17.0,Area 1,0.9724856037399018,Validated events/min,,,3
+MM,mouse,17.0,Area 2,0.1190798698457022,Validated events/min,,,3
+MM,mouse,17.0,Area 3,1.8953545950440944,Validated events/min,,,3
+MM,mouse,18.0,Area 1,1.6759682906799402,Validated events/min,,,3
+MM,mouse,18.0,Area 2,0.4888240847816492,Validated events/min,,,3
+MM,mouse,18.0,Area 3,0.5586560968933134,Validated events/min,,,3
+MM,reported estimate,,Area 1,1.1020144555964042,Validated events/min,0.7529431988088582,1.5158610489291142,3
+MM,reported estimate,,Area 2,0.4837541126632886,Validated events/min,0.282788029361799,0.7295907270883679,3
+MM,reported estimate,,Area 3,1.839742601795871,Validated events/min,1.4370957721690512,2.252355094001543,3
+AdV,mouse,1.0,Area 1,0.3585330262697148,Candidates/min,,,3
+AdV,mouse,1.0,Area 2,0.484019585464115,Candidates/min,,,3
+AdV,mouse,1.0,Area 3,0.8784059143608013,Candidates/min,,,3
+AdV,mouse,2.0,Area 1,11.828498382664606,Candidates/min,,,3
+AdV,mouse,2.0,Area 2,10.48698929673536,Candidates/min,,,3
+AdV,mouse,2.0,Area 3,1.0448291919256631,Candidates/min,,,3
+AdV,mouse,3.0,Area 1,0.5270038222416108,Candidates/min,,,3
+AdV,mouse,3.0,Area 2,0.4684478419925429,Candidates/min,,,3
+AdV,mouse,3.0,Area 3,0.4830868370548098,Candidates/min,,,3
+AdV,mouse,4.0,Area 1,1.2976452064986073,Candidates/min,,,3
+AdV,mouse,4.0,Area 2,0.9007184374519744,Candidates/min,,,3
+AdV,mouse,4.0,Area 3,1.1297146503634934,Candidates/min,,,3
+AdV,mouse,5.0,Area 1,0.2619505971446357,Candidates/min,,,3
+AdV,mouse,5.0,Area 2,0.6163543462226724,Candidates/min,,,3
+AdV,mouse,5.0,Area 3,0.970758095300709,Candidates/min,,,3
+AdV,mouse,6.0,Area 1,0.6100319758427338,Candidates/min,,,3
+AdV,mouse,6.0,Area 2,0.9828292944132934,Candidates/min,,,3
+AdV,mouse,6.0,Area 3,0.9319932964263988,Candidates/min,,,3
+AdV,mouse,7.0,Area 1,0.5164999347488416,Candidates/min,,,3
+AdV,mouse,7.0,Area 2,0.8470598929881001,Candidates/min,,,3
+AdV,mouse,7.0,Area 3,2.93371962937342,Candidates/min,,,3
+AdV,mouse,8.0,Area 1,1.0481967780242742,Candidates/min,,,3
+AdV,mouse,8.0,Area 2,0.6340943471998696,Candidates/min,,,3
+AdV,mouse,8.0,Area 3,0.621153646236607,Candidates/min,,,3
+AdV,mouse,9.0,Area 1,0.8109305604470382,Candidates/min,,,3
+AdV,mouse,9.0,Area 2,1.1282512145350096,Candidates/min,,,3
+AdV,mouse,9.0,Area 3,1.2692826163518858,Candidates/min,,,3
+AdV,mouse,10.0,Area 1,1.2354069999337194,Candidates/min,,,3
+AdV,mouse,10.0,Area 2,0.5882890475874855,Candidates/min,,,3
+AdV,mouse,10.0,Area 3,0.8589020094777288,Candidates/min,,,3
+AdV,mouse,11.0,Area 1,0.4031775276176606,Candidates/min,,,3
+AdV,mouse,11.0,Area 2,0.2199150150641785,Candidates/min,,,3
+AdV,mouse,11.0,Area 3,0.6963975477032319,Candidates/min,,,3
+AdV,mouse,12.0,Area 1,3.030719470716133,Candidates/min,,,3
+AdV,mouse,12.0,Area 2,1.1288509769468995,Candidates/min,,,3
+AdV,mouse,12.0,Area 3,1.0061497838004976,Candidates/min,,,3
+AdV,mouse,13.0,Area 1,0.3529129780316573,Candidates/min,,,3
+AdV,mouse,13.0,Area 2,0.5440741744654717,Candidates/min,,,3
+AdV,mouse,13.0,Area 3,0.4999600522115145,Candidates/min,,,3
+AdV,mouse,14.0,Area 1,18.56679517196931,Candidates/min,,,3
+AdV,mouse,14.0,Area 2,1.522334929808978,Candidates/min,,,3
+AdV,mouse,14.0,Area 3,1.9349303780749625,Candidates/min,,,3
+AdV,mouse,15.0,Area 1,7.036406151742159,Candidates/min,,,3
+AdV,mouse,15.0,Area 2,0.9463279423167328,Candidates/min,,,3
+AdV,mouse,15.0,Area 3,0.6563242180583793,Candidates/min,,,3
+AdV,mouse,16.0,Area 1,0.9900608231341828,Candidates/min,,,3
+AdV,mouse,16.0,Area 2,0.6322075135676106,Candidates/min,,,3
+AdV,mouse,16.0,Area 3,0.9065617175686492,Candidates/min,,,3
+AdV,mouse,17.0,Area 1,0.4468451244728468,Candidates/min,,,3
+AdV,mouse,17.0,Area 2,0.7745315490862679,Candidates/min,,,3
+AdV,mouse,17.0,Area 3,0.78446144074122,Candidates/min,,,3
+AdV,mouse,18.0,Area 1,0.4193825570406875,Candidates/min,,,3
+AdV,mouse,18.0,Area 2,0.4054031384726645,Candidates/min,,,3
+AdV,mouse,18.0,Area 3,1.0484563926017187,Candidates/min,,,3
+AdV,reported estimate,,Area 1,2.7633887271411344,Candidates/min,0.8712532329343076,5.26351061031382,3
+AdV,reported estimate,,Area 2,1.2950388080177349,Candidates/min,0.6481280935299615,2.45045715550801,3
+AdV,reported estimate,,Area 3,1.0363937454239829,Candidates/min,0.8179102999622754,1.3233767596495003,3
+MM,mouse,1.0,Area 1,0.0216403819158002,Signed Pearson r,,,4
+MM,mouse,1.0,Area 2,0.0824269552001627,Signed Pearson r,,,4
+MM,mouse,1.0,Area 3,0.0617442666066395,Signed Pearson r,,,4
+MM,mouse,2.0,Area 1,0.03096615337822,Signed Pearson r,,,4
+MM,mouse,2.0,Area 2,0.0432220962126434,Signed Pearson r,,,4
+MM,mouse,2.0,Area 3,0.042586853671497,Signed Pearson r,,,4
+MM,mouse,3.0,Area 1,0.0132411693961678,Signed Pearson r,,,4
+MM,mouse,3.0,Area 2,0.0732498850344862,Signed Pearson r,,,4
+MM,mouse,3.0,Area 3,0.1094742540119067,Signed Pearson r,,,4
+MM,mouse,4.0,Area 1,0.036182209085049,Signed Pearson r,,,4
+MM,mouse,4.0,Area 2,0.2218326473518559,Signed Pearson r,,,4
+MM,mouse,4.0,Area 3,0.054291565773242,Signed Pearson r,,,4
+MM,mouse,5.0,Area 1,0.0277069015275229,Signed Pearson r,,,4
+MM,mouse,5.0,Area 2,0.0356599064600484,Signed Pearson r,,,4
+MM,mouse,5.0,Area 3,0.036883520577408,Signed Pearson r,,,4
+MM,mouse,6.0,Area 1,0.0490496305458741,Signed Pearson r,,,4
+MM,mouse,6.0,Area 2,0.0314328842385988,Signed Pearson r,,,4
+MM,mouse,6.0,Area 3,0.1074159391142053,Signed Pearson r,,,4
+MM,mouse,7.0,Area 1,0.0084516119108898,Signed Pearson r,,,4
+MM,mouse,7.0,Area 2,0.017427321802227,Signed Pearson r,,,4
+MM,mouse,7.0,Area 3,0.1580800706973549,Signed Pearson r,,,4
+MM,mouse,8.0,Area 1,0.0137717224560509,Signed Pearson r,,,4
+MM,mouse,8.0,Area 2,0.0376777570160807,Signed Pearson r,,,4
+MM,mouse,8.0,Area 3,0.1077399782235132,Signed Pearson r,,,4
+MM,mouse,9.0,Area 1,0.0146981696485547,Signed Pearson r,,,4
+MM,mouse,9.0,Area 2,0.1325711783753971,Signed Pearson r,,,4
+MM,mouse,9.0,Area 3,0.0940601285171538,Signed Pearson r,,,4
+MM,mouse,10.0,Area 1,0.0409622133893468,Signed Pearson r,,,4
+MM,mouse,10.0,Area 2,0.1582535010370975,Signed Pearson r,,,4
+MM,mouse,10.0,Area 3,0.0395108179019015,Signed Pearson r,,,4
+MM,mouse,11.0,Area 1,0.0308829579883162,Signed Pearson r,,,4
+MM,mouse,11.0,Area 2,0.0191476058505067,Signed Pearson r,,,4
+MM,mouse,11.0,Area 3,0.042405234835196,Signed Pearson r,,,4
+MM,mouse,12.0,Area 1,0.0057819264930684,Signed Pearson r,,,4
+MM,mouse,12.0,Area 2,0.0725780309575224,Signed Pearson r,,,4
+MM,mouse,12.0,Area 3,0.0787837404709471,Signed Pearson r,,,4
+MM,mouse,13.0,Area 1,0.0196345294513498,Signed Pearson r,,,4
+MM,mouse,13.0,Area 2,0.1469685883704526,Signed Pearson r,,,4
+MM,mouse,13.0,Area 3,0.1471256539092722,Signed Pearson r,,,4
+MM,mouse,14.0,Area 1,0.0611521429768521,Signed Pearson r,,,4
+MM,mouse,14.0,Area 2,0.0250028801170016,Signed Pearson r,,,4
+MM,mouse,14.0,Area 3,0.0098529546562982,Signed Pearson r,,,4
+MM,mouse,15.0,Area 1,0.0205319704271483,Signed Pearson r,,,4
+MM,mouse,15.0,Area 2,0.0525802895366722,Signed Pearson r,,,4
+MM,mouse,15.0,Area 3,0.1266437324596855,Signed Pearson r,,,4
+MM,mouse,16.0,Area 1,0.0166442614377899,Signed Pearson r,,,4
+MM,mouse,16.0,Area 2,0.034043690842364,Signed Pearson r,,,4
+MM,mouse,16.0,Area 3,0.0660923592693424,Signed Pearson r,,,4
+MM,mouse,17.0,Area 1,0.0210015774883163,Signed Pearson r,,,4
+MM,mouse,17.0,Area 2,0.0367784006874145,Signed Pearson r,,,4
+MM,mouse,17.0,Area 3,0.0604170292241287,Signed Pearson r,,,4
+MM,mouse,18.0,Area 1,0.0307580750248168,Signed Pearson r,,,4
+MM,mouse,18.0,Area 2,0.1848958407358089,Signed Pearson r,,,4
+MM,mouse,18.0,Area 3,0.1259142014987818,Signed Pearson r,,,4
+MM,reported estimate,,Area 1,0.0257312655718036,Signed Pearson r,0.0192981682619536,0.0329260974349792,4
+MM,reported estimate,,Area 2,0.0784746372270963,Signed Pearson r,0.051552670191984,0.1089408695788018,4
+MM,reported estimate,,Area 3,0.0817560087402461,Signed Pearson r,0.0611674512659797,0.1028182783614378,4
+AdV,mouse,1.0,Area 1,0.0204479247331619,Absolute r above null,,,4
+AdV,mouse,1.0,Area 2,0.0764952898025512,Absolute r above null,,,4
+AdV,mouse,1.0,Area 3,0.0733401179313659,Absolute r above null,,,4
+AdV,mouse,2.0,Area 1,0.0256739631295204,Absolute r above null,,,4
+AdV,mouse,2.0,Area 2,0.0413534492254257,Absolute r above null,,,4
+AdV,mouse,2.0,Area 3,0.0471885688602924,Absolute r above null,,,4
+AdV,mouse,3.0,Area 1,0.0163712427020072,Absolute r above null,,,4
+AdV,mouse,3.0,Area 2,0.0654579326510429,Absolute r above null,,,4
+AdV,mouse,3.0,Area 3,0.1101469472050666,Absolute r above null,,,4
+AdV,mouse,4.0,Area 1,0.0323477908968925,Absolute r above null,,,4
+AdV,mouse,4.0,Area 2,0.2091935276985168,Absolute r above null,,,4
+AdV,mouse,4.0,Area 3,0.0699453428387641,Absolute r above null,,,4
+AdV,mouse,5.0,Area 1,0.0277984403073787,Absolute r above null,,,4
+AdV,mouse,5.0,Area 2,0.0561016947031021,Absolute r above null,,,4
+AdV,mouse,5.0,Area 3,0.0534820072352886,Absolute r above null,,,4
+AdV,mouse,6.0,Area 1,0.0449484996497631,Absolute r above null,,,4
+AdV,mouse,6.0,Area 2,0.0293245520442724,Absolute r above null,,,4
+AdV,mouse,6.0,Area 3,0.1237836629152298,Absolute r above null,,,4
+AdV,mouse,7.0,Area 1,0.0131305921822786,Absolute r above null,,,4
+AdV,mouse,7.0,Area 2,0.0243959333747625,Absolute r above null,,,4
+AdV,mouse,7.0,Area 3,0.1386351138353347,Absolute r above null,,,4
+AdV,mouse,8.0,Area 1,0.0149876717478036,Absolute r above null,,,4
+AdV,mouse,8.0,Area 2,0.0255869068205356,Absolute r above null,,,4
+AdV,mouse,8.0,Area 3,0.0869216173887252,Absolute r above null,,,4
+AdV,mouse,9.0,Area 1,0.0173406489193439,Absolute r above null,,,4
+AdV,mouse,9.0,Area 2,0.0992424264550209,Absolute r above null,,,4
+AdV,mouse,9.0,Area 3,0.1053646504878997,Absolute r above null,,,4
+AdV,mouse,10.0,Area 1,0.0305285938084125,Absolute r above null,,,4
+AdV,mouse,10.0,Area 2,0.1421281099319458,Absolute r above null,,,4
+AdV,mouse,10.0,Area 3,0.0682733431458473,Absolute r above null,,,4
+AdV,mouse,11.0,Area 1,0.0233146175742149,Absolute r above null,,,4
+AdV,mouse,11.0,Area 2,0.0310715697705745,Absolute r above null,,,4
+AdV,mouse,11.0,Area 3,0.0651487708091735,Absolute r above null,,,4
+AdV,mouse,12.0,Area 1,0.0099224699661135,Absolute r above null,,,4
+AdV,mouse,12.0,Area 2,0.054826945066452,Absolute r above null,,,4
+AdV,mouse,12.0,Area 3,0.0943623781204223,Absolute r above null,,,4
+AdV,mouse,13.0,Area 1,0.023738058283925,Absolute r above null,,,4
+AdV,mouse,13.0,Area 2,0.0905789881944656,Absolute r above null,,,4
+AdV,mouse,13.0,Area 3,0.1437651365995407,Absolute r above null,,,4
+AdV,mouse,14.0,Area 1,0.0735959261655807,Absolute r above null,,,4
+AdV,mouse,14.0,Area 2,0.0767878666520118,Absolute r above null,,,4
+AdV,mouse,14.0,Area 3,0.0100922873243689,Absolute r above null,,,4
+AdV,mouse,15.0,Area 1,0.0253230202943086,Absolute r above null,,,4
+AdV,mouse,15.0,Area 2,0.0755881518125534,Absolute r above null,,,4
+AdV,mouse,15.0,Area 3,0.083805151283741,Absolute r above null,,,4
+AdV,mouse,16.0,Area 1,0.0170127358287572,Absolute r above null,,,4
+AdV,mouse,16.0,Area 2,0.0391366109251976,Absolute r above null,,,4
+AdV,mouse,16.0,Area 3,0.1175563037395477,Absolute r above null,,,4
+AdV,mouse,17.0,Area 1,0.0194007754325866,Absolute r above null,,,4
+AdV,mouse,17.0,Area 2,0.0441155359148979,Absolute r above null,,,4
+AdV,mouse,17.0,Area 3,0.0753114372491836,Absolute r above null,,,4
+AdV,mouse,18.0,Area 1,0.0525141805410385,Absolute r above null,,,4
+AdV,mouse,18.0,Area 2,0.1483763307332992,Absolute r above null,,,4
+AdV,mouse,18.0,Area 3,0.1314345598220825,Absolute r above null,,,4
+AdV,reported estimate,,Area 1,0.0271331751201715,Absolute r above null,0.0208084061314972,0.0349443175441895,4
+AdV,reported estimate,,Area 2,0.0738756567653682,Absolute r above null,0.0534721782327526,0.0977631161713765,4
+AdV,reported estimate,,Area 3,0.0888087442662153,Absolute r above null,0.072894118031642,0.1045152301796608,4
+MM,mouse,1.0,1 ↔ 2,0.2351881294310551,Debiased wPLI,,,5
+MM,mouse,1.0,1 ↔ 3,0.166836392725318,Debiased wPLI,,,5
+MM,mouse,1.0,2 ↔ 3,0.1278604670984701,Debiased wPLI,,,5
+MM,mouse,3.0,1 ↔ 2,0.2357801106781006,Debiased wPLI,,,5
+MM,mouse,3.0,1 ↔ 3,0.1622304663507686,Debiased wPLI,,,5
+MM,mouse,3.0,2 ↔ 3,0.1171586428552721,Debiased wPLI,,,5
+MM,mouse,4.0,1 ↔ 2,0.1510164493615688,Debiased wPLI,,,5
+MM,mouse,4.0,1 ↔ 3,0.152192130603504,Debiased wPLI,,,5
+MM,mouse,4.0,2 ↔ 3,0.1209030275473418,Debiased wPLI,,,5
+MM,mouse,5.0,1 ↔ 2,0.1513589869843466,Debiased wPLI,,,5
+MM,mouse,5.0,1 ↔ 3,0.1289194379934764,Debiased wPLI,,,5
+MM,mouse,5.0,2 ↔ 3,0.1188452972918314,Debiased wPLI,,,5
+MM,mouse,6.0,1 ↔ 2,0.0979737401930382,Debiased wPLI,,,5
+MM,mouse,6.0,1 ↔ 3,0.1242936597855947,Debiased wPLI,,,5
+MM,mouse,6.0,2 ↔ 3,0.065048834978607,Debiased wPLI,,,5
+MM,mouse,7.0,1 ↔ 2,0.1472484124667961,Debiased wPLI,,,5
+MM,mouse,7.0,1 ↔ 3,0.151080478644831,Debiased wPLI,,,5
+MM,mouse,7.0,2 ↔ 3,0.1450726336568239,Debiased wPLI,,,5
+MM,mouse,8.0,1 ↔ 2,0.0994821218453669,Debiased wPLI,,,5
+MM,mouse,8.0,1 ↔ 3,0.1211086584069387,Debiased wPLI,,,5
+MM,mouse,8.0,2 ↔ 3,0.1155907529197229,Debiased wPLI,,,5
+MM,mouse,9.0,1 ↔ 2,0.2340364785525641,Debiased wPLI,,,5
+MM,mouse,9.0,1 ↔ 3,0.1747163951878149,Debiased wPLI,,,5
+MM,mouse,9.0,2 ↔ 3,0.1599366363170259,Debiased wPLI,,,5
+MM,mouse,10.0,1 ↔ 2,0.154910720602227,Debiased wPLI,,,5
+MM,mouse,10.0,1 ↔ 3,0.1822077759470843,Debiased wPLI,,,5
+MM,mouse,10.0,2 ↔ 3,0.1265879820989556,Debiased wPLI,,,5
+MM,mouse,11.0,1 ↔ 2,0.2736984681924165,Debiased wPLI,,,5
+MM,mouse,11.0,1 ↔ 3,0.2184409043405861,Debiased wPLI,,,5
+MM,mouse,11.0,2 ↔ 3,0.1463850850357637,Debiased wPLI,,,5
+MM,mouse,12.0,1 ↔ 2,0.1192348922235126,Debiased wPLI,,,5
+MM,mouse,12.0,1 ↔ 3,0.1690284453259025,Debiased wPLI,,,5
+MM,mouse,12.0,2 ↔ 3,0.1510014697832082,Debiased wPLI,,,5
+MM,mouse,13.0,1 ↔ 2,,Debiased wPLI,,,5
+MM,mouse,13.0,1 ↔ 3,,Debiased wPLI,,,5
+MM,mouse,13.0,2 ↔ 3,0.1102648518035356,Debiased wPLI,,,5
+MM,mouse,14.0,1 ↔ 2,0.0637449519585186,Debiased wPLI,,,5
+MM,mouse,14.0,1 ↔ 3,0.0781261166801162,Debiased wPLI,,,5
+MM,mouse,14.0,2 ↔ 3,0.1250605839131414,Debiased wPLI,,,5
+MM,mouse,15.0,1 ↔ 2,0.1062901529593682,Debiased wPLI,,,5
+MM,mouse,15.0,1 ↔ 3,0.1221991881572019,Debiased wPLI,,,5
+MM,mouse,15.0,2 ↔ 3,0.1170413800426998,Debiased wPLI,,,5
+MM,mouse,16.0,1 ↔ 2,0.1204440358626151,Debiased wPLI,,,5
+MM,mouse,16.0,1 ↔ 3,0.1427149604950564,Debiased wPLI,,,5
+MM,mouse,16.0,2 ↔ 3,0.1210097615235247,Debiased wPLI,,,5
+MM,mouse,17.0,1 ↔ 2,0.0482554259055202,Debiased wPLI,,,5
+MM,mouse,17.0,1 ↔ 3,0.1690916949959736,Debiased wPLI,,,5
+MM,mouse,17.0,2 ↔ 3,0.0405648665944781,Debiased wPLI,,,5
+MM,mouse,18.0,1 ↔ 2,0.1015693591740015,Debiased wPLI,,,5
+MM,mouse,18.0,1 ↔ 3,0.0581791486339045,Debiased wPLI,,,5
+MM,mouse,18.0,2 ↔ 3,0.0963173375781751,Debiased wPLI,,,5
+MM,reported estimate,,1 ↔ 2,0.1462645272744386,Debiased wPLI,0.1155190829377504,0.1788750755838068,5
+MM,reported estimate,,1 ↔ 3,0.1450853658921295,Debiased wPLI,0.1253486867936895,0.1632351126643255,5
+MM,reported estimate,,2 ↔ 3,0.1179205653552105,Debiased wPLI,0.1037051783737759,0.1306185630630163,5
+AdV,mouse,1.0,1 ↔ 2,0.1812067751345781,Debiased squared wPLI,,,5
+AdV,mouse,1.0,1 ↔ 3,0.2486833880857399,Debiased squared wPLI,,,5
+AdV,mouse,1.0,2 ↔ 3,0.2570823844998398,Debiased squared wPLI,,,5
+AdV,mouse,2.0,1 ↔ 2,0.2380320919070109,Debiased squared wPLI,,,5
+AdV,mouse,2.0,1 ↔ 3,0.0884464976920449,Debiased squared wPLI,,,5
+AdV,mouse,2.0,2 ↔ 3,0.1579393159580829,Debiased squared wPLI,,,5
+AdV,mouse,3.0,1 ↔ 2,0.1169299683189068,Debiased squared wPLI,,,5
+AdV,mouse,3.0,1 ↔ 3,0.1755143433139367,Debiased squared wPLI,,,5
+AdV,mouse,3.0,2 ↔ 3,0.1530620131202477,Debiased squared wPLI,,,5
+AdV,mouse,4.0,1 ↔ 2,0.0563409387533694,Debiased squared wPLI,,,5
+AdV,mouse,4.0,1 ↔ 3,0.1769685204666549,Debiased squared wPLI,,,5
+AdV,mouse,4.0,2 ↔ 3,0.1445873313694375,Debiased squared wPLI,,,5
+AdV,mouse,5.0,1 ↔ 2,0.1596314193278856,Debiased squared wPLI,,,5
+AdV,mouse,5.0,1 ↔ 3,0.1903513751655682,Debiased squared wPLI,,,5
+AdV,mouse,5.0,2 ↔ 3,0.1785551112807498,Debiased squared wPLI,,,5
+AdV,mouse,6.0,1 ↔ 2,0.177918439189117,Debiased squared wPLI,,,5
+AdV,mouse,6.0,1 ↔ 3,0.1290520857156975,Debiased squared wPLI,,,5
+AdV,mouse,6.0,2 ↔ 3,0.1216177066101472,Debiased squared wPLI,,,5
+AdV,mouse,7.0,1 ↔ 2,0.0964257480001078,Debiased squared wPLI,,,5
+AdV,mouse,7.0,1 ↔ 3,0.1616137377193497,Debiased squared wPLI,,,5
+AdV,mouse,7.0,2 ↔ 3,0.2311067665826384,Debiased squared wPLI,,,5
+AdV,mouse,8.0,1 ↔ 2,0.0940495526409486,Debiased squared wPLI,,,5
+AdV,mouse,8.0,1 ↔ 3,0.2023495683329108,Debiased squared wPLI,,,5
+AdV,mouse,8.0,2 ↔ 3,0.1724303332823323,Debiased squared wPLI,,,5
+AdV,mouse,9.0,1 ↔ 2,0.1262069402383422,Debiased squared wPLI,,,5
+AdV,mouse,9.0,1 ↔ 3,0.1465353045750046,Debiased squared wPLI,,,5
+AdV,mouse,9.0,2 ↔ 3,0.1737292501041187,Debiased squared wPLI,,,5
+AdV,mouse,10.0,1 ↔ 2,0.1568827031838268,Debiased squared wPLI,,,5
+AdV,mouse,10.0,1 ↔ 3,0.171475307051381,Debiased squared wPLI,,,5
+AdV,mouse,10.0,2 ↔ 3,0.1549985239520357,Debiased squared wPLI,,,5
+AdV,mouse,11.0,1 ↔ 2,0.1244453180790065,Debiased squared wPLI,,,5
+AdV,mouse,11.0,1 ↔ 3,0.1900673574670911,Debiased squared wPLI,,,5
+AdV,mouse,11.0,2 ↔ 3,0.1744397941867334,Debiased squared wPLI,,,5
+AdV,mouse,12.0,1 ↔ 2,0.1024313151299507,Debiased squared wPLI,,,5
+AdV,mouse,12.0,1 ↔ 3,0.2573392094938228,Debiased squared wPLI,,,5
+AdV,mouse,12.0,2 ↔ 3,0.2292850833373496,Debiased squared wPLI,,,5
+AdV,mouse,13.0,1 ↔ 2,0.0503025882306531,Debiased squared wPLI,,,5
+AdV,mouse,13.0,1 ↔ 3,0.1098606198606297,Debiased squared wPLI,,,5
+AdV,mouse,13.0,2 ↔ 3,0.1112375845392378,Debiased squared wPLI,,,5
+AdV,mouse,14.0,1 ↔ 2,0.0348835798988582,Debiased squared wPLI,,,5
+AdV,mouse,14.0,1 ↔ 3,0.1171344908568081,Debiased squared wPLI,,,5
+AdV,mouse,14.0,2 ↔ 3,0.1791701984280002,Debiased squared wPLI,,,5
+AdV,mouse,15.0,1 ↔ 2,0.0511934811446401,Debiased squared wPLI,,,5
+AdV,mouse,15.0,1 ↔ 3,0.0971330327325274,Debiased squared wPLI,,,5
+AdV,mouse,15.0,2 ↔ 3,0.1124269022141413,Debiased squared wPLI,,,5
+AdV,mouse,16.0,1 ↔ 2,0.1407103372232685,Debiased squared wPLI,,,5
+AdV,mouse,16.0,1 ↔ 3,0.2268719504094126,Debiased squared wPLI,,,5
+AdV,mouse,16.0,2 ↔ 3,0.2239448267244534,Debiased squared wPLI,,,5
+AdV,mouse,17.0,1 ↔ 2,0.0428345734472901,Debiased squared wPLI,,,5
+AdV,mouse,17.0,1 ↔ 3,0.1594764565143945,Debiased squared wPLI,,,5
+AdV,mouse,17.0,2 ↔ 3,0.0476236987697105,Debiased squared wPLI,,,5
+AdV,mouse,18.0,1 ↔ 2,0.0326290654410035,Debiased squared wPLI,,,5
+AdV,mouse,18.0,1 ↔ 3,0.0392894789835482,Debiased squared wPLI,,,5
+AdV,mouse,18.0,2 ↔ 3,0.0693373601311878,Debiased squared wPLI,,,5
+AdV,reported estimate,,1 ↔ 2,0.110169713071598,Debiased squared wPLI,0.0844974094596711,0.1369242913139479,5
+AdV,reported estimate,,1 ↔ 3,0.1604534846909179,Debiased squared wPLI,0.1346051672423965,0.1861996794985146,5
+AdV,reported estimate,,2 ↔ 3,0.160698565838358,Debiased squared wPLI,0.1354552537074032,0.1851457301659431,5
+MM,mouse,1.0,1 → 2,0.0270768965593271,Net time-reversed Granger,,,6
+MM,mouse,1.0,3 → 2,-0.2081406112104989,Net time-reversed Granger,,,6
+MM,mouse,1.0,3 → 1,-0.3723568358959018,Net time-reversed Granger,,,6
+MM,mouse,3.0,1 → 2,0.1075686250761548,Net time-reversed Granger,,,6
+MM,mouse,3.0,3 → 2,-0.1470594474822592,Net time-reversed Granger,,,6
+MM,mouse,3.0,3 → 1,-0.2902015782818925,Net time-reversed Granger,,,6
+MM,mouse,4.0,1 → 2,-0.1136110891827207,Net time-reversed Granger,,,6
+MM,mouse,4.0,3 → 2,-0.1411141816543952,Net time-reversed Granger,,,6
+MM,mouse,4.0,3 → 1,0.2236457025200402,Net time-reversed Granger,,,6
+MM,mouse,5.0,1 → 2,0.0105371312829898,Net time-reversed Granger,,,6
+MM,mouse,5.0,3 → 2,0.074464640479812,Net time-reversed Granger,,,6
+MM,mouse,5.0,3 → 1,0.0448923504154896,Net time-reversed Granger,,,6
+MM,mouse,6.0,1 → 2,-0.0731160146358468,Net time-reversed Granger,,,6
+MM,mouse,6.0,3 → 2,-0.1336907837572925,Net time-reversed Granger,,,6
+MM,mouse,6.0,3 → 1,-0.1234154399100277,Net time-reversed Granger,,,6
+MM,mouse,7.0,1 → 2,0.1069051079711685,Net time-reversed Granger,,,6
+MM,mouse,7.0,3 → 2,-0.1150485922177856,Net time-reversed Granger,,,6
+MM,mouse,7.0,3 → 1,-0.158104351458133,Net time-reversed Granger,,,6
+MM,mouse,8.0,1 → 2,-0.0361274298182819,Net time-reversed Granger,,,6
+MM,mouse,8.0,3 → 2,-0.3455326128040535,Net time-reversed Granger,,,6
+MM,mouse,8.0,3 → 1,0.0746674229724675,Net time-reversed Granger,,,6
+MM,mouse,9.0,1 → 2,0.0132921078311796,Net time-reversed Granger,,,6
+MM,mouse,9.0,3 → 2,-0.0532001403932829,Net time-reversed Granger,,,6
+MM,mouse,9.0,3 → 1,0.2030886035528272,Net time-reversed Granger,,,6
+MM,mouse,10.0,1 → 2,0.1259234058567443,Net time-reversed Granger,,,6
+MM,mouse,10.0,3 → 2,-0.2216513621326177,Net time-reversed Granger,,,6
+MM,mouse,10.0,3 → 1,0.0399911638261407,Net time-reversed Granger,,,6
+MM,mouse,11.0,1 → 2,0.0843754367473562,Net time-reversed Granger,,,6
+MM,mouse,11.0,3 → 2,0.0388469022376576,Net time-reversed Granger,,,6
+MM,mouse,11.0,3 → 1,0.0643319378667615,Net time-reversed Granger,,,6
+MM,mouse,12.0,1 → 2,0.3356754482541827,Net time-reversed Granger,,,6
+MM,mouse,12.0,3 → 2,-0.0953936321485436,Net time-reversed Granger,,,6
+MM,mouse,12.0,3 → 1,-0.1092803711796901,Net time-reversed Granger,,,6
+MM,mouse,13.0,1 → 2,,Net time-reversed Granger,,,6
+MM,mouse,13.0,3 → 2,-0.0178896494891311,Net time-reversed Granger,,,6
+MM,mouse,13.0,3 → 1,,Net time-reversed Granger,,,6
+MM,mouse,14.0,1 → 2,0.0863835800632498,Net time-reversed Granger,,,6
+MM,mouse,14.0,3 → 2,-0.1289089475489676,Net time-reversed Granger,,,6
+MM,mouse,14.0,3 → 1,0.0081244737947284,Net time-reversed Granger,,,6
+MM,mouse,15.0,1 → 2,0.151608414748114,Net time-reversed Granger,,,6
+MM,mouse,15.0,3 → 2,0.0086281659630136,Net time-reversed Granger,,,6
+MM,mouse,15.0,3 → 1,0.2153448365745419,Net time-reversed Granger,,,6
+MM,mouse,16.0,1 → 2,-0.0527558110481537,Net time-reversed Granger,,,6
+MM,mouse,16.0,3 → 2,-0.2696927188686709,Net time-reversed Granger,,,6
+MM,mouse,16.0,3 → 1,0.0935912032870666,Net time-reversed Granger,,,6
+MM,mouse,17.0,1 → 2,0.091004725689821,Net time-reversed Granger,,,6
+MM,mouse,17.0,3 → 2,-0.0386026342735539,Net time-reversed Granger,,,6
+MM,mouse,17.0,3 → 1,-0.2812415238240088,Net time-reversed Granger,,,6
+MM,mouse,18.0,1 → 2,0.1949768065553105,Net time-reversed Granger,,,6
+MM,mouse,18.0,3 → 2,0.022715898685279,Net time-reversed Granger,,,6
+MM,mouse,18.0,3 → 1,-0.0591222664662948,Net time-reversed Granger,,,6
+MM,reported estimate,,1 → 2,0.0662323338719122,Net time-reversed Granger,0.0147102667919571,0.1208302112093796,6
+MM,reported estimate,,3 → 2,-0.1041923356832524,Net time-reversed Granger,-0.1590532457536475,-0.0529219059684916,6
+MM,reported estimate,,3 → 1,-0.0266277920128678,Net time-reversed Granger,-0.1157519048429722,0.0576833819873679,6
+AdV,mouse,1.0,1 → 2,-0.1392544176840849,"Bits per 1,000 bins",,,6
+AdV,mouse,1.0,3 → 2,-0.877621140905906,"Bits per 1,000 bins",,,6
+AdV,mouse,1.0,3 → 1,-0.675727817115661,"Bits per 1,000 bins",,,6
+AdV,mouse,2.0,1 → 2,-1.2604073327636802,"Bits per 1,000 bins",,,6
+AdV,mouse,2.0,3 → 2,-2.821124806037846,"Bits per 1,000 bins",,,6
+AdV,mouse,2.0,3 → 1,4.648507129110446,"Bits per 1,000 bins",,,6
+AdV,mouse,3.0,1 → 2,-0.3362887955135605,"Bits per 1,000 bins",,,6
+AdV,mouse,3.0,3 → 2,-0.7675416540428658,"Bits per 1,000 bins",,,6
+AdV,mouse,3.0,3 → 1,0.3440175185051816,"Bits per 1,000 bins",,,6
+AdV,mouse,4.0,1 → 2,4.492951001093751,"Bits per 1,000 bins",,,6
+AdV,mouse,4.0,3 → 2,0.5618404621449151,"Bits per 1,000 bins",,,6
+AdV,mouse,4.0,3 → 1,-0.0996583673865201,"Bits per 1,000 bins",,,6
+AdV,mouse,5.0,1 → 2,1.152180308032119,"Bits per 1,000 bins",,,6
+AdV,mouse,5.0,3 → 2,0.9720704927681272,"Bits per 1,000 bins",,,6
+AdV,mouse,5.0,3 → 1,0.6961523941296311,"Bits per 1,000 bins",,,6
+AdV,mouse,6.0,1 → 2,1.4893437609147198,"Bits per 1,000 bins",,,6
+AdV,mouse,6.0,3 → 2,0.4243740740539193,"Bits per 1,000 bins",,,6
+AdV,mouse,6.0,3 → 1,2.274365525481804,"Bits per 1,000 bins",,,6
+AdV,mouse,7.0,1 → 2,-3.5673594483377173,"Bits per 1,000 bins",,,6
+AdV,mouse,7.0,3 → 2,-1.815880465812732,"Bits per 1,000 bins",,,6
+AdV,mouse,7.0,3 → 1,1.165862783032981,"Bits per 1,000 bins",,,6
+AdV,mouse,8.0,1 → 2,2.726533603218112,"Bits per 1,000 bins",,,6
+AdV,mouse,8.0,3 → 2,-20.845773690759263,"Bits per 1,000 bins",,,6
+AdV,mouse,8.0,3 → 1,6.936141507460545,"Bits per 1,000 bins",,,6
+AdV,mouse,9.0,1 → 2,-27.95154784453625,"Bits per 1,000 bins",,,6
+AdV,mouse,9.0,3 → 2,19.056338837299055,"Bits per 1,000 bins",,,6
+AdV,mouse,9.0,3 → 1,-0.8117396987451592,"Bits per 1,000 bins",,,6
+AdV,mouse,10.0,1 → 2,-1.860768478040577,"Bits per 1,000 bins",,,6
+AdV,mouse,10.0,3 → 2,0.5776620552287114,"Bits per 1,000 bins",,,6
+AdV,mouse,10.0,3 → 1,1.517784763134258,"Bits per 1,000 bins",,,6
+AdV,mouse,11.0,1 → 2,1.2476152490270664,"Bits per 1,000 bins",,,6
+AdV,mouse,11.0,3 → 2,0.6849154320505694,"Bits per 1,000 bins",,,6
+AdV,mouse,11.0,3 → 1,0.5815431594633828,"Bits per 1,000 bins",,,6
+AdV,mouse,12.0,1 → 2,0.8302458422710473,"Bits per 1,000 bins",,,6
+AdV,mouse,12.0,3 → 2,-0.9436626970282512,"Bits per 1,000 bins",,,6
+AdV,mouse,12.0,3 → 1,0.5163676812544359,"Bits per 1,000 bins",,,6
+AdV,mouse,13.0,1 → 2,11.380862284027936,"Bits per 1,000 bins",,,6
+AdV,mouse,13.0,3 → 2,5.61310577143783,"Bits per 1,000 bins",,,6
+AdV,mouse,13.0,3 → 1,1.008426593650232,"Bits per 1,000 bins",,,6
+AdV,mouse,14.0,1 → 2,5.033570063107909,"Bits per 1,000 bins",,,6
+AdV,mouse,14.0,3 → 2,3.862223084038337,"Bits per 1,000 bins",,,6
+AdV,mouse,14.0,3 → 1,5.676155333800853,"Bits per 1,000 bins",,,6
+AdV,mouse,15.0,1 → 2,0.5876075410948326,"Bits per 1,000 bins",,,6
+AdV,mouse,15.0,3 → 2,4.433232901848715,"Bits per 1,000 bins",,,6
+AdV,mouse,15.0,3 → 1,2.6998796674353565,"Bits per 1,000 bins",,,6
+AdV,mouse,16.0,1 → 2,0.5208273444486821,"Bits per 1,000 bins",,,6
+AdV,mouse,16.0,3 → 2,-0.3090925291111229,"Bits per 1,000 bins",,,6
+AdV,mouse,16.0,3 → 1,0.4861397973690654,"Bits per 1,000 bins",,,6
+AdV,mouse,17.0,1 → 2,0.6756702458675928,"Bits per 1,000 bins",,,6
+AdV,mouse,17.0,3 → 2,3.611412788980231,"Bits per 1,000 bins",,,6
+AdV,mouse,17.0,3 → 1,2.7802509952820587,"Bits per 1,000 bins",,,6
+AdV,mouse,18.0,1 → 2,5.863304548061223,"Bits per 1,000 bins",,,6
+AdV,mouse,18.0,3 → 2,1.4161062162794016,"Bits per 1,000 bins",,,6
+AdV,mouse,18.0,3 → 1,0.43114856610953,"Bits per 1,000 bins",,,6
+AdV,reported estimate,,1 → 2,0.0491714152382845,"Bits per 1,000 bins",-3.9154442844958663,2.917116342798841,6
+AdV,reported estimate,,3 → 2,0.7129213962462126,"Bits per 1,000 bins",-2.6863311500316187,3.9110099934341886,6
+AdV,reported estimate,,3 → 1,1.67642319622069,"Bits per 1,000 bins",0.7878355216123095,2.706208122491573,6
+MM,mouse,1.0,Area 1,0.0,Units (%),,,7
+MM,mouse,1.0,Area 2,11.764705882352942,Units (%),,,7
+MM,mouse,1.0,Area 3,28.571428571428573,Units (%),,,7
+MM,mouse,2.0,Area 1,0.0,Units (%),,,7
+MM,mouse,2.0,Area 2,26.666666666666668,Units (%),,,7
+MM,mouse,2.0,Area 3,7.142857142857143,Units (%),,,7
+MM,mouse,3.0,Area 1,7.6923076923076925,Units (%),,,7
+MM,mouse,3.0,Area 2,18.181818181818183,Units (%),,,7
+MM,mouse,3.0,Area 3,20.0,Units (%),,,7
+MM,mouse,4.0,Area 1,0.0,Units (%),,,7
+MM,mouse,4.0,Area 2,16.666666666666668,Units (%),,,7
+MM,mouse,4.0,Area 3,27.272727272727273,Units (%),,,7
+MM,mouse,5.0,Area 1,0.0,Units (%),,,7
+MM,mouse,5.0,Area 2,5.660377358490566,Units (%),,,7
+MM,mouse,5.0,Area 3,9.090909090909092,Units (%),,,7
+MM,mouse,6.0,Area 1,0.0,Units (%),,,7
+MM,mouse,6.0,Area 2,9.090909090909092,Units (%),,,7
+MM,mouse,6.0,Area 3,50.0,Units (%),,,7
+MM,mouse,7.0,Area 1,16.129032258064516,Units (%),,,7
+MM,mouse,7.0,Area 2,0.0,Units (%),,,7
+MM,mouse,7.0,Area 3,37.5,Units (%),,,7
+MM,mouse,8.0,Area 1,0.0,Units (%),,,7
+MM,mouse,8.0,Area 2,16.666666666666668,Units (%),,,7
+MM,mouse,8.0,Area 3,31.25,Units (%),,,7
+MM,mouse,9.0,Area 1,11.11111111111111,Units (%),,,7
+MM,mouse,9.0,Area 2,54.54545454545455,Units (%),,,7
+MM,mouse,9.0,Area 3,15.151515151515152,Units (%),,,7
+MM,mouse,10.0,Area 1,6.25,Units (%),,,7
+MM,mouse,10.0,Area 2,20.0,Units (%),,,7
+MM,mouse,10.0,Area 3,27.272727272727273,Units (%),,,7
+MM,mouse,11.0,Area 1,0.0,Units (%),,,7
+MM,mouse,11.0,Area 2,19.35483870967742,Units (%),,,7
+MM,mouse,11.0,Area 3,18.75,Units (%),,,7
+MM,mouse,12.0,Area 1,0.0,Units (%),,,7
+MM,mouse,12.0,Area 2,25.0,Units (%),,,7
+MM,mouse,12.0,Area 3,27.272727272727273,Units (%),,,7
+MM,mouse,13.0,Area 1,0.0,Units (%),,,7
+MM,mouse,13.0,Area 2,12.5,Units (%),,,7
+MM,mouse,13.0,Area 3,21.428571428571427,Units (%),,,7
+MM,mouse,14.0,Area 1,71.42857142857143,Units (%),,,7
+MM,mouse,14.0,Area 2,0.0,Units (%),,,7
+MM,mouse,14.0,Area 3,21.428571428571427,Units (%),,,7
+MM,mouse,15.0,Area 1,16.666666666666668,Units (%),,,7
+MM,mouse,15.0,Area 2,16.666666666666668,Units (%),,,7
+MM,mouse,15.0,Area 3,30.0,Units (%),,,7
+MM,mouse,16.0,Area 1,0.0,Units (%),,,7
+MM,mouse,16.0,Area 2,27.272727272727273,Units (%),,,7
+MM,mouse,16.0,Area 3,0.0,Units (%),,,7
+MM,mouse,17.0,Area 1,0.0,Units (%),,,7
+MM,mouse,17.0,Area 2,12.12121212121212,Units (%),,,7
+MM,mouse,17.0,Area 3,22.727272727272727,Units (%),,,7
+MM,mouse,18.0,Area 1,16.666666666666668,Units (%),,,7
+MM,mouse,18.0,Area 2,27.77777777777778,Units (%),,,7
+MM,mouse,18.0,Area 3,33.333333333333336,Units (%),,,7
+MM,reported estimate,,Area 1,8.108019767966004,Units (%),1.748431899641577,17.464083171408436,7
+MM,reported estimate,,Area 2,17.77424931150481,Units (%),11.069795944961532,25.55461174017654,7
+MM,reported estimate,,Area 3,23.78848003848004,Units (%),16.400748556998558,31.724401755651748,7
+AdV,mouse,1.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,1.0,Area 2,13.636363636363637,Classifiable units (%),,,7
+AdV,mouse,1.0,Area 3,42.857142857142854,Classifiable units (%),,,7
+AdV,mouse,2.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,2.0,Area 2,25.0,Classifiable units (%),,,7
+AdV,mouse,2.0,Area 3,10.526315789473683,Classifiable units (%),,,7
+AdV,mouse,3.0,Area 1,8.51063829787234,Classifiable units (%),,,7
+AdV,mouse,3.0,Area 2,15.384615384615383,Classifiable units (%),,,7
+AdV,mouse,3.0,Area 3,16.666666666666664,Classifiable units (%),,,7
+AdV,mouse,4.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,4.0,Area 2,16.666666666666664,Classifiable units (%),,,7
+AdV,mouse,4.0,Area 3,17.647058823529413,Classifiable units (%),,,7
+AdV,mouse,5.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,5.0,Area 2,8.771929824561402,Classifiable units (%),,,7
+AdV,mouse,5.0,Area 3,15.384615384615383,Classifiable units (%),,,7
+AdV,mouse,6.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,6.0,Area 2,8.333333333333332,Classifiable units (%),,,7
+AdV,mouse,6.0,Area 3,50.0,Classifiable units (%),,,7
+AdV,mouse,7.0,Area 1,15.384615384615383,Classifiable units (%),,,7
+AdV,mouse,7.0,Area 2,17.24137931034483,Classifiable units (%),,,7
+AdV,mouse,7.0,Area 3,40.0,Classifiable units (%),,,7
+AdV,mouse,8.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,8.0,Area 2,9.375,Classifiable units (%),,,7
+AdV,mouse,8.0,Area 3,32.0,Classifiable units (%),,,7
+AdV,mouse,9.0,Area 1,11.538461538461538,Classifiable units (%),,,7
+AdV,mouse,9.0,Area 2,43.75,Classifiable units (%),,,7
+AdV,mouse,9.0,Area 3,18.75,Classifiable units (%),,,7
+AdV,mouse,10.0,Area 1,4.3478260869565215,Classifiable units (%),,,7
+AdV,mouse,10.0,Area 2,20.0,Classifiable units (%),,,7
+AdV,mouse,10.0,Area 3,30.76923076923077,Classifiable units (%),,,7
+AdV,mouse,11.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,11.0,Area 2,15.789473684210526,Classifiable units (%),,,7
+AdV,mouse,11.0,Area 3,15.789473684210526,Classifiable units (%),,,7
+AdV,mouse,12.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,12.0,Area 2,25.0,Classifiable units (%),,,7
+AdV,mouse,12.0,Area 3,27.27272727272727,Classifiable units (%),,,7
+AdV,mouse,13.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,13.0,Area 2,6.896551724137931,Classifiable units (%),,,7
+AdV,mouse,13.0,Area 3,18.75,Classifiable units (%),,,7
+AdV,mouse,14.0,Area 1,64.70588235294117,Classifiable units (%),,,7
+AdV,mouse,14.0,Area 2,20.0,Classifiable units (%),,,7
+AdV,mouse,14.0,Area 3,18.75,Classifiable units (%),,,7
+AdV,mouse,15.0,Area 1,21.428571428571427,Classifiable units (%),,,7
+AdV,mouse,15.0,Area 2,15.151515151515152,Classifiable units (%),,,7
+AdV,mouse,15.0,Area 3,20.0,Classifiable units (%),,,7
+AdV,mouse,16.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,16.0,Area 2,29.72972972972973,Classifiable units (%),,,7
+AdV,mouse,16.0,Area 3,28.57142857142857,Classifiable units (%),,,7
+AdV,mouse,17.0,Area 1,0.0,Classifiable units (%),,,7
+AdV,mouse,17.0,Area 2,20.454545454545457,Classifiable units (%),,,7
+AdV,mouse,17.0,Area 3,22.22222222222222,Classifiable units (%),,,7
+AdV,mouse,18.0,Area 1,14.285714285714285,Classifiable units (%),,,7
+AdV,mouse,18.0,Area 2,27.27272727272727,Classifiable units (%),,,7
+AdV,mouse,18.0,Area 3,41.66666666666667,Classifiable units (%),,,7
+AdV,reported estimate,,Area 1,7.788983854174038,Classifiable units (%),2.1490355671669272,15.863802345103696,7
+AdV,reported estimate,,Area 2,18.8029906207084,Classifiable units (%),14.95816787052892,23.09023618317799,7
+AdV,reported estimate,,Area 3,25.97908603932856,Classifiable units (%),21.120426299992864,31.277484940168744,7
+MM,mouse,1.0,Area 1,3.0638111980284326e-05,Pairwise phase consistency,,,8
+MM,mouse,1.0,Area 2,0.0001782391728815,Pairwise phase consistency,,,8
+MM,mouse,1.0,Area 3,0.0101662640446675,Pairwise phase consistency,,,8
+MM,mouse,3.0,Area 1,0.0003122337337543,Pairwise phase consistency,,,8
+MM,mouse,3.0,Area 2,0.0001245755002958,Pairwise phase consistency,,,8
+MM,mouse,3.0,Area 3,0.1172548405059757,Pairwise phase consistency,,,8
+MM,mouse,4.0,Area 1,0.0003048900333651,Pairwise phase consistency,,,8
+MM,mouse,4.0,Area 2,0.0020222317463462,Pairwise phase consistency,,,8
+MM,mouse,4.0,Area 3,0.0396133205551127,Pairwise phase consistency,,,8
+MM,mouse,5.0,Area 1,0.0002653830474949,Pairwise phase consistency,,,8
+MM,mouse,5.0,Area 2,0.0007040613025388,Pairwise phase consistency,,,8
+MM,mouse,5.0,Area 3,0.0431974176025096,Pairwise phase consistency,,,8
+MM,mouse,6.0,Area 1,0.0002406496940274,Pairwise phase consistency,,,8
+MM,mouse,6.0,Area 2,0.00049651948885,Pairwise phase consistency,,,8
+MM,mouse,6.0,Area 3,0.0660730547303582,Pairwise phase consistency,,,8
+MM,mouse,7.0,Area 1,0.0001270217923117,Pairwise phase consistency,,,8
+MM,mouse,7.0,Area 2,0.0001304211573402,Pairwise phase consistency,,,8
+MM,mouse,7.0,Area 3,0.0716925123722649,Pairwise phase consistency,,,8
+MM,mouse,8.0,Area 1,0.0002103995259785,Pairwise phase consistency,,,8
+MM,mouse,8.0,Area 2,0.000830198439435,Pairwise phase consistency,,,8
+MM,mouse,8.0,Area 3,0.074878331600508,Pairwise phase consistency,,,8
+MM,mouse,9.0,Area 1,0.000206866646565,Pairwise phase consistency,,,8
+MM,mouse,9.0,Area 2,0.0011093405653491,Pairwise phase consistency,,,8
+MM,mouse,9.0,Area 3,0.0337471229933315,Pairwise phase consistency,,,8
+MM,mouse,10.0,Area 1,0.0002207291694049,Pairwise phase consistency,,,8
+MM,mouse,10.0,Area 2,0.0002907713162961,Pairwise phase consistency,,,8
+MM,mouse,10.0,Area 3,0.0230517839760298,Pairwise phase consistency,,,8
+MM,mouse,11.0,Area 1,0.0001890774333914,Pairwise phase consistency,,,8
+MM,mouse,11.0,Area 2,0.00019848081715,Pairwise phase consistency,,,8
+MM,mouse,11.0,Area 3,0.0404052713092313,Pairwise phase consistency,,,8
+MM,mouse,12.0,Area 1,0.0001129103336702,Pairwise phase consistency,,,8
+MM,mouse,12.0,Area 2,0.0004044862931593,Pairwise phase consistency,,,8
+MM,mouse,12.0,Area 3,0.0518713892377801,Pairwise phase consistency,,,8
+MM,mouse,13.0,Area 1,,Pairwise phase consistency,,,8
+MM,mouse,13.0,Area 2,0.0004978573854409,Pairwise phase consistency,,,8
+MM,mouse,13.0,Area 3,0.0252960544884123,Pairwise phase consistency,,,8
+MM,mouse,14.0,Area 1,0.0003617130587244,Pairwise phase consistency,,,8
+MM,mouse,14.0,Area 2,0.0005400490786176,Pairwise phase consistency,,,8
+MM,mouse,14.0,Area 3,0.0145335242084166,Pairwise phase consistency,,,8
+MM,mouse,15.0,Area 1,0.0002327590119529,Pairwise phase consistency,,,8
+MM,mouse,15.0,Area 2,0.0002452042445124,Pairwise phase consistency,,,8
+MM,mouse,15.0,Area 3,0.0573296096238066,Pairwise phase consistency,,,8
+MM,mouse,16.0,Area 1,0.0001804882888066,Pairwise phase consistency,,,8
+MM,mouse,16.0,Area 2,0.0005191275832747,Pairwise phase consistency,,,8
+MM,mouse,16.0,Area 3,0.1617594246349002,Pairwise phase consistency,,,8
+MM,mouse,17.0,Area 1,5.810641104700098e-05,Pairwise phase consistency,,,8
+MM,mouse,17.0,Area 2,0.0007279092540832,Pairwise phase consistency,,,8
+MM,mouse,17.0,Area 3,0.047981607623962,Pairwise phase consistency,,,8
+MM,mouse,18.0,Area 1,0.0029502190552205,Pairwise phase consistency,,,8
+MM,mouse,18.0,Area 2,0.0001787333368516,Pairwise phase consistency,,,8
+MM,mouse,18.0,Area 3,0.100356396104036,Pairwise phase consistency,,,8
+MM,reported estimate,,Area 1,0.000375255334231,Pairwise phase consistency,0.0001612706430452,0.0008981717451673,8
+MM,reported estimate,,Area 2,0.000541070981319,Pairwise phase consistency,0.0003275417626115,0.0008175645178858,8
+MM,reported estimate,,Area 3,0.0576004662124296,Pairwise phase consistency,0.0392452120262556,0.0812001055528069,8
+AdV,mouse,1.0,Area 1,6.915145697062433e-05,Pairwise phase consistency,,,8
+AdV,mouse,1.0,Area 2,0.0003072841148582,Pairwise phase consistency,,,8
+AdV,mouse,1.0,Area 3,0.0080814531258228,Pairwise phase consistency,,,8
+AdV,mouse,2.0,Area 1,1.0195530474518916e-05,Pairwise phase consistency,,,8
+AdV,mouse,2.0,Area 2,3.772393664151758e-06,Pairwise phase consistency,,,8
+AdV,mouse,2.0,Area 3,2.4170576870030884e-05,Pairwise phase consistency,,,8
+AdV,mouse,3.0,Area 1,0.0001944601939336,Pairwise phase consistency,,,8
+AdV,mouse,3.0,Area 2,0.0018319862689574,Pairwise phase consistency,,,8
+AdV,mouse,3.0,Area 3,0.0877281288487391,Pairwise phase consistency,,,8
+AdV,mouse,4.0,Area 1,0.0006572156276111,Pairwise phase consistency,,,8
+AdV,mouse,4.0,Area 2,0.0048905024781909,Pairwise phase consistency,,,8
+AdV,mouse,4.0,Area 3,0.0243016354855799,Pairwise phase consistency,,,8
+AdV,mouse,5.0,Area 1,0.0003078020222769,Pairwise phase consistency,,,8
+AdV,mouse,5.0,Area 2,0.0012917225387734,Pairwise phase consistency,,,8
+AdV,mouse,5.0,Area 3,0.0281541818970188,Pairwise phase consistency,,,8
+AdV,mouse,6.0,Area 1,0.0039772259156008,Pairwise phase consistency,,,8
+AdV,mouse,6.0,Area 2,0.0050786983918359,Pairwise phase consistency,,,8
+AdV,mouse,6.0,Area 3,0.0557403015897972,Pairwise phase consistency,,,8
+AdV,mouse,7.0,Area 1,0.0002168103790134,Pairwise phase consistency,,,8
+AdV,mouse,7.0,Area 2,0.001495086737757,Pairwise phase consistency,,,8
+AdV,mouse,7.0,Area 3,0.0564912152803784,Pairwise phase consistency,,,8
+AdV,mouse,8.0,Area 1,0.0002589452587712,Pairwise phase consistency,,,8
+AdV,mouse,8.0,Area 2,0.0017991545651548,Pairwise phase consistency,,,8
+AdV,mouse,8.0,Area 3,0.0592819933158998,Pairwise phase consistency,,,8
+AdV,mouse,9.0,Area 1,0.0002005633689076,Pairwise phase consistency,,,8
+AdV,mouse,9.0,Area 2,0.0049058785437576,Pairwise phase consistency,,,8
+AdV,mouse,9.0,Area 3,0.0364006022355617,Pairwise phase consistency,,,8
+AdV,mouse,10.0,Area 1,0.0001705084984008,Pairwise phase consistency,,,8
+AdV,mouse,10.0,Area 2,0.0010882446342021,Pairwise phase consistency,,,8
+AdV,mouse,10.0,Area 3,0.0182289833242312,Pairwise phase consistency,,,8
+AdV,mouse,11.0,Area 1,0.0001385521128739,Pairwise phase consistency,,,8
+AdV,mouse,11.0,Area 2,0.0004756788281541,Pairwise phase consistency,,,8
+AdV,mouse,11.0,Area 3,0.0261996643334805,Pairwise phase consistency,,,8
+AdV,mouse,12.0,Area 1,0.0001146761384289,Pairwise phase consistency,,,8
+AdV,mouse,12.0,Area 2,0.0017931532736008,Pairwise phase consistency,,,8
+AdV,mouse,12.0,Area 3,0.0381781838627294,Pairwise phase consistency,,,8
+AdV,mouse,13.0,Area 1,0.0005285943791333,Pairwise phase consistency,,,8
+AdV,mouse,13.0,Area 2,0.0016690740787739,Pairwise phase consistency,,,8
+AdV,mouse,13.0,Area 3,0.0257196819258694,Pairwise phase consistency,,,8
+AdV,mouse,14.0,Area 1,0.0005402102604662,Pairwise phase consistency,,,8
+AdV,mouse,14.0,Area 2,0.0084601211209397,Pairwise phase consistency,,,8
+AdV,mouse,14.0,Area 3,0.0105755095794899,Pairwise phase consistency,,,8
+AdV,mouse,15.0,Area 1,0.0001648828735665,Pairwise phase consistency,,,8
+AdV,mouse,15.0,Area 2,0.0020384191532008,Pairwise phase consistency,,,8
+AdV,mouse,15.0,Area 3,0.0422223376626965,Pairwise phase consistency,,,8
+AdV,mouse,16.0,Area 1,0.0001863472516285,Pairwise phase consistency,,,8
+AdV,mouse,16.0,Area 2,0.0026062366112358,Pairwise phase consistency,,,8
+AdV,mouse,16.0,Area 3,0.1128062424114511,Pairwise phase consistency,,,8
+AdV,mouse,17.0,Area 1,0.0003312248667606,Pairwise phase consistency,,,8
+AdV,mouse,17.0,Area 2,0.0038568946495187,Pairwise phase consistency,,,8
+AdV,mouse,17.0,Area 3,0.0507089396426828,Pairwise phase consistency,,,8
+AdV,mouse,18.0,Area 1,0.0030632842275465,Pairwise phase consistency,,,8
+AdV,mouse,18.0,Area 2,0.001072900493166,Pairwise phase consistency,,,8
+AdV,mouse,18.0,Area 3,0.0681774172119018,Pairwise phase consistency,,,8
+AdV,reported estimate,,Area 1,0.0006183694645758,Pairwise phase consistency,0.0002235602467825,0.0011683707575209,8
+AdV,reported estimate,,Area 2,0.0024813782708745,Pairwise phase consistency,0.0015865407836916,0.0035142646623485,8
+AdV,reported estimate,,Area 3,0.0416122579061222,Pairwise phase consistency,0.0293487659166928,0.0551162744212069,8
+MM,mouse,1.0,Area 1,-1.244306947737526,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,1.0,Area 2,-1.9492537560073857,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,1.0,Area 3,-1.6457838000735006,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,3.0,Area 1,-0.7391614613557006,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,3.0,Area 2,-1.343511141804118,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,3.0,Area 3,-1.2287058376932307,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,4.0,Area 1,-1.114544719289822,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,4.0,Area 2,-1.7172765056175323,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,4.0,Area 3,-1.5672312933455337,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,5.0,Area 1,-1.0414370261046864,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,5.0,Area 2,-1.6661093387843755,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,5.0,Area 3,-1.4800134122489388,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,6.0,Area 1,-0.91661386156182,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,6.0,Area 2,-1.153698036759238,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,6.0,Area 3,-1.2426582244106892,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,7.0,Area 1,-1.0044996745496972,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,7.0,Area 2,-1.512525843808148,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,7.0,Area 3,-1.4375629918251946,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,8.0,Area 1,-0.6756706469101064,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,8.0,Area 2,-1.3777101224264832,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,8.0,Area 3,-1.1871217000268506,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,9.0,Area 1,-0.834856374630621,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,9.0,Area 2,-1.4984561641557002,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,9.0,Area 3,-1.269780151599662,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,10.0,Area 1,-0.8094955904737128,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,10.0,Area 2,-1.5162262068643988,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,10.0,Area 3,-1.3314013329491043,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,11.0,Area 1,-1.168256965051783,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,11.0,Area 2,-1.9157378416197823,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,11.0,Area 3,-1.5323321520605089,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,12.0,Area 1,-0.4331457249298304,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,12.0,Area 2,-1.4073550951883118,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,12.0,Area 3,-1.3771723688005568,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,13.0,Area 1,,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,13.0,Area 2,-1.5692585207493237,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,13.0,Area 3,-1.5439885260049404,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,14.0,Area 1,-0.8670055942832323,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,14.0,Area 2,-1.8412532322560864,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,14.0,Area 3,-1.222958697685936,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,15.0,Area 1,-0.6914689284244895,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,15.0,Area 2,-1.3865694679817222,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,15.0,Area 3,-1.0856375687156106,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,16.0,Area 1,-1.3187689572700274,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,16.0,Area 2,-1.9678941450224163,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,16.0,Area 3,-1.6727139198427774,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,17.0,Area 1,-0.9332161214536122,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,17.0,Area 2,-1.8999460726297797,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,17.0,Area 3,-1.5254400008286633,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,18.0,Area 1,-1.0061339376878595,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,18.0,Area 2,-1.5474163497595514,"Aperiodic slope, 30–50 Hz",,,9
+MM,mouse,18.0,Area 3,-1.2994250913836984,"Aperiodic slope, 30–50 Hz",,,9
+MM,reported estimate,,Area 1,-0.924911408232158,"Aperiodic slope, 30–50 Hz",-1.0307169064091537,-0.8136274692754624,9
+MM,reported estimate,,Area 2,-1.604129284790256,"Aperiodic slope, 30–50 Hz",-1.713824128640541,-1.4918612748013764,9
+MM,reported estimate,,Area 3,-1.3911721805585526,"Aperiodic slope, 30–50 Hz",-1.4730326266446383,-1.3082858706943965,9
+AdV,mouse,1.0,Area 1,9.103163631862094,log₂ broad:narrow output,,,9
+AdV,mouse,1.0,Area 2,1.2315979523485947,log₂ broad:narrow output,,,9
+AdV,mouse,1.0,Area 3,-0.5219587913858753,log₂ broad:narrow output,,,9
+AdV,mouse,2.0,Area 1,8.430301251799495,log₂ broad:narrow output,,,9
+AdV,mouse,2.0,Area 2,2.4378411102801874,log₂ broad:narrow output,,,9
+AdV,mouse,2.0,Area 3,1.2095954641055,log₂ broad:narrow output,,,9
+AdV,mouse,3.0,Area 1,3.989276370286442,log₂ broad:narrow output,,,9
+AdV,mouse,3.0,Area 2,2.546582259172514,log₂ broad:narrow output,,,9
+AdV,mouse,3.0,Area 3,2.6725859886522634,log₂ broad:narrow output,,,9
+AdV,mouse,4.0,Area 1,7.516069158582814,log₂ broad:narrow output,,,9
+AdV,mouse,4.0,Area 2,2.1695674366424953,log₂ broad:narrow output,,,9
+AdV,mouse,4.0,Area 3,2.929177603581068,log₂ broad:narrow output,,,9
+AdV,mouse,5.0,Area 1,9.137918710065389,log₂ broad:narrow output,,,9
+AdV,mouse,5.0,Area 2,2.4174217728357275,log₂ broad:narrow output,,,9
+AdV,mouse,5.0,Area 3,2.1195433253958713,log₂ broad:narrow output,,,9
+AdV,mouse,6.0,Area 1,8.295427018318408,log₂ broad:narrow output,,,9
+AdV,mouse,6.0,Area 2,2.3948194857091343,log₂ broad:narrow output,,,9
+AdV,mouse,6.0,Area 3,-1.5300119949705524,log₂ broad:narrow output,,,9
+AdV,mouse,7.0,Area 1,1.4106620147005031,log₂ broad:narrow output,,,9
+AdV,mouse,7.0,Area 2,2.330068679491047,log₂ broad:narrow output,,,9
+AdV,mouse,7.0,Area 3,-0.241896748577674,log₂ broad:narrow output,,,9
+AdV,mouse,8.0,Area 1,8.354167472369019,log₂ broad:narrow output,,,9
+AdV,mouse,8.0,Area 2,1.6922174071309566,log₂ broad:narrow output,,,9
+AdV,mouse,8.0,Area 3,0.7596900338931892,log₂ broad:narrow output,,,9
+AdV,mouse,9.0,Area 1,3.057173092624797,log₂ broad:narrow output,,,9
+AdV,mouse,9.0,Area 2,-1.27674748009512,log₂ broad:narrow output,,,9
+AdV,mouse,9.0,Area 3,1.080737109454626,log₂ broad:narrow output,,,9
+AdV,mouse,10.0,Area 1,2.3211319514462585,log₂ broad:narrow output,,,9
+AdV,mouse,10.0,Area 2,-0.2497439513244591,log₂ broad:narrow output,,,9
+AdV,mouse,10.0,Area 3,0.1104385123953086,log₂ broad:narrow output,,,9
+AdV,mouse,11.0,Area 1,6.27814248151144,log₂ broad:narrow output,,,9
+AdV,mouse,11.0,Area 2,0.7002396315267424,log₂ broad:narrow output,,,9
+AdV,mouse,11.0,Area 3,1.0697984064081,log₂ broad:narrow output,,,9
+AdV,mouse,12.0,Area 1,7.78086621019551,log₂ broad:narrow output,,,9
+AdV,mouse,12.0,Area 2,1.6283640620321258,log₂ broad:narrow output,,,9
+AdV,mouse,12.0,Area 3,-0.0742911267377572,log₂ broad:narrow output,,,9
+AdV,mouse,13.0,Area 1,8.420667151016163,log₂ broad:narrow output,,,9
+AdV,mouse,13.0,Area 2,4.52987461313618,log₂ broad:narrow output,,,9
+AdV,mouse,13.0,Area 3,0.6556720288068599,log₂ broad:narrow output,,,9
+AdV,mouse,14.0,Area 1,0.738070348150061,log₂ broad:narrow output,,,9
+AdV,mouse,14.0,Area 2,1.2393254475664837,log₂ broad:narrow output,,,9
+AdV,mouse,14.0,Area 3,1.3692753059098206,log₂ broad:narrow output,,,9
+AdV,mouse,15.0,Area 1,2.1345019788025397,log₂ broad:narrow output,,,9
+AdV,mouse,15.0,Area 2,1.7153101473312855,log₂ broad:narrow output,,,9
+AdV,mouse,15.0,Area 3,-0.3987543690801466,log₂ broad:narrow output,,,9
+AdV,mouse,16.0,Area 1,8.834786003400758,log₂ broad:narrow output,,,9
+AdV,mouse,16.0,Area 2,1.612943661214859,log₂ broad:narrow output,,,9
+AdV,mouse,16.0,Area 3,0.4600401100503781,log₂ broad:narrow output,,,9
+AdV,mouse,17.0,Area 1,7.178425471776345,log₂ broad:narrow output,,,9
+AdV,mouse,17.0,Area 2,0.9190085164317776,log₂ broad:narrow output,,,9
+AdV,mouse,17.0,Area 3,0.8827700887296335,log₂ broad:narrow output,,,9
+AdV,mouse,18.0,Area 1,2.794291502791628,log₂ broad:narrow output,,,9
+AdV,mouse,18.0,Area 2,1.2626721300539463,log₂ broad:narrow output,,,9
+AdV,mouse,18.0,Area 3,-0.4318112690980972,log₂ broad:narrow output,,,9
+AdV,reported estimate,,Area 1,5.876391212205537,log₂ broad:narrow output,4.481078034543402,7.21955580745015,9
+AdV,reported estimate,,Area 2,1.6278534934158042,log₂ broad:narrow output,1.0639503299658497,2.179488359066819,9
+AdV,reported estimate,,Area 3,0.6733666487518065,log₂ broad:narrow output,0.1553230285075686,1.201618933503881,9
+MM,mouse,1.0,Area 1,286.57517732064997,Geometric mean timescale (ms),,,10
+MM,mouse,1.0,Area 2,439.41003605060195,Geometric mean timescale (ms),,,10
+MM,mouse,1.0,Area 3,161.903865479409,Geometric mean timescale (ms),,,10
+MM,mouse,2.0,Area 1,104.28506624760912,Geometric mean timescale (ms),,,10
+MM,mouse,2.0,Area 2,180.64490807116053,Geometric mean timescale (ms),,,10
+MM,mouse,2.0,Area 3,157.43127992834528,Geometric mean timescale (ms),,,10
+MM,mouse,3.0,Area 1,120.55418190131512,Geometric mean timescale (ms),,,10
+MM,mouse,3.0,Area 2,431.5909779037696,Geometric mean timescale (ms),,,10
+MM,mouse,3.0,Area 3,152.01422606563696,Geometric mean timescale (ms),,,10
+MM,mouse,4.0,Area 1,119.07978455718158,Geometric mean timescale (ms),,,10
+MM,mouse,4.0,Area 2,198.77661975532027,Geometric mean timescale (ms),,,10
+MM,mouse,4.0,Area 3,205.82483686237697,Geometric mean timescale (ms),,,10
+MM,mouse,5.0,Area 1,112.60488397896384,Geometric mean timescale (ms),,,10
+MM,mouse,5.0,Area 2,310.89326103706037,Geometric mean timescale (ms),,,10
+MM,mouse,5.0,Area 3,138.42508197601668,Geometric mean timescale (ms),,,10
+MM,mouse,6.0,Area 1,312.9569923923273,Geometric mean timescale (ms),,,10
+MM,mouse,6.0,Area 2,312.18510198429163,Geometric mean timescale (ms),,,10
+MM,mouse,6.0,Area 3,153.8976793843681,Geometric mean timescale (ms),,,10
+MM,mouse,7.0,Area 1,217.34421696876,Geometric mean timescale (ms),,,10
+MM,mouse,7.0,Area 2,,Geometric mean timescale (ms),,,10
+MM,mouse,7.0,Area 3,251.05321935526104,Geometric mean timescale (ms),,,10
+MM,mouse,8.0,Area 1,117.71176205287362,Geometric mean timescale (ms),,,10
+MM,mouse,8.0,Area 2,183.56891825886444,Geometric mean timescale (ms),,,10
+MM,mouse,8.0,Area 3,218.15278367288,Geometric mean timescale (ms),,,10
+MM,mouse,9.0,Area 1,178.78501563821536,Geometric mean timescale (ms),,,10
+MM,mouse,9.0,Area 2,209.9995243273039,Geometric mean timescale (ms),,,10
+MM,mouse,9.0,Area 3,123.31232269254691,Geometric mean timescale (ms),,,10
+MM,mouse,10.0,Area 1,129.02314188858378,Geometric mean timescale (ms),,,10
+MM,mouse,10.0,Area 2,,Geometric mean timescale (ms),,,10
+MM,mouse,10.0,Area 3,60.74412145240784,Geometric mean timescale (ms),,,10
+MM,mouse,11.0,Area 1,222.60857643935344,Geometric mean timescale (ms),,,10
+MM,mouse,11.0,Area 2,380.7461567681619,Geometric mean timescale (ms),,,10
+MM,mouse,11.0,Area 3,166.81288397032094,Geometric mean timescale (ms),,,10
+MM,mouse,12.0,Area 1,168.68975570248426,Geometric mean timescale (ms),,,10
+MM,mouse,12.0,Area 2,322.4716042529896,Geometric mean timescale (ms),,,10
+MM,mouse,12.0,Area 3,115.91794741368986,Geometric mean timescale (ms),,,10
+MM,mouse,13.0,Area 1,133.80849885830204,Geometric mean timescale (ms),,,10
+MM,mouse,13.0,Area 2,182.10826521457895,Geometric mean timescale (ms),,,10
+MM,mouse,13.0,Area 3,77.72240251556691,Geometric mean timescale (ms),,,10
+MM,mouse,14.0,Area 1,437.7104982874385,Geometric mean timescale (ms),,,10
+MM,mouse,14.0,Area 2,,Geometric mean timescale (ms),,,10
+MM,mouse,14.0,Area 3,63.62405025059367,Geometric mean timescale (ms),,,10
+MM,mouse,15.0,Area 1,131.4391835390543,Geometric mean timescale (ms),,,10
+MM,mouse,15.0,Area 2,339.6717437619512,Geometric mean timescale (ms),,,10
+MM,mouse,15.0,Area 3,122.09492760420156,Geometric mean timescale (ms),,,10
+MM,mouse,16.0,Area 1,127.3421250555632,Geometric mean timescale (ms),,,10
+MM,mouse,16.0,Area 2,225.68103415376035,Geometric mean timescale (ms),,,10
+MM,mouse,16.0,Area 3,548.8895516123431,Geometric mean timescale (ms),,,10
+MM,mouse,17.0,Area 1,130.10401467135782,Geometric mean timescale (ms),,,10
+MM,mouse,17.0,Area 2,243.54081981643955,Geometric mean timescale (ms),,,10
+MM,mouse,17.0,Area 3,207.75896788788444,Geometric mean timescale (ms),,,10
+MM,mouse,18.0,Area 1,59.98052129465093,Geometric mean timescale (ms),,,10
+MM,mouse,18.0,Area 2,200.419599689693,Geometric mean timescale (ms),,,10
+MM,mouse,18.0,Area 3,166.59631159093942,Geometric mean timescale (ms),,,10
+MM,reported estimate,,Area 1,154.65969564475478,Geometric mean timescale (ms),124.22490556169592,195.24018325443188,10
+MM,reported estimate,,Area 2,264.18804427642453,Geometric mean timescale (ms),213.3825097454459,326.4359391715817,10
+MM,reported estimate,,Area 3,150.3751621091964,Geometric mean timescale (ms),112.6367529897222,199.96125613590232,10
+AdV,mouse,1.0,Area 1,304.15896635972786,Integrated timescale (ms),,,10
+AdV,mouse,1.0,Area 2,444.02424153637514,Integrated timescale (ms),,,10
+AdV,mouse,1.0,Area 3,278.06291055063406,Integrated timescale (ms),,,10
+AdV,mouse,2.0,Area 1,400.06169670468074,Integrated timescale (ms),,,10
+AdV,mouse,2.0,Area 2,,Integrated timescale (ms),,,10
+AdV,mouse,2.0,Area 3,,Integrated timescale (ms),,,10
+AdV,mouse,3.0,Area 1,303.7297231307233,Integrated timescale (ms),,,10
+AdV,mouse,3.0,Area 2,414.49746753079256,Integrated timescale (ms),,,10
+AdV,mouse,3.0,Area 3,517.0120454822054,Integrated timescale (ms),,,10
+AdV,mouse,4.0,Area 1,410.50361288389354,Integrated timescale (ms),,,10
+AdV,mouse,4.0,Area 2,,Integrated timescale (ms),,,10
+AdV,mouse,4.0,Area 3,,Integrated timescale (ms),,,10
+AdV,mouse,5.0,Area 1,269.04929499863107,Integrated timescale (ms),,,10
+AdV,mouse,5.0,Area 2,542.9917651167705,Integrated timescale (ms),,,10
+AdV,mouse,5.0,Area 3,206.0287643675013,Integrated timescale (ms),,,10
+AdV,mouse,6.0,Area 1,,Integrated timescale (ms),,,10
+AdV,mouse,6.0,Area 2,555.5396610347816,Integrated timescale (ms),,,10
+AdV,mouse,6.0,Area 3,256.0947392190887,Integrated timescale (ms),,,10
+AdV,mouse,7.0,Area 1,197.90139088808297,Integrated timescale (ms),,,10
+AdV,mouse,7.0,Area 2,566.1951768336028,Integrated timescale (ms),,,10
+AdV,mouse,7.0,Area 3,272.37350141729723,Integrated timescale (ms),,,10
+AdV,mouse,8.0,Area 1,301.43380144301597,Integrated timescale (ms),,,10
+AdV,mouse,8.0,Area 2,1367.2919592222731,Integrated timescale (ms),,,10
+AdV,mouse,8.0,Area 3,133.5054735424547,Integrated timescale (ms),,,10
+AdV,mouse,9.0,Area 1,296.7747069179983,Integrated timescale (ms),,,10
+AdV,mouse,9.0,Area 2,385.1674299070394,Integrated timescale (ms),,,10
+AdV,mouse,9.0,Area 3,202.87453155090648,Integrated timescale (ms),,,10
+AdV,mouse,10.0,Area 1,1128.9675174643232,Integrated timescale (ms),,,10
+AdV,mouse,10.0,Area 2,,Integrated timescale (ms),,,10
+AdV,mouse,10.0,Area 3,139.38693499656614,Integrated timescale (ms),,,10
+AdV,mouse,11.0,Area 1,350.1825958487231,Integrated timescale (ms),,,10
+AdV,mouse,11.0,Area 2,,Integrated timescale (ms),,,10
+AdV,mouse,11.0,Area 3,,Integrated timescale (ms),,,10
+AdV,mouse,12.0,Area 1,288.1436264431603,Integrated timescale (ms),,,10
+AdV,mouse,12.0,Area 2,312.98296198032784,Integrated timescale (ms),,,10
+AdV,mouse,12.0,Area 3,373.5738080463165,Integrated timescale (ms),,,10
+AdV,mouse,13.0,Area 1,509.6279111534636,Integrated timescale (ms),,,10
+AdV,mouse,13.0,Area 2,,Integrated timescale (ms),,,10
+AdV,mouse,13.0,Area 3,89.00537182392385,Integrated timescale (ms),,,10
+AdV,mouse,14.0,Area 1,671.8797062566941,Integrated timescale (ms),,,10
+AdV,mouse,14.0,Area 2,480.7497133999143,Integrated timescale (ms),,,10
+AdV,mouse,14.0,Area 3,94.08866391179166,Integrated timescale (ms),,,10
+AdV,mouse,15.0,Area 1,152.86494494766225,Integrated timescale (ms),,,10
+AdV,mouse,15.0,Area 2,364.5274417437519,Integrated timescale (ms),,,10
+AdV,mouse,15.0,Area 3,,Integrated timescale (ms),,,10
+AdV,mouse,16.0,Area 1,286.5166924746812,Integrated timescale (ms),,,10
+AdV,mouse,16.0,Area 2,857.800392100644,Integrated timescale (ms),,,10
+AdV,mouse,16.0,Area 3,249.70113978828016,Integrated timescale (ms),,,10
+AdV,mouse,17.0,Area 1,338.1423462355478,Integrated timescale (ms),,,10
+AdV,mouse,17.0,Area 2,437.6730237713568,Integrated timescale (ms),,,10
+AdV,mouse,17.0,Area 3,142.8366733772826,Integrated timescale (ms),,,10
+AdV,mouse,18.0,Area 1,299.59021561003976,Integrated timescale (ms),,,10
+AdV,mouse,18.0,Area 2,,Integrated timescale (ms),,,10
+AdV,mouse,18.0,Area 3,,Integrated timescale (ms),,,10
+AdV,reported estimate,,Area 1,382.91345586829704,Integrated timescale (ms),297.36792694881296,501.4681878554461,10
+AdV,reported estimate,,Area 2,560.7867695148025,Integrated timescale (ms),432.5732929899294,738.7575426205465,10
+AdV,reported estimate,,Area 3,227.27265831340375,Integrated timescale (ms),169.20804207401213,294.4654466442894,10
+MM,reported estimate,,Area 1,85.60000000000001,Balanced accuracy (%),81.2375,90.22,11
+MM,reported estimate,,Area 2,92.38,Balanced accuracy (%),82.8625,97.825,11
+MM,reported estimate,,Area 3,85.21500000000002,Balanced accuracy (%),79.6275,90.2525,11
+AdV,mouse,1.0,Area 1,0.0868449131953847,Held-out gain (bits/trial),,,11
+AdV,mouse,1.0,Area 2,0.1652405651590753,Held-out gain (bits/trial),,,11
+AdV,mouse,1.0,Area 3,0.155386473093219,Held-out gain (bits/trial),,,11
+AdV,mouse,2.0,Area 1,0.0808072039805157,Held-out gain (bits/trial),,,11
+AdV,mouse,2.0,Area 2,0.3088745349251626,Held-out gain (bits/trial),,,11
+AdV,mouse,2.0,Area 3,0.1883665240140671,Held-out gain (bits/trial),,,11
+AdV,mouse,3.0,Area 1,0.096189884735293,Held-out gain (bits/trial),,,11
+AdV,mouse,3.0,Area 2,0.2469144538953923,Held-out gain (bits/trial),,,11
+AdV,mouse,3.0,Area 3,0.1201328266167266,Held-out gain (bits/trial),,,11
+AdV,mouse,4.0,Area 1,0.0087910477285546,Held-out gain (bits/trial),,,11
+AdV,mouse,4.0,Area 2,0.0059297227039385,Held-out gain (bits/trial),,,11
+AdV,mouse,4.0,Area 3,0.0207034015717469,Held-out gain (bits/trial),,,11
+AdV,mouse,5.0,Area 1,0.0531501751257101,Held-out gain (bits/trial),,,11
+AdV,mouse,5.0,Area 2,0.117222607147036,Held-out gain (bits/trial),,,11
+AdV,mouse,5.0,Area 3,0.1178993583753746,Held-out gain (bits/trial),,,11
+AdV,mouse,6.0,Area 1,0.3232015300228836,Held-out gain (bits/trial),,,11
+AdV,mouse,6.0,Area 2,0.1387764844115084,Held-out gain (bits/trial),,,11
+AdV,mouse,6.0,Area 3,0.2280749178404084,Held-out gain (bits/trial),,,11
+AdV,mouse,7.0,Area 1,0.2321324110919649,Held-out gain (bits/trial),,,11
+AdV,mouse,7.0,Area 2,-0.0388628929881876,Held-out gain (bits/trial),,,11
+AdV,mouse,7.0,Area 3,0.190971449463498,Held-out gain (bits/trial),,,11
+AdV,mouse,8.0,Area 1,0.3112739100309327,Held-out gain (bits/trial),,,11
+AdV,mouse,8.0,Area 2,0.4757046486559757,Held-out gain (bits/trial),,,11
+AdV,mouse,8.0,Area 3,0.3891245643442639,Held-out gain (bits/trial),,,11
+AdV,mouse,9.0,Area 1,0.375307787852877,Held-out gain (bits/trial),,,11
+AdV,mouse,9.0,Area 2,0.0487448901749681,Held-out gain (bits/trial),,,11
+AdV,mouse,9.0,Area 3,0.2003434755268564,Held-out gain (bits/trial),,,11
+AdV,mouse,10.0,Area 1,0.0101351431899601,Held-out gain (bits/trial),,,11
+AdV,mouse,10.0,Area 2,0.0905820393874068,Held-out gain (bits/trial),,,11
+AdV,mouse,10.0,Area 3,0.0552712149247931,Held-out gain (bits/trial),,,11
+AdV,mouse,11.0,Area 1,0.0394890185256242,Held-out gain (bits/trial),,,11
+AdV,mouse,11.0,Area 2,0.2807578656512096,Held-out gain (bits/trial),,,11
+AdV,mouse,11.0,Area 3,0.2041592484810055,Held-out gain (bits/trial),,,11
+AdV,mouse,12.0,Area 1,0.0826394725324922,Held-out gain (bits/trial),,,11
+AdV,mouse,12.0,Area 2,0.1123953754009837,Held-out gain (bits/trial),,,11
+AdV,mouse,12.0,Area 3,0.1351933488679143,Held-out gain (bits/trial),,,11
+AdV,mouse,13.0,Area 1,0.1559420639600109,Held-out gain (bits/trial),,,11
+AdV,mouse,13.0,Area 2,0.0191243816966159,Held-out gain (bits/trial),,,11
+AdV,mouse,13.0,Area 3,0.1718256616447042,Held-out gain (bits/trial),,,11
+AdV,mouse,14.0,Area 1,0.120847549275343,Held-out gain (bits/trial),,,11
+AdV,mouse,14.0,Area 2,0.0538084457278297,Held-out gain (bits/trial),,,11
+AdV,mouse,14.0,Area 3,0.2084525489802925,Held-out gain (bits/trial),,,11
+AdV,mouse,15.0,Area 1,0.1648677966355139,Held-out gain (bits/trial),,,11
+AdV,mouse,15.0,Area 2,0.129124519904795,Held-out gain (bits/trial),,,11
+AdV,mouse,15.0,Area 3,0.4744479619218788,Held-out gain (bits/trial),,,11
+AdV,mouse,16.0,Area 1,0.0280145299723095,Held-out gain (bits/trial),,,11
+AdV,mouse,16.0,Area 2,0.0813995564164474,Held-out gain (bits/trial),,,11
+AdV,mouse,16.0,Area 3,0.2206138225984338,Held-out gain (bits/trial),,,11
+AdV,mouse,17.0,Area 1,0.2054034522956888,Held-out gain (bits/trial),,,11
+AdV,mouse,17.0,Area 2,0.1667399358623381,Held-out gain (bits/trial),,,11
+AdV,mouse,17.0,Area 3,0.2610050547830317,Held-out gain (bits/trial),,,11
+AdV,mouse,18.0,Area 1,0.5253082873636834,Held-out gain (bits/trial),,,11
+AdV,mouse,18.0,Area 2,0.6589241951010975,Held-out gain (bits/trial),,,11
+AdV,mouse,18.0,Area 3,0.6503036774373073,Held-out gain (bits/trial),,,11
+AdV,reported estimate,,Area 1,0.1611303431952635,Held-out gain (bits/trial),0.1013997817445586,0.2288017543055611,11
+AdV,reported estimate,,Area 2,0.1700778516240885,Held-out gain (bits/trial),0.0992355291154833,0.2536110493208025,11
+AdV,reported estimate,,Area 3,0.2217930850269734,Held-out gain (bits/trial),0.160480909190807,0.294170509827977,11
+MM,reported estimate,,Trial start → stimulus,57.2,Balanced accuracy (%),52.995000000000005,61.50749999999999,12
+MM,reported estimate,,Stimulus → outcome,69.48,Balanced accuracy (%),60.455000000000005,75.52,12
+MM,reported estimate,,Outcome → trial end,83.495,Balanced accuracy (%),76.28500000000001,89.75,12
+AdV,mouse,1.0,Trial start → stimulus,48.56435643564356,Balanced recall (%),,,12
+AdV,mouse,1.0,Stimulus → outcome,78.36995894711423,Balanced recall (%),,,12
+AdV,mouse,1.0,Outcome → trial end,62.575464863559525,Balanced recall (%),,,12
+AdV,mouse,2.0,Trial start → stimulus,49.74898171829118,Balanced recall (%),,,12
+AdV,mouse,2.0,Stimulus → outcome,72.2885289381453,Balanced recall (%),,,12
+AdV,mouse,2.0,Outcome → trial end,63.109784976792646,Balanced recall (%),,,12
+AdV,mouse,3.0,Trial start → stimulus,54.12763466042154,Balanced recall (%),,,12
+AdV,mouse,3.0,Stimulus → outcome,82.78395784543325,Balanced recall (%),,,12
+AdV,mouse,3.0,Outcome → trial end,80.51912568306011,Balanced recall (%),,,12
+AdV,mouse,4.0,Trial start → stimulus,51.47360126083531,Balanced recall (%),,,12
+AdV,mouse,4.0,Stimulus → outcome,79.47202521670607,Balanced recall (%),,,12
+AdV,mouse,4.0,Outcome → trial end,63.262411347517734,Balanced recall (%),,,12
+AdV,mouse,5.0,Trial start → stimulus,48.379629629629626,Balanced recall (%),,,12
+AdV,mouse,5.0,Stimulus → outcome,78.01932367149759,Balanced recall (%),,,12
+AdV,mouse,5.0,Outcome → trial end,72.62479871175523,Balanced recall (%),,,12
+AdV,mouse,6.0,Trial start → stimulus,54.55368906455863,Balanced recall (%),,,12
+AdV,mouse,6.0,Stimulus → outcome,64.34727711901624,Balanced recall (%),,,12
+AdV,mouse,6.0,Outcome → trial end,60.28216952129995,Balanced recall (%),,,12
+AdV,mouse,7.0,Trial start → stimulus,32.555370326268154,Balanced recall (%),,,12
+AdV,mouse,7.0,Stimulus → outcome,56.99996597829416,Balanced recall (%),,,12
+AdV,mouse,7.0,Outcome → trial end,51.08132321754613,Balanced recall (%),,,12
+AdV,mouse,8.0,Trial start → stimulus,51.39860139860139,Balanced recall (%),,,12
+AdV,mouse,8.0,Stimulus → outcome,69.41861330159202,Balanced recall (%),,,12
+AdV,mouse,8.0,Outcome → trial end,77.66515399494122,Balanced recall (%),,,12
+AdV,mouse,9.0,Trial start → stimulus,30.309324202982467,Balanced recall (%),,,12
+AdV,mouse,9.0,Stimulus → outcome,46.91934577007964,Balanced recall (%),,,12
+AdV,mouse,9.0,Outcome → trial end,40.0749393687638,Balanced recall (%),,,12
+AdV,mouse,10.0,Trial start → stimulus,56.15377532228361,Balanced recall (%),,,12
+AdV,mouse,10.0,Stimulus → outcome,78.26979742173113,Balanced recall (%),,,12
+AdV,mouse,10.0,Outcome → trial end,75.27348066298343,Balanced recall (%),,,12
+AdV,mouse,11.0,Trial start → stimulus,54.55893832943013,Balanced recall (%),,,12
+AdV,mouse,11.0,Stimulus → outcome,71.5251756440281,Balanced recall (%),,,12
+AdV,mouse,11.0,Outcome → trial end,62.52878610460577,Balanced recall (%),,,12
+AdV,mouse,12.0,Trial start → stimulus,58.610563365349954,Balanced recall (%),,,12
+AdV,mouse,12.0,Stimulus → outcome,69.09017662150414,Balanced recall (%),,,12
+AdV,mouse,12.0,Outcome → trial end,60.17746962661408,Balanced recall (%),,,12
+AdV,mouse,13.0,Trial start → stimulus,49.782227815615435,Balanced recall (%),,,12
+AdV,mouse,13.0,Stimulus → outcome,69.55816306386339,Balanced recall (%),,,12
+AdV,mouse,13.0,Outcome → trial end,65.33473990721548,Balanced recall (%),,,12
+AdV,mouse,14.0,Trial start → stimulus,37.256283767911675,Balanced recall (%),,,12
+AdV,mouse,14.0,Stimulus → outcome,70.58844256518674,Balanced recall (%),,,12
+AdV,mouse,14.0,Outcome → trial end,41.367159971811134,Balanced recall (%),,,12
+AdV,mouse,15.0,Trial start → stimulus,54.15887304185176,Balanced recall (%),,,12
+AdV,mouse,15.0,Stimulus → outcome,62.637362637362635,Balanced recall (%),,,12
+AdV,mouse,15.0,Outcome → trial end,58.428805237315885,Balanced recall (%),,,12
+AdV,mouse,16.0,Trial start → stimulus,33.71192476575735,Balanced recall (%),,,12
+AdV,mouse,16.0,Stimulus → outcome,44.01064896449192,Balanced recall (%),,,12
+AdV,mouse,16.0,Outcome → trial end,38.32278809252152,Balanced recall (%),,,12
+AdV,mouse,17.0,Trial start → stimulus,34.11413417969973,Balanced recall (%),,,12
+AdV,mouse,17.0,Stimulus → outcome,45.423426809491005,Balanced recall (%),,,12
+AdV,mouse,17.0,Outcome → trial end,51.8093169906663,Balanced recall (%),,,12
+AdV,mouse,18.0,Trial start → stimulus,47.82606434974315,Balanced recall (%),,,12
+AdV,mouse,18.0,Stimulus → outcome,86.47334706016929,Balanced recall (%),,,12
+AdV,mouse,18.0,Outcome → trial end,72.7350720658888,Balanced recall (%),,,12
+AdV,reported estimate,,Trial start → stimulus,47.07133186860415,Balanced recall (%),42.77527784554541,50.970891818257655,12
+AdV,reported estimate,,Stimulus → outcome,68.1219743097615,Balanced recall (%),62.18802151538847,73.56398479105562,12
+AdV,reported estimate,,Outcome → trial end,60.95404390804771,Balanced recall (%),55.26842780049167,66.4717519053412,12
+MM,mouse,1.0,Area 1,8.86737427718224,"Participation ratio, 10 units",,,13
+MM,mouse,1.0,Area 2,8.080612632394738,"Participation ratio, 10 units",,,13
+MM,mouse,1.0,Area 3,,"Participation ratio, 10 units",,,13
+MM,mouse,2.0,Area 1,8.748694447829136,"Participation ratio, 10 units",,,13
+MM,mouse,2.0,Area 2,7.707127834154624,"Participation ratio, 10 units",,,13
+MM,mouse,2.0,Area 3,8.388955167489959,"Participation ratio, 10 units",,,13
+MM,mouse,3.0,Area 1,8.468824605546068,"Participation ratio, 10 units",,,13
+MM,mouse,3.0,Area 2,7.932397430688909,"Participation ratio, 10 units",,,13
+MM,mouse,3.0,Area 3,6.8520002672344456,"Participation ratio, 10 units",,,13
+MM,mouse,4.0,Area 1,8.729531150957138,"Participation ratio, 10 units",,,13
+MM,mouse,4.0,Area 2,,"Participation ratio, 10 units",,,13
+MM,mouse,4.0,Area 3,7.594989365856245,"Participation ratio, 10 units",,,13
+MM,mouse,5.0,Area 1,7.908881972546887,"Participation ratio, 10 units",,,13
+MM,mouse,5.0,Area 2,7.266337890155094,"Participation ratio, 10 units",,,13
+MM,mouse,5.0,Area 3,8.670217530350607,"Participation ratio, 10 units",,,13
+MM,mouse,6.0,Area 1,9.001202823077433,"Participation ratio, 10 units",,,13
+MM,mouse,6.0,Area 2,8.104536930165319,"Participation ratio, 10 units",,,13
+MM,mouse,6.0,Area 3,,"Participation ratio, 10 units",,,13
+MM,mouse,7.0,Area 1,8.710679506803023,"Participation ratio, 10 units",,,13
+MM,mouse,7.0,Area 2,,"Participation ratio, 10 units",,,13
+MM,mouse,7.0,Area 3,5.393862908621753,"Participation ratio, 10 units",,,13
+MM,mouse,8.0,Area 1,9.272513863273796,"Participation ratio, 10 units",,,13
+MM,mouse,8.0,Area 2,8.575522650087326,"Participation ratio, 10 units",,,13
+MM,mouse,8.0,Area 3,6.947982675092014,"Participation ratio, 10 units",,,13
+MM,mouse,9.0,Area 1,9.207296832848186,"Participation ratio, 10 units",,,13
+MM,mouse,9.0,Area 2,6.481994020287206,"Participation ratio, 10 units",,,13
+MM,mouse,9.0,Area 3,8.037167915831644,"Participation ratio, 10 units",,,13
+MM,mouse,10.0,Area 1,8.373674053452584,"Participation ratio, 10 units",,,13
+MM,mouse,10.0,Area 2,,"Participation ratio, 10 units",,,13
+MM,mouse,10.0,Area 3,8.743823813695416,"Participation ratio, 10 units",,,13
+MM,mouse,11.0,Area 1,8.181723910403608,"Participation ratio, 10 units",,,13
+MM,mouse,11.0,Area 2,8.158191238857432,"Participation ratio, 10 units",,,13
+MM,mouse,11.0,Area 3,7.988586890015824,"Participation ratio, 10 units",,,13
+MM,mouse,12.0,Area 1,9.346055009585736,"Participation ratio, 10 units",,,13
+MM,mouse,12.0,Area 2,,"Participation ratio, 10 units",,,13
+MM,mouse,12.0,Area 3,7.1540961332177115,"Participation ratio, 10 units",,,13
+MM,mouse,13.0,Area 1,9.259370814732655,"Participation ratio, 10 units",,,13
+MM,mouse,13.0,Area 2,7.081216923905913,"Participation ratio, 10 units",,,13
+MM,mouse,13.0,Area 3,7.419966553042136,"Participation ratio, 10 units",,,13
+MM,mouse,14.0,Area 1,8.299811873897912,"Participation ratio, 10 units",,,13
+MM,mouse,14.0,Area 2,,"Participation ratio, 10 units",,,13
+MM,mouse,14.0,Area 3,9.209285529025738,"Participation ratio, 10 units",,,13
+MM,mouse,15.0,Area 1,8.950427126468378,"Participation ratio, 10 units",,,13
+MM,mouse,15.0,Area 2,8.429790166730134,"Participation ratio, 10 units",,,13
+MM,mouse,15.0,Area 3,7.566208683510561,"Participation ratio, 10 units",,,13
+MM,mouse,16.0,Area 1,8.59685006261073,"Participation ratio, 10 units",,,13
+MM,mouse,16.0,Area 2,8.787223896734892,"Participation ratio, 10 units",,,13
+MM,mouse,16.0,Area 3,,"Participation ratio, 10 units",,,13
+MM,mouse,17.0,Area 1,8.011504195729525,"Participation ratio, 10 units",,,13
+MM,mouse,17.0,Area 2,8.109515631474796,"Participation ratio, 10 units",,,13
+MM,mouse,17.0,Area 3,8.37022536572713,"Participation ratio, 10 units",,,13
+MM,mouse,18.0,Area 1,8.383585361414669,"Participation ratio, 10 units",,,13
+MM,mouse,18.0,Area 2,6.474903824526252,"Participation ratio, 10 units",,,13
+MM,mouse,18.0,Area 3,,"Participation ratio, 10 units",,,13
+MM,reported estimate,,Area 1,8.684333438242206,"Participation ratio, 10 units",8.4845097602123,8.880681859718733,13
+MM,reported estimate,,Area 2,7.783797774627894,"Participation ratio, 10 units",7.376594903281656,8.157610334319262,13
+MM,reported estimate,,Area 3,7.738383485622227,"Participation ratio, 10 units",7.21626434256638,8.213657319965701,13
+AdV,mouse,1.0,Area 1,6.811294143511381,Dimensions,,,13
+AdV,mouse,1.0,Area 2,6.2252272476071076,Dimensions,,,13
+AdV,mouse,1.0,Area 3,6.497039788984079,Dimensions,,,13
+AdV,mouse,2.0,Area 1,16.79750857412909,Dimensions,,,13
+AdV,mouse,2.0,Area 2,15.746000722623185,Dimensions,,,13
+AdV,mouse,2.0,Area 3,15.120911848552344,Dimensions,,,13
+AdV,mouse,3.0,Area 1,11.640379702173425,Dimensions,,,13
+AdV,mouse,3.0,Area 2,10.482935466247287,Dimensions,,,13
+AdV,mouse,3.0,Area 3,8.386162042684536,Dimensions,,,13
+AdV,mouse,4.0,Area 1,5.803715328323731,Dimensions,,,13
+AdV,mouse,4.0,Area 2,4.150896808048918,Dimensions,,,13
+AdV,mouse,4.0,Area 3,5.331961214037511,Dimensions,,,13
+AdV,mouse,5.0,Area 1,12.226556006573626,Dimensions,,,13
+AdV,mouse,5.0,Area 2,11.250486255639135,Dimensions,,,13
+AdV,mouse,5.0,Area 3,10.498664897018472,Dimensions,,,13
+AdV,mouse,6.0,Area 1,9.424454033943212,Dimensions,,,13
+AdV,mouse,6.0,Area 2,9.174308142219484,Dimensions,,,13
+AdV,mouse,6.0,Area 3,7.204763615270042,Dimensions,,,13
+AdV,mouse,7.0,Area 1,23.63329499607106,Dimensions,,,13
+AdV,mouse,7.0,Area 2,18.60821319358716,Dimensions,,,13
+AdV,mouse,7.0,Area 3,10.086998457751172,Dimensions,,,13
+AdV,mouse,8.0,Area 1,23.740347592288536,Dimensions,,,13
+AdV,mouse,8.0,Area 2,23.223000617436345,Dimensions,,,13
+AdV,mouse,8.0,Area 3,15.7301994778098,Dimensions,,,13
+AdV,mouse,9.0,Area 1,29.08330398610798,Dimensions,,,13
+AdV,mouse,9.0,Area 2,17.148717865957483,Dimensions,,,13
+AdV,mouse,9.0,Area 3,16.24065290918879,Dimensions,,,13
+AdV,mouse,10.0,Area 1,4.859261863621906,Dimensions,,,13
+AdV,mouse,10.0,Area 2,4.212595206646328,Dimensions,,,13
+AdV,mouse,10.0,Area 3,4.702196257167321,Dimensions,,,13
+AdV,mouse,11.0,Area 1,15.20355880829558,Dimensions,,,13
+AdV,mouse,11.0,Area 2,14.76712792430799,Dimensions,,,13
+AdV,mouse,11.0,Area 3,12.264102263237117,Dimensions,,,13
+AdV,mouse,12.0,Area 1,10.905861853590192,Dimensions,,,13
+AdV,mouse,12.0,Area 2,9.76880555928321,Dimensions,,,13
+AdV,mouse,12.0,Area 3,8.691119743069088,Dimensions,,,13
+AdV,mouse,13.0,Area 1,15.383992604841376,Dimensions,,,13
+AdV,mouse,13.0,Area 2,10.67585040710083,Dimensions,,,13
+AdV,mouse,13.0,Area 3,9.176019499449511,Dimensions,,,13
+AdV,mouse,14.0,Area 1,8.693293853275698,Dimensions,,,13
+AdV,mouse,14.0,Area 2,7.984601820026144,Dimensions,,,13
+AdV,mouse,14.0,Area 3,9.861838778408934,Dimensions,,,13
+AdV,mouse,15.0,Area 1,13.421071654431174,Dimensions,,,13
+AdV,mouse,15.0,Area 2,11.889689176333484,Dimensions,,,13
+AdV,mouse,15.0,Area 3,10.917446666279224,Dimensions,,,13
+AdV,mouse,16.0,Area 1,6.847415090440987,Dimensions,,,13
+AdV,mouse,16.0,Area 2,6.827884435603049,Dimensions,,,13
+AdV,mouse,16.0,Area 3,6.193253963327126,Dimensions,,,13
+AdV,mouse,17.0,Area 1,20.873099373064424,Dimensions,,,13
+AdV,mouse,17.0,Area 2,18.124323963571932,Dimensions,,,13
+AdV,mouse,17.0,Area 3,16.15089092915002,Dimensions,,,13
+AdV,mouse,18.0,Area 1,10.827776849659651,Dimensions,,,13
+AdV,mouse,18.0,Area 2,7.692089455893213,Dimensions,,,13
+AdV,mouse,18.0,Area 3,8.23218053909986,Dimensions,,,13
+AdV,reported estimate,,Area 1,13.67645479524128,Dimensions,10.73295500680967,16.890906980388568,13
+AdV,reported estimate,,Area 2,11.552930792674015,Dimensions,9.218768439976545,14.004070597426727,13
+AdV,reported estimate,,Area 3,10.071466827249164,Dimensions,8.464956349218966,11.76897295934181,13
+MM,mouse,1.0,Area 1,0.0552829708937933,Modularity above null,,,14
+MM,mouse,1.0,Area 2,-0.061935202533181,Modularity above null,,,14
+MM,mouse,1.0,Area 3,,Modularity above null,,,14
+MM,mouse,2.0,Area 1,0.0525711098514996,Modularity above null,,,14
+MM,mouse,2.0,Area 2,0.010738875366305,Modularity above null,,,14
+MM,mouse,2.0,Area 3,0.1861264189731968,Modularity above null,,,14
+MM,mouse,3.0,Area 1,0.1645817025503826,Modularity above null,,,14
+MM,mouse,3.0,Area 2,-0.0071116888031364,Modularity above null,,,14
+MM,mouse,3.0,Area 3,-0.0248754572985781,Modularity above null,,,14
+MM,mouse,4.0,Area 1,0.0298939703716778,Modularity above null,,,14
+MM,mouse,4.0,Area 2,,Modularity above null,,,14
+MM,mouse,4.0,Area 3,0.0331239960838771,Modularity above null,,,14
+MM,mouse,5.0,Area 1,0.0115402236349356,Modularity above null,,,14
+MM,mouse,5.0,Area 2,-0.0034270613099293,Modularity above null,,,14
+MM,mouse,5.0,Area 3,0.0084330205397013,Modularity above null,,,14
+MM,mouse,6.0,Area 1,0.0661865854395091,Modularity above null,,,14
+MM,mouse,6.0,Area 2,0.1517110184663929,Modularity above null,,,14
+MM,mouse,6.0,Area 3,,Modularity above null,,,14
+MM,mouse,7.0,Area 1,0.2021590421178223,Modularity above null,,,14
+MM,mouse,7.0,Area 2,,Modularity above null,,,14
+MM,mouse,7.0,Area 3,-0.0417850622296444,Modularity above null,,,14
+MM,mouse,8.0,Area 1,0.0675692073467311,Modularity above null,,,14
+MM,mouse,8.0,Area 2,0.0194562462778223,Modularity above null,,,14
+MM,mouse,8.0,Area 3,-0.1046225545699874,Modularity above null,,,14
+MM,mouse,9.0,Area 1,0.1235974885356023,Modularity above null,,,14
+MM,mouse,9.0,Area 2,-0.1022058978113706,Modularity above null,,,14
+MM,mouse,9.0,Area 3,-0.0178543440291594,Modularity above null,,,14
+MM,mouse,10.0,Area 1,-0.1117140779734492,Modularity above null,,,14
+MM,mouse,10.0,Area 2,,Modularity above null,,,14
+MM,mouse,10.0,Area 3,-0.0649488871929385,Modularity above null,,,14
+MM,mouse,11.0,Area 1,-0.0421309666129563,Modularity above null,,,14
+MM,mouse,11.0,Area 2,0.1456627062605938,Modularity above null,,,14
+MM,mouse,11.0,Area 3,0.1531943882450238,Modularity above null,,,14
+MM,mouse,12.0,Area 1,0.0714303979342568,Modularity above null,,,14
+MM,mouse,12.0,Area 2,,Modularity above null,,,14
+MM,mouse,12.0,Area 3,0.0134560539832516,Modularity above null,,,14
+MM,mouse,13.0,Area 1,0.1074552972687795,Modularity above null,,,14
+MM,mouse,13.0,Area 2,-0.0563578652851672,Modularity above null,,,14
+MM,mouse,13.0,Area 3,-0.0966059448270783,Modularity above null,,,14
+MM,mouse,14.0,Area 1,-0.0486398478974054,Modularity above null,,,14
+MM,mouse,14.0,Area 2,,Modularity above null,,,14
+MM,mouse,14.0,Area 3,-0.0166001062252947,Modularity above null,,,14
+MM,mouse,15.0,Area 1,0.1929039726346164,Modularity above null,,,14
+MM,mouse,15.0,Area 2,-0.0164104716450686,Modularity above null,,,14
+MM,mouse,15.0,Area 3,-0.0263103828436367,Modularity above null,,,14
+MM,mouse,16.0,Area 1,0.0508601380797925,Modularity above null,,,14
+MM,mouse,16.0,Area 2,0.0445298258903354,Modularity above null,,,14
+MM,mouse,16.0,Area 3,,Modularity above null,,,14
+MM,mouse,17.0,Area 1,0.0543127841191568,Modularity above null,,,14
+MM,mouse,17.0,Area 2,0.0028063422058567,Modularity above null,,,14
+MM,mouse,17.0,Area 3,0.0570036288182498,Modularity above null,,,14
+MM,mouse,18.0,Area 1,0.0145157520989335,Modularity above null,,,14
+MM,mouse,18.0,Area 2,-0.1219444777080315,Modularity above null,,,14
+MM,mouse,18.0,Area 3,,Modularity above null,,,14
+MM,reported estimate,,Area 1,0.059020875021871,Modularity above null,0.0223945288420417,0.0962008411199565,14
+MM,reported estimate,,Area 2,0.0004240268747247,Modularity above null,-0.0410537028021325,0.044009491872227,14
+MM,reported estimate,,Area 3,0.0041239119590702,Modularity above null,-0.0352597339269521,0.0485551100147645,14
+AdV,mouse,1.0,Area 1,0.0484727798236205,Modularity Q,,,14
+AdV,mouse,1.0,Area 2,0.1329170793702537,Modularity Q,,,14
+AdV,mouse,1.0,Area 3,0.0769891144951362,Modularity Q,,,14
+AdV,mouse,2.0,Area 1,0.1810037803249408,Modularity Q,,,14
+AdV,mouse,2.0,Area 2,0.1467223072662769,Modularity Q,,,14
+AdV,mouse,2.0,Area 3,0.3602873024108908,Modularity Q,,,14
+AdV,mouse,3.0,Area 1,0.1202753765698891,Modularity Q,,,14
+AdV,mouse,3.0,Area 2,0.1759695957277511,Modularity Q,,,14
+AdV,mouse,3.0,Area 3,0.2075182596368955,Modularity Q,,,14
+AdV,mouse,4.0,Area 1,0.0310837907133409,Modularity Q,,,14
+AdV,mouse,4.0,Area 2,0.0,Modularity Q,,,14
+AdV,mouse,4.0,Area 3,0.1401214890099396,Modularity Q,,,14
+AdV,mouse,5.0,Area 1,0.0647294410304911,Modularity Q,,,14
+AdV,mouse,5.0,Area 2,0.2135267561003754,Modularity Q,,,14
+AdV,mouse,5.0,Area 3,0.3168286051183595,Modularity Q,,,14
+AdV,mouse,6.0,Area 1,0.094470997083006,Modularity Q,,,14
+AdV,mouse,6.0,Area 2,0.1151211953921602,Modularity Q,,,14
+AdV,mouse,6.0,Area 3,0.1189937480357783,Modularity Q,,,14
+AdV,mouse,7.0,Area 1,0.2242478408689411,Modularity Q,,,14
+AdV,mouse,7.0,Area 2,0.4559978238557673,Modularity Q,,,14
+AdV,mouse,7.0,Area 3,0.1416988932823022,Modularity Q,,,14
+AdV,mouse,8.0,Area 1,0.1655589718830966,Modularity Q,,,14
+AdV,mouse,8.0,Area 2,0.1197008483020749,Modularity Q,,,14
+AdV,mouse,8.0,Area 3,0.1945548644687361,Modularity Q,,,14
+AdV,mouse,9.0,Area 1,0.2380433048043725,Modularity Q,,,14
+AdV,mouse,9.0,Area 2,0.1014004084647107,Modularity Q,,,14
+AdV,mouse,9.0,Area 3,0.1830175841138457,Modularity Q,,,14
+AdV,mouse,10.0,Area 1,0.0867695205401266,Modularity Q,,,14
+AdV,mouse,10.0,Area 2,0.0,Modularity Q,,,14
+AdV,mouse,10.0,Area 3,0.0842626699369158,Modularity Q,,,14
+AdV,mouse,11.0,Area 1,0.0492696960958651,Modularity Q,,,14
+AdV,mouse,11.0,Area 2,0.2619855120187303,Modularity Q,,,14
+AdV,mouse,11.0,Area 3,0.3314249998715346,Modularity Q,,,14
+AdV,mouse,12.0,Area 1,0.190870661147281,Modularity Q,,,14
+AdV,mouse,12.0,Area 2,0.2251016703098113,Modularity Q,,,14
+AdV,mouse,12.0,Area 3,0.1685123929385523,Modularity Q,,,14
+AdV,mouse,13.0,Area 1,0.1329490321822703,Modularity Q,,,14
+AdV,mouse,13.0,Area 2,0.1094811301818486,Modularity Q,,,14
+AdV,mouse,13.0,Area 3,0.0753358235718344,Modularity Q,,,14
+AdV,mouse,14.0,Area 1,0.1918458059585153,Modularity Q,,,14
+AdV,mouse,14.0,Area 2,0.0390699149664757,Modularity Q,,,14
+AdV,mouse,14.0,Area 3,0.1669740685916544,Modularity Q,,,14
+AdV,mouse,15.0,Area 1,0.1505842368904192,Modularity Q,,,14
+AdV,mouse,15.0,Area 2,0.1633256349640989,Modularity Q,,,14
+AdV,mouse,15.0,Area 3,0.1625302883630123,Modularity Q,,,14
+AdV,mouse,16.0,Area 1,0.0277402142586151,Modularity Q,,,14
+AdV,mouse,16.0,Area 2,0.1112463552539523,Modularity Q,,,14
+AdV,mouse,16.0,Area 3,0.235241874682827,Modularity Q,,,14
+AdV,mouse,17.0,Area 1,0.0660863929962279,Modularity Q,,,14
+AdV,mouse,17.0,Area 2,0.2540675177717513,Modularity Q,,,14
+AdV,mouse,17.0,Area 3,0.2190183062449921,Modularity Q,,,14
+AdV,mouse,18.0,Area 1,0.1356743811268159,Modularity Q,,,14
+AdV,mouse,18.0,Area 2,0.0706658826574131,Modularity Q,,,14
+AdV,mouse,18.0,Area 3,0.1388657327538065,Modularity Q,,,14
+AdV,reported estimate,,Area 1,0.122204234683213,Modularity Q,0.0926119390540946,0.1525486064776383,14
+AdV,reported estimate,,Area 2,0.1497944240335251,Modularity Q,0.1045592893132762,0.2010686009483379,14
+AdV,reported estimate,,Area 3,0.1845653343070563,Modularity Q,0.1486845849782732,0.2238708295019448,14
+MM,mouse,1.0,Area 1,0.5383473951634422,LZ complexity / shuffled complexity,,,15
+MM,mouse,1.0,Area 2,0.2698182410058398,LZ complexity / shuffled complexity,,,15
+MM,mouse,1.0,Area 3,0.4443083308034902,LZ complexity / shuffled complexity,,,15
+MM,mouse,3.0,Area 1,0.5715454741569251,LZ complexity / shuffled complexity,,,15
+MM,mouse,3.0,Area 2,0.3109095586300117,LZ complexity / shuffled complexity,,,15
+MM,mouse,3.0,Area 3,0.4525422622322157,LZ complexity / shuffled complexity,,,15
+MM,mouse,4.0,Area 1,0.5232116816403615,LZ complexity / shuffled complexity,,,15
+MM,mouse,4.0,Area 2,0.3084093799477926,LZ complexity / shuffled complexity,,,15
+MM,mouse,4.0,Area 3,0.4278766949157856,LZ complexity / shuffled complexity,,,15
+MM,mouse,5.0,Area 1,0.5194023151144654,LZ complexity / shuffled complexity,,,15
+MM,mouse,5.0,Area 2,0.2790528253441565,LZ complexity / shuffled complexity,,,15
+MM,mouse,5.0,Area 3,0.3861229093333509,LZ complexity / shuffled complexity,,,15
+MM,mouse,6.0,Area 1,0.635212343365143,LZ complexity / shuffled complexity,,,15
+MM,mouse,6.0,Area 2,0.2875449511955532,LZ complexity / shuffled complexity,,,15
+MM,mouse,6.0,Area 3,0.3897858916868145,LZ complexity / shuffled complexity,,,15
+MM,mouse,7.0,Area 1,0.4149929610633698,LZ complexity / shuffled complexity,,,15
+MM,mouse,7.0,Area 2,0.215103734408905,LZ complexity / shuffled complexity,,,15
+MM,mouse,7.0,Area 3,0.4672024818273736,LZ complexity / shuffled complexity,,,15
+MM,mouse,8.0,Area 1,0.5056174403093604,LZ complexity / shuffled complexity,,,15
+MM,mouse,8.0,Area 2,0.2713138344328465,LZ complexity / shuffled complexity,,,15
+MM,mouse,8.0,Area 3,0.5007408162338609,LZ complexity / shuffled complexity,,,15
+MM,mouse,9.0,Area 1,0.5984127610976825,LZ complexity / shuffled complexity,,,15
+MM,mouse,9.0,Area 2,0.2284699512759812,LZ complexity / shuffled complexity,,,15
+MM,mouse,9.0,Area 3,0.4968843835064267,LZ complexity / shuffled complexity,,,15
+MM,mouse,10.0,Area 1,0.6152402221091814,LZ complexity / shuffled complexity,,,15
+MM,mouse,10.0,Area 2,0.3109368398383239,LZ complexity / shuffled complexity,,,15
+MM,mouse,10.0,Area 3,0.4444667472294223,LZ complexity / shuffled complexity,,,15
+MM,mouse,11.0,Area 1,0.5474018081659255,LZ complexity / shuffled complexity,,,15
+MM,mouse,11.0,Area 2,0.290371604818909,LZ complexity / shuffled complexity,,,15
+MM,mouse,11.0,Area 3,0.4549659889312031,LZ complexity / shuffled complexity,,,15
+MM,mouse,12.0,Area 1,0.5750076805204972,LZ complexity / shuffled complexity,,,15
+MM,mouse,12.0,Area 2,0.363811168303522,LZ complexity / shuffled complexity,,,15
+MM,mouse,12.0,Area 3,0.4131458479855484,LZ complexity / shuffled complexity,,,15
+MM,mouse,13.0,Area 1,,LZ complexity / shuffled complexity,,,15
+MM,mouse,13.0,Area 2,0.2728570969180769,LZ complexity / shuffled complexity,,,15
+MM,mouse,13.0,Area 3,0.3531977958632585,LZ complexity / shuffled complexity,,,15
+MM,mouse,14.0,Area 1,0.6228540160523374,LZ complexity / shuffled complexity,,,15
+MM,mouse,14.0,Area 2,0.320180666892079,LZ complexity / shuffled complexity,,,15
+MM,mouse,14.0,Area 3,0.4927061699153784,LZ complexity / shuffled complexity,,,15
+MM,mouse,15.0,Area 1,0.425895557496277,LZ complexity / shuffled complexity,,,15
+MM,mouse,15.0,Area 2,0.3041831776782718,LZ complexity / shuffled complexity,,,15
+MM,mouse,15.0,Area 3,0.4292754709442216,LZ complexity / shuffled complexity,,,15
+MM,mouse,16.0,Area 1,0.5430358369224759,LZ complexity / shuffled complexity,,,15
+MM,mouse,16.0,Area 2,0.3691317823690495,LZ complexity / shuffled complexity,,,15
+MM,mouse,16.0,Area 3,0.4134133507291455,LZ complexity / shuffled complexity,,,15
+MM,mouse,17.0,Area 1,0.6833169458957692,LZ complexity / shuffled complexity,,,15
+MM,mouse,17.0,Area 2,0.3837411351284381,LZ complexity / shuffled complexity,,,15
+MM,mouse,17.0,Area 3,0.4615843735158335,LZ complexity / shuffled complexity,,,15
+MM,mouse,18.0,Area 1,0.5789221394468116,LZ complexity / shuffled complexity,,,15
+MM,mouse,18.0,Area 2,0.318346858065004,LZ complexity / shuffled complexity,,,15
+MM,mouse,18.0,Area 3,0.3462099426903785,LZ complexity / shuffled complexity,,,15
+MM,reported estimate,,Area 1,0.5561510361575016,LZ complexity / shuffled complexity,0.5214302401131589,0.5889669440894248,15
+MM,reported estimate,,Area 2,0.3002460474266329,LZ complexity / shuffled complexity,0.2797992395822589,0.3211522769373923,15
+MM,reported estimate,,Area 3,0.4337899681378652,LZ complexity / shuffled complexity,0.4121434947155692,0.4547478348730298,15
+AdV,mouse,1.0,Area 1,0.8923354425447348,Normalized entropy,,,15
+AdV,mouse,1.0,Area 2,0.8111873692359381,Normalized entropy,,,15
+AdV,mouse,1.0,Area 3,0.827150990402267,Normalized entropy,,,15
+AdV,mouse,2.0,Area 1,0.9065089083445732,Normalized entropy,,,15
+AdV,mouse,2.0,Area 2,0.8566221597787372,Normalized entropy,,,15
+AdV,mouse,2.0,Area 3,0.860068332577405,Normalized entropy,,,15
+AdV,mouse,3.0,Area 1,0.8967454552723405,Normalized entropy,,,15
+AdV,mouse,3.0,Area 2,0.8160468808117758,Normalized entropy,,,15
+AdV,mouse,3.0,Area 3,0.8251902418644551,Normalized entropy,,,15
+AdV,mouse,4.0,Area 1,0.8946233503979425,Normalized entropy,,,15
+AdV,mouse,4.0,Area 2,0.8295783459853189,Normalized entropy,,,15
+AdV,mouse,4.0,Area 3,0.8338814137484717,Normalized entropy,,,15
+AdV,mouse,5.0,Area 1,0.9042834194596914,Normalized entropy,,,15
+AdV,mouse,5.0,Area 2,0.8291572673438474,Normalized entropy,,,15
+AdV,mouse,5.0,Area 3,0.8327385468207563,Normalized entropy,,,15
+AdV,mouse,6.0,Area 1,0.9156714708500662,Normalized entropy,,,15
+AdV,mouse,6.0,Area 2,0.8236130237735995,Normalized entropy,,,15
+AdV,mouse,6.0,Area 3,0.8355031672786128,Normalized entropy,,,15
+AdV,mouse,7.0,Area 1,0.8795366212528537,Normalized entropy,,,15
+AdV,mouse,7.0,Area 2,0.8064677600625035,Normalized entropy,,,15
+AdV,mouse,7.0,Area 3,0.8278693911135055,Normalized entropy,,,15
+AdV,mouse,8.0,Area 1,0.903182817339822,Normalized entropy,,,15
+AdV,mouse,8.0,Area 2,0.8305090155633449,Normalized entropy,,,15
+AdV,mouse,8.0,Area 3,0.8372880333505999,Normalized entropy,,,15
+AdV,mouse,9.0,Area 1,0.8954469668404922,Normalized entropy,,,15
+AdV,mouse,9.0,Area 2,0.8081827192324944,Normalized entropy,,,15
+AdV,mouse,9.0,Area 3,0.8346136370322352,Normalized entropy,,,15
+AdV,mouse,10.0,Area 1,0.9002025989758362,Normalized entropy,,,15
+AdV,mouse,10.0,Area 2,0.8331144439927264,Normalized entropy,,,15
+AdV,mouse,10.0,Area 3,0.8434573836917202,Normalized entropy,,,15
+AdV,mouse,11.0,Area 1,0.889455559168638,Normalized entropy,,,15
+AdV,mouse,11.0,Area 2,0.8093495608536585,Normalized entropy,,,15
+AdV,mouse,11.0,Area 3,0.830702885772551,Normalized entropy,,,15
+AdV,mouse,12.0,Area 1,0.90417302502372,Normalized entropy,,,15
+AdV,mouse,12.0,Area 2,0.8248598708457936,Normalized entropy,,,15
+AdV,mouse,12.0,Area 3,0.8323356239080006,Normalized entropy,,,15
+AdV,mouse,13.0,Area 1,0.8842602040148441,Normalized entropy,,,15
+AdV,mouse,13.0,Area 2,0.8199407732323126,Normalized entropy,,,15
+AdV,mouse,13.0,Area 3,0.8350580511443616,Normalized entropy,,,15
+AdV,mouse,14.0,Area 1,0.9129783189567008,Normalized entropy,,,15
+AdV,mouse,14.0,Area 2,0.804525324590789,Normalized entropy,,,15
+AdV,mouse,14.0,Area 3,0.8473581227893301,Normalized entropy,,,15
+AdV,mouse,15.0,Area 1,0.8947323964914695,Normalized entropy,,,15
+AdV,mouse,15.0,Area 2,0.8328521510478915,Normalized entropy,,,15
+AdV,mouse,15.0,Area 3,0.8420796520451109,Normalized entropy,,,15
+AdV,mouse,16.0,Area 1,0.8926872362334995,Normalized entropy,,,15
+AdV,mouse,16.0,Area 2,0.8381100370986655,Normalized entropy,,,15
+AdV,mouse,16.0,Area 3,0.8266560832972714,Normalized entropy,,,15
+AdV,mouse,17.0,Area 1,0.9165298392153642,Normalized entropy,,,15
+AdV,mouse,17.0,Area 2,0.8447303043296777,Normalized entropy,,,15
+AdV,mouse,17.0,Area 3,0.8380411620270997,Normalized entropy,,,15
+AdV,mouse,18.0,Area 1,0.9189176855596952,Normalized entropy,,,15
+AdV,mouse,18.0,Area 2,0.8398372017584468,Normalized entropy,,,15
+AdV,mouse,18.0,Area 3,0.8304540571043219,Normalized entropy,,,15
+AdV,reported estimate,,Area 1,0.9001261842190158,Normalized entropy,0.8951135641377572,0.905139617430004,15
+AdV,reported estimate,,Area 2,0.8254824560854179,Normalized entropy,0.8191931373567708,0.8320864067510381,15
+AdV,reported estimate,,Area 3,0.8355803764426709,Normalized entropy,0.8321026308541893,0.8397101470133216,15

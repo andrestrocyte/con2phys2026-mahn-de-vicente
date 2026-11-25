@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Q12 · Decoding C across trial segments</title>
+<style>
+*{box-sizing:border-box}body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;background:#fff;max-width:1100px;margin:55px auto;padding:0 26px;line-height:1.55}header{border-top:2px solid #111;padding-top:24px}h1{font-size:39px;font-weight:500;line-height:1.15;max-width:850px;margin:18px 0}h2{font-size:23px;font-weight:500;margin:0 0 14px}p{max-width:920px}small{letter-spacing:.08em}a{color:#000;text-underline-offset:3px}section,figure{margin:48px 0 0;border-top:1px solid #ccc;padding-top:24px}figure img{display:block;width:100%;height:auto}figcaption{font-size:14px;max-width:1000px}.controls{display:flex;gap:20px;flex-wrap:wrap;align-items:end;margin:18px 0}.controls label{display:flex;flex:1;flex-direction:column;gap:7px;min-width:150px}.controls select{font:inherit;color:#000;background:#fff;border:1px solid #aaa;border-radius:3px;padding:8px 10px;width:100%}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:9px 16px 9px 0;border-bottom:1px solid #ddd;font-weight:400}th{font-weight:500}.note{border-left:3px solid #222;padding-left:18px}.readout{font-variant-numeric:tabular-nums}.matrix{max-width:760px;margin-top:24px}.matrix td{padding:20px 12px;text-align:center}.matrix th{padding-right:14px}.muted{color:#000}select:focus-visible{outline:2px solid #333;outline-offset:3px}@media(max-width:600px){body{margin:25px auto;padding:0 17px}h1{font-size:30px}td,th{padding-right:8px;font-size:14px}.controls{gap:12px}.controls label{min-width:130px}.matrix td{padding:17px 7px}.matrix th{font-size:13px;max-width:95px}}@media print{body{margin:0}.controls{display:none}section,figure{break-before:page}}
+</style>
+<header>
+ <small>CON²PHYS / Q12 / PRIVATE LOCAL ANALYSIS</small>
+ <h1>When is C best decoded?</h1>
+ <p>The original full-segment analysis favors <strong>stimulus start to outcome</strong>. It uses all recorded neurons within each mouse and tests predictions on held-out trials. The entries are trial segments, not brain areas.</p>
+ <table aria-label="Primary cohort scores"><thead><tr><th>Trial segment</th><th>Mean balanced accuracy</th><th>95% mouse-bootstrap CI</th></tr></thead><tbody id="q12-cohort"></tbody></table>
+ <p class="note">The ranking depends on the readout window. The original within-trial matched prefixes change the largest mean to after-outcome, but that paired difference remains uncertain. In a new exploratory check using the first 200 ms of each segment, after-outcome scores 67.1% versus 55.2% during stimulus-to-outcome. Full segments on exactly those same eligible trials still favor stimulus-to-outcome (66.9% versus 61.1%). Changing the window changes both exposure and temporal coverage.</p>
+ <p>Balanced accuracy averages recall over C labels. Thirteen mice have two labels and five have three, so the original chance reference varies by mouse. A sparse class can carry one third of a mouse’s score even with very few trials.</p>
+ <p><a href="README.md">Methods and interpretation</a> · <a href="scores_by_mouse.csv">Every mouse score</a> · <a href="paired_comparisons.csv">Paired comparisons</a> · <a href="fold_label_support.csv">Training/test class support</a></p>
+</header>
+<section>
+ <h2>Inspect held-out predictions by C label</h2>
+ <div class="controls">
+  <label for="q12-mouse">Mouse<select id="q12-mouse"></select></label>
+  <label for="q12-condition">Analysis<select id="q12-condition"></select></label>
+  <label for="q12-epoch">Trial segment<select id="q12-epoch"></select></label>
+ </div>
+ <p id="q12-score" class="readout" aria-live="polite"></p>
+ <p class="muted">Rows: actual C code. Columns: predicted C code. Cells give percentages within each true class.</p>
+ <table id="q12-confusion" class="matrix" aria-label="Row-normalized held-out confusion matrix"></table>
+ <p id="q12-formula" class="readout"></p>
+ <p id="q12-detail" class="muted" aria-live="polite"></p>
+</section>
+<!-- Q12_FIGURES -->
+<script id="q12-data" type="application/json"><!-- Q12_DATA --></script>
+<script>
+(()=>{
+ const d=JSON.parse(document.getElementById('q12-data').textContent);
+ const id=x=>document.getElementById(x),mouse=id('q12-mouse'),condition=id('q12-condition'),epoch=id('q12-epoch');
+ const cell=(row,tag,text)=>{const e=document.createElement(tag);e.textContent=text;row.append(e);return e;};
+ for(let m=1;m<=18;m++){const o=document.createElement('option');o.value=m;o.textContent=String(m).padStart(2,'0');mouse.append(o);}
+ d.conditions.forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=d.condition_labels[c];condition.append(o);});
+ d.epochs.forEach((e,i)=>{const o=document.createElement('option');o.value=i;o.textContent=e;epoch.append(o);});
+ d.cohort.filter(r=>r.condition==='full_epoch').forEach(r=>{const tr=document.createElement('tr');[r.segment,r.mean_accuracy.toFixed(2)+'%',r.ci95_low.toFixed(2)+'–'+r.ci95_high.toFixed(2)+'%'].forEach(v=>cell(tr,'td',v));id('q12-cohort').append(tr);});
+ function update(){
+  const m=Number(mouse.value),e=Number(epoch.value),c=condition.value;
+  const score=d.scores.find(r=>r.mouse===m&&r.epoch===e&&r.condition===c);
+  const rows=d.confusions.filter(r=>r.mouse===m&&r.epoch===e&&r.condition===c);
+  const labels=Array.from(new Set(rows.map(r=>r.true_C))).sort((a,b)=>a-b);
+  const out=id('q12-confusion');out.replaceChildren();
+  const head=document.createElement('thead'),hr=document.createElement('tr');cell(hr,'th','True / predicted');labels.forEach(v=>cell(hr,'th','C='+v));head.append(hr);out.append(head);
+  const body=document.createElement('tbody');
+  const recalls=[];
+  labels.forEach(a=>{
+   const tr=document.createElement('tr');const first=rows.find(r=>r.true_C===a);
+   cell(tr,'th',`C=${a} (${Math.round(first.true_label_test_instances/first.repeats)} trials)`);
+   labels.forEach(b=>{const r=rows.find(r=>r.true_C===a&&r.predicted_C===b);const td=cell(tr,'td',r.percent_of_true_class.toFixed(1)+'%');td.style.backgroundColor=`rgba(60,84,136,${.03+.23*r.percent_of_true_class/100})`;if(a===b){td.style.fontWeight='500';recalls.push(r.percent_of_true_class);}});
+   body.append(tr);
+  });out.append(body);
+  id('q12-score').textContent=`Balanced accuracy ${score.balanced_accuracy.toFixed(2)}% · ordinary accuracy ${score.raw_accuracy.toFixed(2)}% · chance reference ${score.chance_balanced_accuracy.toFixed(1)}% · ${score.n_trials} trials.`;
+  id('q12-formula').textContent=`Balanced accuracy = (${recalls.map(v=>v.toFixed(1)+'%').join(' + ')}) / ${labels.length} = ${score.balanced_accuracy.toFixed(2)}%.`;
+  const notes={full_epoch:'All complete trials; each feature uses its full segment duration.',matched_within_trial:'Each trial uses the same prefix length in all three segments, capped at 0.5 s. Length can still vary between trials.',duration_only:'One feature only: log segment duration. No neural spike count is supplied to this decoder.',shifted_labels:'Average of seven circular label shifts. The matrix pools repeated held-out tests; the displayed trial counts refer to one repetition, not seven independent sets of trials.',common_labels:'Only C codes 0 and 2 are retained. Chance is 50%; filtering also moves the contiguous fold boundaries.',full_200ms_subset:'Full-epoch neural decoding on exactly the trials eligible for the fixed 200 ms analysis.',fixed_200ms:'First 200 ms of each segment; only trials with all three segments at least 200 ms are retained.'};
+  id('q12-detail').textContent=notes[c]+(m===17&&labels.includes(1)?' Mouse 17 has only one C=1 trial; its held-out fold has no training example of that class.':'');
+ }
+ mouse.value='1';condition.value='full_epoch';epoch.value='1';[mouse,condition,epoch].forEach(e=>e.addEventListener('change',update));update();
+})();
+</script>
+</html>

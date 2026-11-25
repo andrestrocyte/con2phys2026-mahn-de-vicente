@@ -1,0 +1,41 @@
+{
+  "question": 12,
+  "answer": "Outcome => Trial end",
+  "top": "Outcome => Trial end",
+  "runner_up": "Stim start => Outcome",
+  "diff_ci_top_vs_runner_up": [
+    4.742500000000013,
+    23.442499999999992
+  ],
+  "p_top_ranked_first": 1.0,
+  "units": "balanced accuracy (%)",
+  "table": [
+    {
+      "segment": "Trial start => Stim start",
+      "mean": 57.2,
+      "ci_low": 52.995000000000005,
+      "ci_high": 61.50749999999999
+    },
+    {
+      "segment": "Stim start => Outcome",
+      "mean": 69.48,
+      "ci_low": 60.455000000000005,
+      "ci_high": 75.52
+    },
+    {
+      "segment": "Outcome => Trial end",
+      "mean": 83.495,
+      "ci_low": 76.28500000000001,
+      "ci_high": 89.75
+    }
+  ],
+  "method": "Variable C decoded as 0 vs 2 (the rare C = 1 trials dropped). Pseudo-population of 150 units drawn from all three areas and all mice (likely duplicates removed). Spike counts in a 0.20 s window from the start of each segment (equal length so segments are comparable; trials with a shorter segment dropped for that segment). Trials split into 5 folds within each mouse and class; pseudo-trials built separately for train and test with equal class numbers (accuracy = balanced accuracy, chance 50%); L2 logistic regression on z-scored counts. 20 resamples of units and folds; mean and 2.5\u201397.5 percentiles.",
+  "checks": {
+    "window_s": 0.2,
+    "trials_dropped_short_segment": {
+      "Trial start => Stim start": 20,
+      "Stim start => Outcome": 482,
+      "Outcome => Trial end": 2
+    }
+  }
+}

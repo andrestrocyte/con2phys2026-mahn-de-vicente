@@ -1,0 +1,66 @@
+{
+  "visual_review": {
+    "surface": "Final exported PNGs viewed at readable size",
+    "figures": [
+      "what_neural_dimensionality_means",
+      "cohort_and_paired_evidence",
+      "matched_ensemble_spectra"
+    ],
+    "findings": [
+      "Schematic line, filled plane and volume are explicitly distinguished from empirical brain-area data.",
+      "Plane camera angle shows its two-dimensional extent.",
+      "Area colors and markers match the Q10 figure style.",
+      "Paired connectors retain all 18 mice; regional 95% and paired 98.33% intervals are labeled.",
+      "Spectral and correlation panels have separate label space; unsupported arrow glyph replaced with plain wording.",
+      "Single-draw Mouse 09 examples are labeled separately from 16-draw mouse estimates and cohort means.",
+      "All plotted text bounding boxes fit within figure canvases."
+    ]
+  },
+  "numerical_review": {
+    "reconstructed_mouse_area_estimates": 54,
+    "maximum_absolute_reconstruction_error": 0.0,
+    "ensemble_draws": 864,
+    "eigenvalue_and_trace_formulas_agree": true,
+    "cohort_means_and_intervals_match": true,
+    "all_three_adjusted_contrasts_match": true,
+    "matched_units_range": [
+      5,
+      12
+    ],
+    "area1_exceeds_area2_mice": 18,
+    "area1_exceeds_area3_mice": 17,
+    "example": {
+      "1": {
+        "dimension": 11.399585909935972,
+        "units": 12,
+        "raw_units": 52,
+        "offdiagonal_rms": 0.06919656835897954
+      },
+      "2": {
+        "dimension": 8.814395611846521,
+        "units": 12,
+        "raw_units": 32,
+        "offdiagonal_rms": 0.18126055627321497
+      },
+      "3": {
+        "dimension": 9.951083785267961,
+        "units": 12,
+        "raw_units": 49,
+        "offdiagonal_rms": 0.13681400794405493
+      }
+    },
+    "scope": "Q13 recomputed from retained spike times, trial clocks and original seeded ensembles; other questions not recomputed"
+  },
+  "limitations": [
+    "Participation ratio measures global linear covariance dimensionality of standardized 100 ms counts.",
+    "Task-related mean variation, trial variability and spiking noise are all included; no denoising or signal-only estimator is applied.",
+    "Equal unit counts are enforced within mouse; selected counts vary from 5 to 12 between mice.",
+    "Repeated ensemble draws are not independent mice, and the independent sample size remains 18.",
+    "An increase in variance dimensionality does not establish an increase in encoded task information."
+  ],
+  "references": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8659648/",
+    "https://ganguli-gang.stanford.edu/pdf/17.theory.measurement.pdf"
+  ],
+  "hash_checks": "All figure, source-table and plotting-script hashes agree with final manifests."
+}

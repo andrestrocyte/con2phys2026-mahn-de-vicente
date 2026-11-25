@@ -1,0 +1,19 @@
+{
+  "figure_inches": [
+    6.75,
+    2.56
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_script_sha256": "a91ee8059c9dbf5fde48be640494b26487b316e0737a347d0c5b7023509c302c",
+  "inputs": {
+    "results/rigorous/per_mouse.csv": "302d0b2b14436ca17f25951f56be5702ef96fdec1d8b01475d6afcb757346f7d",
+    "results/rigorous/summary.json": "da89ebbe3646714082f38045b3c013ffdc5c6070c7c1295fba9ece02401dc14e",
+    "results/summary.json": "0209761be83c93ecc191ea6fd93451b8e451293341c04746bf406ddd1fa3fe32"
+  },
+  "outputs": {
+    "q11_old_vs_revised_plot_data.csv": "1a7afaa19af068f3e2bacc88cd3769ea9b1f321196ff921c8366ea26e1096807",
+    "q11_old_vs_revised.png": "1d8307c8ea8fdaa646908b0dc31f529bcc5e160ab52965c89e028320703aaf76",
+    "q11_old_vs_revised.pdf": "d666a97bd8b1bb89d65195b4831bbcec8dda7a2d05c6f76411851c447f60b64c",
+    "q11_old_vs_revised.svg": "425f8d9db1248912c16164d8a9e16970a6264f2355f433efad85746da72dafe2"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "thresholds": {
+    "fp_hill_max": 0.1,
+    "presence_min": 0.9,
+    "refractory_s": 0.0015
+  },
+  "per_area": [
+    {
+      "area": 1,
+      "n_units": 649,
+      "median_rate_hz": 6.94,
+      "median_isi_viol_pct": 0.04,
+      "pct_fp_over_10": 9.09,
+      "median_dip": 0.02,
+      "pct_presence_under_90": 3.54,
+      "pct_good": 87.98,
+      "n_duplicate_drop": 11
+    },
+    {
+      "area": 2,
+      "n_units": 478,
+      "median_rate_hz": 3.5,
+      "median_isi_viol_pct": 0.02,
+      "pct_fp_over_10": 12.13,
+      "median_dip": 0.02,
+      "pct_presence_under_90": 20.29,
+      "pct_good": 71.76,
+      "n_duplicate_drop": 22
+    },
+    {
+      "area": 3,
+      "n_units": 322,
+      "median_rate_hz": 4.74,
+      "median_isi_viol_pct": 0.03,
+      "pct_fp_over_10": 10.25,
+      "median_dip": 0.01,
+      "pct_presence_under_90": 8.7,
+      "pct_good": 82.92,
+      "n_duplicate_drop": 28
+    }
+  ],
+  "n_units": 1449,
+  "n_good": 1181,
+  "pairs_reported": "shared >= 5% or r > 0.4",
+  "n_duplicate_drop": 61,
+  "high_corr_pairs": {
+    "distinct": 225,
+    "duplicate": 65,
+    "partial": 4
+  },
+  "pairs_r_over_0.8": {
+    "duplicate": 21
+  }
+}

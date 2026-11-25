@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Individual mice and cohort means",
+      "x": "",
+      "y": "log\u2082 output proxy"
+    },
+    "panel2": {
+      "title": "Paired differences and 98.33% intervals",
+      "x": "log\u2082 output proxy",
+      "y": ""
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.75
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q09_paired_evidence.pdf": "9f167544612b6600762bc822e4f67daefb013ad923fde818f1b8616a3c1bde50",
+    "q09_paired_evidence.png": "6140be0535b6826308c645c66069f61eb6049a774336f5185dfd8fad9b8f125e",
+    "q09_paired_evidence.svg": "40843ff7aca5a5985e2990acaa6674b86d72c81588e7eab16a1ae5fd382e2f27",
+    "q09_paired_evidence_plot_data.npz": "9a951a19fc23112e2a29b868d97afdb2e156fef774be6a9c0ebaee11f44a0fc0"
+  }
+}

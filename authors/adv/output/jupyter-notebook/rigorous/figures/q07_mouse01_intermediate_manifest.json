@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Supplied unit-average waveforms",
+      "x": "Time from trough (ms)",
+      "y": "Normalized waveform"
+    },
+    "panel2": {
+      "title": "Waveform width and 0.35 ms cut",
+      "x": "Trough to positive peak (ms)",
+      "y": "Cumulative fraction"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q07_mouse01_intermediate.pdf": "da4c43166c5683a7cf49413e017f366d2e2b84719caea9136cde72ed9f56b73d",
+    "q07_mouse01_intermediate.png": "f00313a219c13f4a336efc826a8c14c04ccee008e99d30d115119efa2dd04dc7",
+    "q07_mouse01_intermediate.svg": "93a0d34542f0c781fe19db44da7cabb586ea39956b841bea8e2dfca49e27e5c1",
+    "q07_mouse01_intermediate_plot_data.npz": "fb4c3cddfbe15b305b9bb03487ff0d3d226289bbaf9832d9f9ea1d67c43ce181"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "size_inches": [
+    6.75,
+    4.25
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "script_sha256": "6a4388ea72836d474c791bc7d5f0cf2a99917b7c4beab15e283bdd036e024634",
+  "inputs_sha256": {
+    "results/m01.json": "e404c2dda4440bd18c0aa17cde869f87a00bfb84a6e253f7e1909713829a4dd8",
+    "results/m02.json": "4088279086d037c61b78fa70276f972129d2d4912bf7430d7196b40f476d72bf",
+    "results/m03.json": "daae3a7cd0c7d6a1dde1a0311ae20baf1bca038d2410a017c833143c6ce52b3a",
+    "results/m04.json": "041fc1b94302e36b903a48d6ad913e992cebcf2230f14d58a350f1c168c48094",
+    "results/m05.json": "e437e288e744367c4415225793f396d4d3fe9c8b475147be96520c271907cb91",
+    "results/m06.json": "b70c52c62115c5fc4953a43f2c43ca258222973ce85c9fcefc214a720585e1c9",
+    "results/m07.json": "743c8adc440e2a46a9c98ffef18e6c3e164a1dcec8bd467dc4f5c3e90b9e0854",
+    "results/m08.json": "a8f87e7fbd9f16ecd9f7227ee15daa05729370a5c7aa55ee9ec77bd3d2b3fb7f",
+    "results/m09.json": "5e136ea48e701d17acb7cdb1184e058bd2937cdb63b2533cc381bc7bfcb93331",
+    "results/m10.json": "56e1616671e1cbf59c6c35a688ad1c23252612df45c8f429fdf959f459e3574f",
+    "results/m11.json": "2ccf6791a76d3dea98bb56d3810a03741a8ffae18487852616921ac6d08c28d8",
+    "results/m12.json": "dc588bf6848235fb8b7fe89c05939cdce905ab5aa2b03159153e2c1bec707ec5",
+    "results/m13.json": "bd802550b639f7b338c0568d46688af7f2516c776f5dd506f9553ae7b0aac649",
+    "results/m14.json": "dd9325d69824057a68c60dcc5ee0b0c704ff4013ce7a1682bb097f5f72f5e803",
+    "results/m15.json": "e9df94235897419bae9f4dfe28e59d4fd97283b3e6cf72c98c763679c43de307",
+    "results/m16.json": "c675ca203c2832967d7eb8bef55836ade2c3efb069f2f8fceef802c0d358e928",
+    "results/m17.json": "0778fd4e4a758477521e96498cf0e4028e5d5a9e365434e98b192abfc1249de5",
+    "results/m18.json": "60d61732ee48c6a676680837ba4f0a623bd037f7cae6f44a6c8ae91996c6e45c",
+    "results/summary.json": "17c0e803cf7d6ae87ee17832032e8bd5a53a42692b8df0da0908d26ffa7fb32b",
+    "results/paired_contrasts.csv": "7f937a208ecf4963b6003c52cb6bc9534f1aeb4fe9e580d0358ea268943db0d5",
+    "analysis/baseline.py": "bd1b45197623434c09635a2d8aa2c7f1a414719b40d28b7e97fc9c1966b7f607",
+    "analysis/summarize.py": "d41f384d07e22f9f1089a112d43f5617d45fa63c297bb6fcaecddd1fd1182ff3",
+    "analysis/ripple_plot_style.py": "ba90181653dbe8adb5a3ee728e746d77f813fd33ac71f056f065920430b31605"
+  },
+  "tables_sha256": {
+    "cohort_estimates.csv": "28b2f0afafcbfe53223186976344737c27840c49c99433378a843adc67ab95fe",
+    "paired_comparisons.csv": "21da5521512fb57c598cf29c59655f136203fc5506866e1c09ac8df09a016d29",
+    "mouse_estimates.csv": "e12e598ef9f9f03c239bc245fad2534a3f7ec216160329ae6a7f146f1c1e17f4",
+    "fit_diagnostics.csv": "083aefdc7d7dec7caf7670cb251b32c1a4830403f7639178361bd95d95897b3d",
+    "measured_autocovariances.csv": "44905c5b244d5f2423380cb053416a6d3917c378e1c51b77f445ac6099c9b7a9",
+    "reconstructed_fit_curves.csv": "ba1cf13c78e267462292512d7601ec0d0c5a514d34c8bb035fbb04af545b5fd4",
+    "illustrative_exponentials.csv": "67cc712fbc62fe8c1a7a011dd7f3734b5c84b95ee3ea4a337fcf8f3f9b84ade5"
+  },
+  "outputs_sha256": {
+    "what_a_timescale_means.png": "d9a6e043cf86670b9c3d56b701defa2befed676eb9b3dc157b2f48f263d3ca6a",
+    "what_a_timescale_means.pdf": "238d6200da0fc7273ec966dd21f2724d0025540558b313f99ab90579589123ae",
+    "what_a_timescale_means.svg": "370119f6adec360fe2863f43e86e44229f9f8c6fecd6133b80136989401458e0"
+  },
+  "caption": "Baseline selection, illustrative normalized decays and measured Mouse 09 autocovariances. Illustrative curves are not cohort-averaged empirical autocovariances.",
+  "independent_observations": "Mice; neurons and baseline windows are not independent cohort replicates",
+  "bootstrap": "20,000 percentile mouse resamples; regional seed 17010; paired seed 32010",
+  "interval_levels": "Regional 95%; paired 98.3333% for the decision; unadjusted paired 95% explicitly labeled",
+  "selection": "Original fit exclusions retained; no mouse is removed from the main estimate",
+  "raw_data_limit": "Plots use saved autocovariances and mouse estimates; spike binning is not recomputed"
+}

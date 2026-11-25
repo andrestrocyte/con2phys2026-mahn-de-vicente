@@ -1,0 +1,164 @@
+[
+  {
+    "asset_id": "9aad5ba1-9906-46a5-8f6f-611978dfa2e6",
+    "blob": "fb5edad1-1521-40e8-8492-679ac0cf11ef",
+    "zarr": null,
+    "path": "sub-mouse-1/sub-mouse-1_ses-None_ecephys.nwb",
+    "size": 1315929386,
+    "created": "2026-03-10T10:33:45.283366Z",
+    "modified": "2026-03-10T10:33:45.283381Z"
+  },
+  {
+    "asset_id": "095d01f4-5039-4ded-83fc-807276955f26",
+    "blob": "b8103566-a31a-4917-97d8-6365490bf1ab",
+    "zarr": null,
+    "path": "sub-mouse-10/sub-mouse-10_ses-None_ecephys.nwb",
+    "size": 2082055133,
+    "created": "2026-03-10T10:38:29.092049Z",
+    "modified": "2026-03-10T10:38:29.092063Z"
+  },
+  {
+    "asset_id": "642a4c4f-cb14-47b4-8920-d2f9a428c8c2",
+    "blob": "658297a2-6113-4f22-a397-009f105f3155",
+    "zarr": null,
+    "path": "sub-mouse-11/sub-mouse-11_ses-None_ecephys.nwb",
+    "size": 1440951471,
+    "created": "2026-03-10T10:41:48.651572Z",
+    "modified": "2026-03-10T10:41:48.651590Z"
+  },
+  {
+    "asset_id": "2635d55c-6d9b-4bb9-8d1d-47c3406fa27a",
+    "blob": "0bce3209-8dae-4851-9a72-0c572480f409",
+    "zarr": null,
+    "path": "sub-mouse-13/sub-mouse-13_ses-None_ecephys.nwb",
+    "size": 1569998537,
+    "created": "2026-03-10T10:48:02.860939Z",
+    "modified": "2026-03-10T10:48:02.860953Z"
+  },
+  {
+    "asset_id": "3eb1289d-6cb8-4d48-a9ef-58d72d055723",
+    "blob": "4d91e33c-6e02-4a59-9c07-73069ed455f5",
+    "zarr": null,
+    "path": "sub-mouse-14/sub-mouse-14_ses-None_ecephys.nwb",
+    "size": 1790374566,
+    "created": "2026-03-10T10:52:00.019533Z",
+    "modified": "2026-03-10T10:52:00.019549Z"
+  },
+  {
+    "asset_id": "17aaadad-cbb6-4bdb-a68e-70ac4ad13586",
+    "blob": "733e094c-141d-4480-b5db-71e9ed0d0aae",
+    "zarr": null,
+    "path": "sub-mouse-15/sub-mouse-15_ses-None_ecephys.nwb",
+    "size": 1323638157,
+    "created": "2026-03-10T10:54:47.447474Z",
+    "modified": "2026-03-10T10:54:47.447489Z"
+  },
+  {
+    "asset_id": "602ca8cf-a4a7-4fa7-9425-5c2e152e04ae",
+    "blob": "d3bc1497-f1cd-4593-8327-a85e9d969c72",
+    "zarr": null,
+    "path": "sub-mouse-16/sub-mouse-16_ses-None_ecephys.nwb",
+    "size": 2565321323,
+    "created": "2026-03-10T11:00:11.092930Z",
+    "modified": "2026-03-10T11:00:11.092944Z"
+  },
+  {
+    "asset_id": "1a656f33-7f77-4e63-affd-07c5a2755ae8",
+    "blob": "d8d3386c-8f52-4070-8ff9-072444df2765",
+    "zarr": null,
+    "path": "sub-mouse-17/sub-mouse-17_ses-None_ecephys.nwb",
+    "size": 2483142176,
+    "created": "2026-03-10T11:05:37.018536Z",
+    "modified": "2026-03-10T11:05:37.018551Z"
+  },
+  {
+    "asset_id": "0aad9a72-0490-4367-bce9-62d79986fe80",
+    "blob": "8d7d53b4-9b3a-4041-86ac-e348622bc66f",
+    "zarr": null,
+    "path": "sub-mouse-18/sub-mouse-18_ses-None_ecephys.nwb",
+    "size": 1443957707,
+    "created": "2026-03-10T11:08:25.157088Z",
+    "modified": "2026-03-10T11:08:25.157102Z"
+  },
+  {
+    "asset_id": "d8950c4f-d627-417c-b260-971d0f049ad7",
+    "blob": "7c3161fb-822d-44b7-babd-4fc052185722",
+    "zarr": null,
+    "path": "sub-mouse-2/sub-mouse-2_ses-None_ecephys.nwb",
+    "size": 1691905838,
+    "created": "2026-03-10T11:11:19.929137Z",
+    "modified": "2026-03-10T11:11:19.929151Z"
+  },
+  {
+    "asset_id": "351fd2ad-363a-4953-947e-947fac6f67db",
+    "blob": "cf2a87df-ed60-4f4a-9572-89133c71fdd1",
+    "zarr": null,
+    "path": "sub-mouse-3/sub-mouse-3_ses-None_ecephys.nwb",
+    "size": 1728812038,
+    "created": "2026-03-10T11:16:04.880783Z",
+    "modified": "2026-03-10T11:16:04.880798Z"
+  },
+  {
+    "asset_id": "b40a3237-403a-4a83-b691-8090e8004252",
+    "blob": "4228f0ae-7a2f-4f4e-9952-76de6b63be11",
+    "zarr": null,
+    "path": "sub-mouse-4/sub-mouse-4_ses-None_ecephys.nwb",
+    "size": 1762428560,
+    "created": "2026-03-10T11:21:21.155658Z",
+    "modified": "2026-03-10T11:21:21.155673Z"
+  },
+  {
+    "asset_id": "1218d7f4-f193-4653-9a64-d53c726eb519",
+    "blob": "a1409ba3-3b2b-488f-bb33-1bcedea97437",
+    "zarr": null,
+    "path": "sub-mouse-5/sub-mouse-5_ses-None_ecephys.nwb",
+    "size": 1603874289,
+    "created": "2026-03-10T11:27:07.932072Z",
+    "modified": "2026-03-10T11:27:07.932090Z"
+  },
+  {
+    "asset_id": "5f60117d-2b84-4b16-bedb-c7a2340e5922",
+    "blob": "9a977cf7-815b-4f09-a917-71eab016a3db",
+    "zarr": null,
+    "path": "sub-mouse-6/sub-mouse-6_ses-None_ecephys.nwb",
+    "size": 1397213221,
+    "created": "2026-03-10T11:31:29.613194Z",
+    "modified": "2026-03-10T11:31:29.613209Z"
+  },
+  {
+    "asset_id": "b639f226-1fc3-42fa-b3fb-f73700244c33",
+    "blob": "b9700d0c-2caa-43f4-bc95-8d381cf1aa8f",
+    "zarr": null,
+    "path": "sub-mouse-7/sub-mouse-7_ses-None_ecephys.nwb",
+    "size": 1913276326,
+    "created": "2026-03-10T11:37:14.552084Z",
+    "modified": "2026-03-10T11:37:14.552099Z"
+  },
+  {
+    "asset_id": "923ae87e-7f62-40cd-8c77-1e38964ec2ff",
+    "blob": "22b5a62c-9939-41db-90b9-a30b4ecadbc0",
+    "zarr": null,
+    "path": "sub-mouse-8/sub-mouse-8_ses-None_ecephys.nwb",
+    "size": 2066131332,
+    "created": "2026-03-10T11:43:29.467086Z",
+    "modified": "2026-03-10T11:43:29.467101Z"
+  },
+  {
+    "asset_id": "c2ae60a4-4487-4305-b016-ee9d6d677f5b",
+    "blob": "87695041-80a3-4220-9b00-a6d69ba468bb",
+    "zarr": null,
+    "path": "sub-mouse-9/sub-mouse-9_ses-None_ecephys.nwb",
+    "size": 1808851690,
+    "created": "2026-03-10T11:51:13.030308Z",
+    "modified": "2026-03-10T11:51:13.030323Z"
+  },
+  {
+    "asset_id": "704833db-4a5f-4a8b-878a-6f47cfbd9c4c",
+    "blob": "319632c5-d905-4fc3-b829-83a2706f7591",
+    "zarr": null,
+    "path": "sub-mouse-12/sub-mouse-12_ses-None_ecephys.nwb",
+    "size": 2280085084,
+    "created": "2026-07-15T16:19:50.279835Z",
+    "modified": "2026-07-15T16:19:50.279848Z"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Original trial order and held-out blocks",
+      "x": "Eligible trial in acquisition order",
+      "y": "Variable A"
+    },
+    "panel2": {
+      "title": "Held-out prediction over the prior",
+      "x": "Eligible trial in acquisition order",
+      "y": "Mean gain accumulated (bits/trial)"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q11_mouse01_intermediate.pdf": "1abea2a4d22429683c7e16fc3aa6bd5c4014e757a8807d63eea87ac37d0a8111",
+    "q11_mouse01_intermediate.png": "312f620bed0dc7db9abe1896be16f1aa770bf1fa6f79e847c8de43d2f3422912",
+    "q11_mouse01_intermediate.svg": "6f35805f4d77fed877c9019e42bcec8ff28212d4198ca6c3d97e9afb9ef690cc",
+    "q11_mouse01_intermediate_plot_data.npz": "77f14c1ebfd7871ccc3987c88fb955cfa343ba58c438f236e341584bcc37e6b7"
+  }
+}

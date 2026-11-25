@@ -1,0 +1,22 @@
+{
+  "figure": "lfp_screen_and_cohort_rates",
+  "caption": "Eighteen mice, one middle-depth channel per area, common 2 s edge guards for the revised analysis. A: amplitude candidate rate, raw-spectrum pass rate, and joint spectrum/cycle pass rate, averaged equally over mice. B: original LFP, original LFP plus spike-count gate, and revised LFP-only definitions. Revised criteria also broaden the primary band and omit mandatory sharp-wave/flanking-site gates, so differences are not attributable to a single criterion. C: the entire detector is rerun in each band with identical other thresholds. Lines are equal-mouse means; intervals are 95% mouse-bootstrap intervals. D: primary-band variants; each cell gives the highest mean area and the three rates in Area 1/2/3 order. Highest mean is not a significance claim. These remain operational candidates, not validated physiological ripples.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "width_in": 6.75,
+  "height_in": 6.2,
+  "plot_script_sha256": "37a6212b5435353fcf19c29e908bd8b8fad85ef0f3a5967ff4af4c5b824d505f",
+  "analysis_script_sha256": "e3d6ea88547d150e117cb3637b4595d212762e01470d2eb19f892b8b09a6ba54",
+  "configuration_sha256": "6a546cc8e130de50cc39ebe6f57645cf1de9f91f9127b96eb9803c8ae7708b99",
+  "tables_sha256": {
+    "per_mouse_summary.csv": "ac9bad22fd7f62079e7079272fb33717aa2bb79873681d83cf6d82290bc985bd",
+    "cohort_rate_estimates.csv": "c84e8fc09adaad3ce2bfc9b45a4634fa6150b4a0ec952772701f362608e3ba39",
+    "screen_stages.csv": "f1d0e58b41aa872d049cac8ccac1ca1260d0168dc008fa14e04a0a5e7b87b4d4",
+    "threshold_grid.csv": "51a0aa289b8966e6dcdb6a60abc29d101f00650426ef026a3d2c6863594e4ee7"
+  },
+  "outputs_sha256": {
+    "lfp_screen_and_cohort_rates.png": "e6675004e236a1d5e5ed27e04c814cb60fd32af0b304a92f490d06a0868a3098",
+    "lfp_screen_and_cohort_rates.pdf": "fbe91e4069ed83a8782b9d27bb56e3c1309b9a5c6749bc0b6a166b6c126ba701",
+    "lfp_screen_and_cohort_rates.svg": "21bfef9ff4844ee051ab60bb1d23d2810e905f50a77e4322daff8488c9055257"
+  }
+}

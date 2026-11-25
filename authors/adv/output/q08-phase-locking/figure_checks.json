@@ -1,0 +1,47 @@
+{
+  "reconstruction": {
+    "mouse_area_channel_estimates": 162,
+    "max_absolute_difference_ppc_x1000": 5.684341886080802e-14,
+    "cohort_means_and_intervals_match_original": true,
+    "paired_winner_contrasts_match_original": true
+  },
+  "coverage": {
+    "mice": 18,
+    "eligible_units": 1449,
+    "area_unit_counts": [
+      649,
+      478,
+      322
+    ],
+    "units_per_histogram": 1,
+    "example_mouse_ids": [
+      1,
+      9,
+      18
+    ]
+  },
+  "visual_review": {
+    "surface": "Final exported PNGs viewed at readable resolution",
+    "figures": [
+      "paired_mouse_evidence",
+      "example_phase_distributions",
+      "depth_and_unit_evidence"
+    ],
+    "findings": [
+      "Labels, ticks, legends and captions fit without clipping or overlap.",
+      "Shared linear scales preserve quantitative comparisons within each panel family.",
+      "PPC scaling and interval levels are explicit.",
+      "Histograms use fixed bins and units near the median, rather than extreme examples.",
+      "Tiny negative example PPC is displayed to three decimals; no negative zero label.",
+      "Mouse 02 is correctly marked Area 1 despite close rounded Area 1 and Area 3 values.",
+      "Unit plots retain all eligible units and variability; cohort inference uses mice."
+    ]
+  },
+  "hash_checks": "All figure outputs, source tables and plotting script match their JSON manifests.",
+  "method_reference": "https://pubmed.ncbi.nlm.nih.gov/20114076/",
+  "limitations": [
+    "Illustrative unit phase distributions use one middle-channel unit; they do not estimate the cohort phase distribution.",
+    "The inference concerns association with the local 4-10 Hz LFP, without identifying an anatomical area or causal mechanism.",
+    "PPC removes conventional finite-spike-count bias; spike dependence and brain-state composition are not controlled by this visualization."
+  ]
+}

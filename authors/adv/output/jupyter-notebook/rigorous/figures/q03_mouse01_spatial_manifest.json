@@ -1,0 +1,32 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Area 2 \u00b7 Raw LFP, 7 co-detecting sites",
+      "x": "Time from grouped peak (ms)",
+      "y": "Released channel index"
+    },
+    "panel2": {
+      "title": "Site-by-site detection rates",
+      "x": "Relative depth index (0 deepest, 1 superficial)",
+      "y": "Candidates/min/site"
+    },
+    "panel3": {
+      "title": "",
+      "x": "",
+      "y": "Released voltage (\u00b5V)"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q03_mouse01_spatial.pdf": "73067ccdbb1dd82e08043ef49aae96182f0083fc4319283630ea95578c3cfe08",
+    "q03_mouse01_spatial.png": "5db247b6e8a3115568a6746ecf44b99f9500a95b21c85a3991df77a49ff9b8a9",
+    "q03_mouse01_spatial.svg": "65039d033a6425730e7e556e1029da1a46d557c024c1e44acff84e499f3d06ef",
+    "q03_mouse01_spatial_plot_data.npz": "b06bd57c55fa9706f4bedd8c23e2da3b5353df654e83271979b4efcd278862e5"
+  }
+}

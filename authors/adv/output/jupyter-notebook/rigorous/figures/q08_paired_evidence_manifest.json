@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Individual mice and cohort means",
+      "x": "",
+      "y": "PPC"
+    },
+    "panel2": {
+      "title": "Paired differences and 98.33% intervals",
+      "x": "PPC",
+      "y": ""
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.75
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q08_paired_evidence.pdf": "5629c7070e7669c905b8e8b48db51cf87e6d1b2031460592857b3a2375232a4f",
+    "q08_paired_evidence.png": "6d864ecd2281c41649df2b0efa7397179288f6cb0a197f9c4df42c36b77d9109",
+    "q08_paired_evidence.svg": "9ce7b8ade3309633b9ca33c522cb4546e95667054c1c904964eef58404850823",
+    "q08_paired_evidence_plot_data.npz": "6beeab8a4e589b03608405ad0e86c97ee50363f86c4352cbca4d4800ef9bd6ad"
+  }
+}

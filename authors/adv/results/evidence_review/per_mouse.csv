@@ -1,0 +1,1945 @@
+question,analysis,mouse,group,value
+3,Ripple plus slow deflection,1,Area 1,0.0
+3,Ripple plus slow deflection,1,Area 2,0.07170660525394296
+3,Ripple plus slow deflection,1,Area 3,0.6095061446585152
+3,"Ripple plus deflection, excess over shifts",1,Area 1,-0.02016748272767146
+3,"Ripple plus deflection, excess over shifts",1,Area 2,0.04705745969790007
+3,"Ripple plus deflection, excess over shifts",1,Area 3,0.42799880010947206
+3,Multisite candidate excess,1,Area 1,0.41231298021017204
+3,Multisite candidate excess,1,Area 2,0.5736528420315437
+3,Multisite candidate excess,1,Area 3,0.7484376923380297
+4,100 ms absolute r above 1 s jitter null,1,Area 1,0.014272896704060851
+4,100 ms absolute r above 1 s jitter null,1,Area 2,0.05875031952505539
+4,100 ms absolute r above 1 s jitter null,1,Area 3,0.07158680852839275
+4,100 ms signed r after local centering,1,Area 1,0.013830854096192441
+4,100 ms signed r after local centering,1,Area 2,0.05297061993469559
+4,100 ms signed r after local centering,1,Area 3,0.06997153500186115
+4,Mean absolute r under jitter,1,Area 1,0.004833195045141893
+4,Mean absolute r under jitter,1,Area 2,0.005117299043622688
+4,Mean absolute r under jitter,1,Area 3,0.004681322362955521
+5,4–30 Hz wPLI² · midpoint,1,1 ↔ 2,0.1330386041173128
+5,4–30 Hz wPLI² · midpoint,1,1 ↔ 3,0.09835766891804092
+5,4–30 Hz wPLI² · midpoint,1,2 ↔ 3,0.14700793149175365
+6,4–30 Hz phase slope · midpoint · all,1,1 → 2,-0.20182216598116037
+6,4–30 Hz phase slope · midpoint · all,1,3 → 2,-0.11519808454611458
+6,4–30 Hz phase slope · midpoint · all,1,3 → 1,-0.06916749902178497
+6,4–30 Hz phase slope · midpoint · first half,1,1 → 2,-0.20942161886297797
+6,4–30 Hz phase slope · midpoint · first half,1,3 → 2,-0.1509775929581756
+6,4–30 Hz phase slope · midpoint · first half,1,3 → 1,-0.11141015527233233
+6,4–30 Hz phase slope · midpoint · second half,1,1 → 2,-0.185976921107527
+6,4–30 Hz phase slope · midpoint · second half,1,3 → 2,-0.08753103909620753
+6,4–30 Hz phase slope · midpoint · second half,1,3 → 1,-0.04509562832650094
+5,4–30 Hz wPLI² · depth difference,1,1 ↔ 2,0.02679759708133573
+5,4–30 Hz wPLI² · depth difference,1,1 ↔ 3,0.13310930159126455
+5,4–30 Hz wPLI² · depth difference,1,2 ↔ 3,0.025969412650744293
+6,4–30 Hz phase slope · depth difference · all,1,1 → 2,-0.017344650452715504
+6,4–30 Hz phase slope · depth difference · all,1,3 → 2,-0.04820833126266623
+6,4–30 Hz phase slope · depth difference · all,1,3 → 1,-0.28976678106604753
+6,4–30 Hz phase slope · depth difference · first half,1,1 → 2,-0.015233250427904865
+6,4–30 Hz phase slope · depth difference · first half,1,3 → 2,-0.06739928262263749
+6,4–30 Hz phase slope · depth difference · first half,1,3 → 1,-0.32191966549945217
+6,4–30 Hz phase slope · depth difference · second half,1,1 → 2,-0.01988099687430562
+6,4–30 Hz phase slope · depth difference · second half,1,3 → 2,-0.03126367015400967
+6,4–30 Hz phase slope · depth difference · second half,1,3 → 1,-0.25753093780246966
+7,Width ≤0.35 ms and rate ≥10 Hz (%),1,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),1,Area 2,4.545454545454546
+7,Width ≤0.35 ms and rate ≥10 Hz (%),1,Area 3,42.857142857142854
+7,Median trough half-height width (ms),1,Area 1,0.2
+7,Median trough half-height width (ms),1,Area 2,0.2833333333333333
+7,Median trough half-height width (ms),1,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),1,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),1,Area 2,9.090909090909092
+7,Width ≤0.35 ms and rate ≥5 Hz (%),1,Area 3,42.857142857142854
+7,Width ≤0.35 ms and rate ≥15 Hz (%),1,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),1,Area 2,4.545454545454546
+7,Width ≤0.35 ms and rate ≥15 Hz (%),1,Area 3,28.57142857142857
+7,Width ≤0.35 ms and rate ≥20 Hz (%),1,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),1,Area 2,4.545454545454546
+7,Width ≤0.35 ms and rate ≥20 Hz (%),1,Area 3,14.285714285714285
+9,Replicating short-latency peaks (% eligible pairs),1,Area 1,0.24665257223396758
+9,Replicating short-latency peaks (% eligible pairs),1,Area 2,0.6265664160401002
+9,Replicating short-latency peaks (% eligible pairs),1,Area 3,7.142857142857143
+9,Replicating short-latency troughs (% eligible pairs),1,Area 1,0.21141649048625794
+9,Replicating short-latency troughs (% eligible pairs),1,Area 2,0.0
+9,Replicating short-latency troughs (% eligible pairs),1,Area 3,0.0
+10,Early baseline r (100–250 ms),1,Area 1,0.16846168012220009
+10,Early baseline r (100–250 ms),1,Area 2,0.22005633407703146
+10,Early baseline r (100–250 ms),1,Area 3,0.1974617228728952
+10,Late baseline r (300–450 ms),1,Area 1,0.11546600932979526
+10,Late baseline r (300–450 ms),1,Area 2,0.17411574860526824
+10,Late baseline r (300–450 ms),1,Area 3,0.16899331133839274
+10,"Baseline retention, late / early",1,Area 1,0.6854140908842746
+10,"Baseline retention, late / early",1,Area 2,0.7912326147554491
+10,"Baseline retention, late / early",1,Area 3,0.8558282024469756
+11,"Trial start, 0–200 ms",1,Area 1,-0.02327860786822649
+11,"Trial start, 0–200 ms",1,Area 2,-0.014998366687784228
+11,"Trial start, 0–200 ms",1,Area 3,-0.024367789573329798
+11,"Stimulus, 0–200 ms",1,Area 1,-0.02118218752736704
+11,"Stimulus, 0–200 ms",1,Area 2,-0.02628914614856528
+11,"Stimulus, 0–200 ms",1,Area 3,-0.00681271228649574
+11,"Outcome, 0–200 ms",1,Area 1,0.02076455094912252
+11,"Outcome, 0–200 ms",1,Area 2,0.12416345108722258
+11,"Outcome, 0–200 ms",1,Area 3,0.09940838187851643
+11,Three early windows combined,1,Area 1,-0.03513675803128836
+11,Three early windows combined,1,Area 2,0.1043163110457162
+11,Three early windows combined,1,Area 3,0.06751688980880809
+11,Bridge · legacy recipe · cap 12,1,Area 1,0.0839901464602291
+11,Bridge · legacy recipe · cap 12,1,Area 2,0.22382220438484646
+11,Bridge · legacy recipe · cap 12,1,Area 3,0.1855857293940702
+11,Bridge · revised recipe · cap 12,1,Area 1,0.08931747646257879
+11,Bridge · revised recipe · cap 12,1,Area 2,0.21150902712746653
+11,Bridge · revised recipe · cap 12,1,Area 3,0.15538647309321904
+11,Bridge · legacy recipe · full match,1,Area 1,0.0839901464602291
+11,Bridge · legacy recipe · full match,1,Area 2,0.22382220438484646
+11,Bridge · legacy recipe · full match,1,Area 3,0.1855857293940702
+11,Bridge · revised recipe · full match,1,Area 1,0.08931747646257879
+11,Bridge · revised recipe · full match,1,Area 2,0.21150902712746653
+11,Bridge · revised recipe · full match,1,Area 3,0.15538647309321904
+14,training Q · whole record,1,Area 1,0.036571629360760784
+14,training Q · whole record,1,Area 2,0.13518136521715363
+14,training Q · whole record,1,Area 3,0.0754543330106148
+14,held-out Q · whole record,1,Area 1,0.02932092027775694
+14,held-out Q · whole record,1,Area 2,0.12641949184334414
+14,held-out Q · whole record,1,Area 3,0.07545433301061479
+14,training Q · locally detrended,1,Area 1,0.13097976162269767
+14,training Q · locally detrended,1,Area 2,0.11421473231596692
+14,training Q · locally detrended,1,Area 3,0.023328545758874067
+14,held-out Q · locally detrended,1,Area 1,0.1062754443713726
+14,held-out Q · locally detrended,1,Area 2,0.10864292406855898
+14,held-out Q · locally detrended,1,Area 3,0.02332854575887407
+3,Ripple plus slow deflection,2,Area 1,7.907164131486808
+3,Ripple plus slow deflection,2,Area 2,2.979698065862076
+3,Ripple plus slow deflection,2,Area 3,0.18058776156739856
+3,"Ripple plus deflection, excess over shifts",2,Area 1,2.9538998142095907
+3,"Ripple plus deflection, excess over shifts",2,Area 2,1.3802064634079747
+3,"Ripple plus deflection, excess over shifts",2,Area 3,0.09513105296854031
+3,Multisite candidate excess,2,Area 1,26.33356537427458
+3,Multisite candidate excess,2,Area 2,19.313216143341965
+3,Multisite candidate excess,2,Area 3,8.695623197615896
+4,100 ms absolute r above 1 s jitter null,2,Area 1,0.019080603376646695
+4,100 ms absolute r above 1 s jitter null,2,Area 2,0.03223703767546291
+4,100 ms absolute r above 1 s jitter null,2,Area 3,0.041073162292451136
+4,100 ms signed r after local centering,2,Area 1,0.018575660022131145
+4,100 ms signed r after local centering,2,Area 2,0.027327497445139605
+4,100 ms signed r after local centering,2,Area 3,0.038077109575145276
+4,Mean absolute r under jitter,2,Area 1,0.003979863178727478
+4,Mean absolute r under jitter,2,Area 2,0.004039342889498963
+4,Mean absolute r under jitter,2,Area 3,0.0038853549405975392
+5,4–30 Hz wPLI² · midpoint,2,1 ↔ 2,0.047601783887111664
+5,4–30 Hz wPLI² · midpoint,2,1 ↔ 3,0.030969967232586496
+5,4–30 Hz wPLI² · midpoint,2,2 ↔ 3,0.09880427834525563
+6,4–30 Hz phase slope · midpoint · all,2,1 → 2,-0.04528582121215294
+6,4–30 Hz phase slope · midpoint · all,2,3 → 2,0.004710597386121951
+6,4–30 Hz phase slope · midpoint · all,2,3 → 1,0.03756082468687426
+6,4–30 Hz phase slope · midpoint · first half,2,1 → 2,-0.04601514816876339
+6,4–30 Hz phase slope · midpoint · first half,2,3 → 2,0.0038205303276431218
+6,4–30 Hz phase slope · midpoint · first half,2,3 → 1,0.026677698587996585
+6,4–30 Hz phase slope · midpoint · second half,2,1 → 2,-0.05537681212848918
+6,4–30 Hz phase slope · midpoint · second half,2,3 → 2,-0.006542060797233674
+6,4–30 Hz phase slope · midpoint · second half,2,3 → 1,0.050779052688011105
+5,4–30 Hz wPLI² · depth difference,2,1 ↔ 2,0.7989706483900901
+5,4–30 Hz wPLI² · depth difference,2,1 ↔ 3,0.06860354051015218
+5,4–30 Hz wPLI² · depth difference,2,2 ↔ 3,0.12987662493013571
+6,4–30 Hz phase slope · depth difference · all,2,1 → 2,-0.6158101529102561
+6,4–30 Hz phase slope · depth difference · all,2,3 → 2,-0.08445628693920763
+6,4–30 Hz phase slope · depth difference · all,2,3 → 1,0.06036707944952839
+6,4–30 Hz phase slope · depth difference · first half,2,1 → 2,-0.58107696946387
+6,4–30 Hz phase slope · depth difference · first half,2,3 → 2,-0.11478669769805289
+6,4–30 Hz phase slope · depth difference · first half,2,3 → 1,0.0595854001901288
+6,4–30 Hz phase slope · depth difference · second half,2,1 → 2,-0.6540043094882803
+6,4–30 Hz phase slope · depth difference · second half,2,3 → 2,-0.06308913858643675
+6,4–30 Hz phase slope · depth difference · second half,2,3 → 1,0.06482732790204924
+7,Width ≤0.35 ms and rate ≥10 Hz (%),2,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),2,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),2,Area 3,10.526315789473683
+7,Median trough half-height width (ms),2,Area 1,0.23333333333333334
+7,Median trough half-height width (ms),2,Area 2,0.21666666666666667
+7,Median trough half-height width (ms),2,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),2,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),2,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),2,Area 3,10.526315789473683
+7,Width ≤0.35 ms and rate ≥15 Hz (%),2,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),2,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),2,Area 3,5.263157894736842
+7,Width ≤0.35 ms and rate ≥20 Hz (%),2,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),2,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),2,Area 3,5.263157894736842
+9,Replicating short-latency peaks (% eligible pairs),2,Area 1,0.27497708524289644
+9,Replicating short-latency peaks (% eligible pairs),2,Area 2,2.4539877300613497
+9,Replicating short-latency peaks (% eligible pairs),2,Area 3,3.90625
+9,Replicating short-latency troughs (% eligible pairs),2,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),2,Area 2,1.687116564417178
+9,Replicating short-latency troughs (% eligible pairs),2,Area 3,0.78125
+10,Early baseline r (100–250 ms),2,Area 1,0.14462542403224116
+10,Early baseline r (100–250 ms),2,Area 2,0.12793539257478004
+10,Early baseline r (100–250 ms),2,Area 3,0.11025452354581833
+10,Late baseline r (300–450 ms),2,Area 1,0.11047667965090618
+10,Late baseline r (300–450 ms),2,Area 2,0.11564938323613062
+10,Late baseline r (300–450 ms),2,Area 3,0.10293504988258513
+10,"Baseline retention, late / early",2,Area 1,0.7638814571515293
+10,"Baseline retention, late / early",2,Area 2,0.903967079856592
+10,"Baseline retention, late / early",2,Area 3,0.9336129400605369
+11,"Trial start, 0–200 ms",2,Area 1,-0.03609939348094063
+11,"Trial start, 0–200 ms",2,Area 2,-0.04665348991934912
+11,"Trial start, 0–200 ms",2,Area 3,-0.03739488953824012
+11,"Stimulus, 0–200 ms",2,Area 1,-0.00844645907892139
+11,"Stimulus, 0–200 ms",2,Area 2,0.008802379854339551
+11,"Stimulus, 0–200 ms",2,Area 3,-0.03528129025325432
+11,"Outcome, 0–200 ms",2,Area 1,0.05911033471625266
+11,"Outcome, 0–200 ms",2,Area 2,0.07644692970800436
+11,"Outcome, 0–200 ms",2,Area 3,0.06342142285681145
+11,Three early windows combined,2,Area 1,0.028581410513523815
+11,Three early windows combined,2,Area 2,0.0379323093435564
+11,Three early windows combined,2,Area 3,-0.030932528015559905
+11,Bridge · legacy recipe · cap 12,2,Area 1,0.05381448165185702
+11,Bridge · legacy recipe · cap 12,2,Area 2,0.26059795742913644
+11,Bridge · legacy recipe · cap 12,2,Area 3,0.14104034641529117
+11,Bridge · revised recipe · cap 12,2,Area 1,0.06265838798434352
+11,Bridge · revised recipe · cap 12,2,Area 2,0.24755934168592308
+11,Bridge · revised recipe · cap 12,2,Area 3,0.12942728036007903
+11,Bridge · legacy recipe · full match,2,Area 1,0.0672004862563456
+11,Bridge · legacy recipe · full match,2,Area 2,0.3318788869624192
+11,Bridge · legacy recipe · full match,2,Area 3,0.1959071568127169
+11,Bridge · revised recipe · full match,2,Area 1,0.07099225901238053
+11,Bridge · revised recipe · full match,2,Area 2,0.3092161072774353
+11,Bridge · revised recipe · full match,2,Area 3,0.1883665240140671
+14,training Q · whole record,2,Area 1,0.2033604307653523
+14,training Q · whole record,2,Area 2,0.1459446267168854
+14,training Q · whole record,2,Area 3,0.3570834854844111
+14,held-out Q · whole record,2,Area 1,0.19937865872684615
+14,held-out Q · whole record,2,Area 2,0.1432287196239557
+14,held-out Q · whole record,2,Area 3,0.3553316303005995
+14,training Q · locally detrended,2,Area 1,0.2601844079444489
+14,training Q · locally detrended,2,Area 2,0.1642100024238535
+14,training Q · locally detrended,2,Area 3,0.34529736829506125
+14,held-out Q · locally detrended,2,Area 1,0.2546305181042079
+14,held-out Q · locally detrended,2,Area 2,0.1610202034454943
+14,held-out Q · locally detrended,2,Area 3,0.3420250457161831
+3,Ripple plus slow deflection,3,Area 1,0.07319497531133483
+3,Ripple plus slow deflection,3,Area 2,0.11711196049813573
+3,Ripple plus slow deflection,3,Area 3,0.1756679407472036
+3,"Ripple plus deflection, excess over shifts",3,Area 1,0.02378836697618382
+3,"Ripple plus deflection, excess over shifts",3,Area 2,0.09515346790473528
+3,"Ripple plus deflection, excess over shifts",3,Area 3,0.08966384475638517
+3,Multisite candidate excess,3,Area 1,0.47759721390645976
+3,Multisite candidate excess,3,Area 2,0.6404560339741797
+3,Multisite candidate excess,3,Area 3,1.035708900655388
+4,100 ms absolute r above 1 s jitter null,3,Area 1,0.01303970091208689
+4,100 ms absolute r above 1 s jitter null,3,Area 2,0.05419249996302563
+4,100 ms absolute r above 1 s jitter null,3,Area 3,0.10267402382401111
+4,100 ms signed r after local centering,3,Area 1,0.010398249146328139
+4,100 ms signed r after local centering,3,Area 2,0.0537457679687152
+4,100 ms signed r after local centering,3,Area 3,0.10582464489212581
+4,Mean absolute r under jitter,3,Area 1,0.004377067299677667
+4,Mean absolute r under jitter,3,Area 2,0.004228153918398208
+4,Mean absolute r under jitter,3,Area 3,0.0041743253571135605
+5,4–30 Hz wPLI² · midpoint,3,1 ↔ 2,0.08346729779590865
+5,4–30 Hz wPLI² · midpoint,3,1 ↔ 3,0.05865422680548952
+5,4–30 Hz wPLI² · midpoint,3,2 ↔ 3,0.02939829745049918
+6,4–30 Hz phase slope · midpoint · all,3,1 → 2,-0.14234972692440143
+6,4–30 Hz phase slope · midpoint · all,3,3 → 2,-0.12294836682843935
+6,4–30 Hz phase slope · midpoint · all,3,3 → 1,-0.07216566791453538
+6,4–30 Hz phase slope · midpoint · first half,3,1 → 2,-0.1419878552775525
+6,4–30 Hz phase slope · midpoint · first half,3,3 → 2,-0.11512684260307056
+6,4–30 Hz phase slope · midpoint · first half,3,3 → 1,-0.08585107833949504
+6,4–30 Hz phase slope · midpoint · second half,3,1 → 2,-0.14080090599490988
+6,4–30 Hz phase slope · midpoint · second half,3,3 → 2,-0.1275585166512272
+6,4–30 Hz phase slope · midpoint · second half,3,3 → 1,-0.05000803833909328
+5,4–30 Hz wPLI² · depth difference,3,1 ↔ 2,0.003943522465503011
+5,4–30 Hz wPLI² · depth difference,3,1 ↔ 3,0.12440512504834023
+5,4–30 Hz wPLI² · depth difference,3,2 ↔ 3,0.0790262096871652
+6,4–30 Hz phase slope · depth difference · all,3,1 → 2,0.029026186942637824
+6,4–30 Hz phase slope · depth difference · all,3,3 → 2,-0.08397417539200637
+6,4–30 Hz phase slope · depth difference · all,3,3 → 1,-0.2233378979467009
+6,4–30 Hz phase slope · depth difference · first half,3,1 → 2,0.051278700025060325
+6,4–30 Hz phase slope · depth difference · first half,3,3 → 2,-0.05028633053387476
+6,4–30 Hz phase slope · depth difference · first half,3,3 → 1,-0.16868699215695704
+6,4–30 Hz phase slope · depth difference · second half,3,1 → 2,0.003818432832155963
+6,4–30 Hz phase slope · depth difference · second half,3,3 → 2,-0.1317487581613133
+6,4–30 Hz phase slope · depth difference · second half,3,3 → 1,-0.27641887679099286
+7,Width ≤0.35 ms and rate ≥10 Hz (%),3,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),3,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),3,Area 3,0.0
+7,Median trough half-height width (ms),3,Area 1,0.2
+7,Median trough half-height width (ms),3,Area 2,0.2
+7,Median trough half-height width (ms),3,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),3,Area 1,2.127659574468085
+7,Width ≤0.35 ms and rate ≥5 Hz (%),3,Area 2,7.6923076923076925
+7,Width ≤0.35 ms and rate ≥5 Hz (%),3,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),3,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),3,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),3,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),3,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),3,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),3,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),3,Area 1,0.4973887092762994
+9,Replicating short-latency peaks (% eligible pairs),3,Area 2,0.09541984732824428
+9,Replicating short-latency peaks (% eligible pairs),3,Area 3,12.608695652173912
+9,Replicating short-latency troughs (% eligible pairs),3,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),3,Area 2,0.19083969465648856
+9,Replicating short-latency troughs (% eligible pairs),3,Area 3,0.0
+10,Early baseline r (100–250 ms),3,Area 1,0.13531372221742852
+10,Early baseline r (100–250 ms),3,Area 2,0.1796135780183864
+10,Early baseline r (100–250 ms),3,Area 3,0.11247919527531082
+10,Late baseline r (300–450 ms),3,Area 1,0.08903006659224671
+10,Late baseline r (300–450 ms),3,Area 2,0.12713621367366348
+10,Late baseline r (300–450 ms),3,Area 3,0.09314276339628377
+10,"Baseline retention, late / early",3,Area 1,0.6579529787022559
+10,"Baseline retention, late / early",3,Area 2,0.7078318636948984
+10,"Baseline retention, late / early",3,Area 3,0.8280888138317665
+11,"Trial start, 0–200 ms",3,Area 1,-0.050158688926102916
+11,"Trial start, 0–200 ms",3,Area 2,-0.0414144862734771
+11,"Trial start, 0–200 ms",3,Area 3,-0.03744041012949934
+11,"Stimulus, 0–200 ms",3,Area 1,-0.03406440150898574
+11,"Stimulus, 0–200 ms",3,Area 2,-0.0386786572632716
+11,"Stimulus, 0–200 ms",3,Area 3,-0.06376614492495997
+11,"Outcome, 0–200 ms",3,Area 1,-0.004238094290648789
+11,"Outcome, 0–200 ms",3,Area 2,-0.015658136167418554
+11,"Outcome, 0–200 ms",3,Area 3,-0.025069778232588914
+11,Three early windows combined,3,Area 1,-0.09421338728777012
+11,Three early windows combined,3,Area 2,-0.11527347764436544
+11,Three early windows combined,3,Area 3,-0.10174082814469838
+11,Bridge · legacy recipe · cap 12,3,Area 1,0.14975947691104052
+11,Bridge · legacy recipe · cap 12,3,Area 2,0.31316562737454706
+11,Bridge · legacy recipe · cap 12,3,Area 3,0.1571997727126443
+11,Bridge · revised recipe · cap 12,3,Area 1,0.14603448537327585
+11,Bridge · revised recipe · cap 12,3,Area 2,0.27439269294749935
+11,Bridge · revised recipe · cap 12,3,Area 3,0.12013282661672661
+11,Bridge · legacy recipe · full match,3,Area 1,0.14975947691104052
+11,Bridge · legacy recipe · full match,3,Area 2,0.31316562737454706
+11,Bridge · legacy recipe · full match,3,Area 3,0.1571997727126443
+11,Bridge · revised recipe · full match,3,Area 1,0.14603448537327585
+11,Bridge · revised recipe · full match,3,Area 2,0.27439269294749935
+11,Bridge · revised recipe · full match,3,Area 3,0.12013282661672661
+14,training Q · whole record,3,Area 1,0.10897549040911371
+14,training Q · whole record,3,Area 2,0.18702948450425694
+14,training Q · whole record,3,Area 3,0.20708503308879447
+14,held-out Q · whole record,3,Area 1,0.10305132851273878
+14,held-out Q · whole record,3,Area 2,0.1826842333070613
+14,held-out Q · whole record,3,Area 3,0.20708503308879447
+14,training Q · locally detrended,3,Area 1,0.2628168041258853
+14,training Q · locally detrended,3,Area 2,0.14846861490529725
+14,training Q · locally detrended,3,Area 3,0.1804705487719875
+14,held-out Q · locally detrended,3,Area 1,0.24620609326747667
+14,held-out Q · locally detrended,3,Area 2,0.14315696261208385
+14,held-out Q · locally detrended,3,Area 3,0.18047054877198745
+3,Ripple plus slow deflection,4,Area 1,0.42745959743483536
+3,Ripple plus slow deflection,4,Area 2,0.3205946980761265
+3,Ripple plus slow deflection,4,Area 3,0.5953901535699492
+3,"Ripple plus deflection, excess over shifts",4,Area 1,0.31868639630186385
+3,"Ripple plus deflection, excess over shifts",4,Area 2,0.26525394662250945
+3,"Ripple plus deflection, excess over shifts",4,Area 3,0.40074337259515813
+3,Multisite candidate excess,4,Area 1,1.8396029103892022
+3,Multisite candidate excess,4,Area 2,1.5743489637666928
+3,Multisite candidate excess,4,Area 3,1.3358112419838604
+4,100 ms absolute r above 1 s jitter null,4,Area 1,0.02669689999293895
+4,100 ms absolute r above 1 s jitter null,4,Area 2,0.18554083775645205
+4,100 ms absolute r above 1 s jitter null,4,Area 3,0.0642502880832035
+4,100 ms signed r after local centering,4,Area 1,0.030033488993019195
+4,100 ms signed r after local centering,4,Area 2,0.19027289714530285
+4,100 ms signed r after local centering,4,Area 3,0.05893950565977052
+4,Mean absolute r under jitter,4,Area 1,0.004668342762118196
+4,Mean absolute r under jitter,4,Area 2,0.004732059388850803
+4,Mean absolute r under jitter,4,Area 3,0.004024575309982422
+5,4–30 Hz wPLI² · midpoint,4,1 ↔ 2,0.0435981066607925
+5,4–30 Hz wPLI² · midpoint,4,1 ↔ 3,0.058290590166614926
+5,4–30 Hz wPLI² · midpoint,4,2 ↔ 3,0.04486951333249027
+6,4–30 Hz phase slope · midpoint · all,4,1 → 2,-0.12280218016317442
+6,4–30 Hz phase slope · midpoint · all,4,3 → 2,-0.20079063417476664
+6,4–30 Hz phase slope · midpoint · all,4,3 → 1,-0.1771802840843062
+6,4–30 Hz phase slope · midpoint · first half,4,1 → 2,-0.12758567463958811
+6,4–30 Hz phase slope · midpoint · first half,4,3 → 2,-0.25016435045829183
+6,4–30 Hz phase slope · midpoint · first half,4,3 → 1,-0.186991300788849
+6,4–30 Hz phase slope · midpoint · second half,4,1 → 2,-0.11347503255845703
+6,4–30 Hz phase slope · midpoint · second half,4,3 → 2,-0.14698180055381016
+6,4–30 Hz phase slope · midpoint · second half,4,3 → 1,-0.13467019068800679
+5,4–30 Hz wPLI² · depth difference,4,1 ↔ 2,0.12276999857122567
+5,4–30 Hz wPLI² · depth difference,4,1 ↔ 3,0.08589436195034132
+5,4–30 Hz wPLI² · depth difference,4,2 ↔ 3,0.008948637148527904
+6,4–30 Hz phase slope · depth difference · all,4,1 → 2,-0.09050531783372721
+6,4–30 Hz phase slope · depth difference · all,4,3 → 2,-0.03389994391853603
+6,4–30 Hz phase slope · depth difference · all,4,3 → 1,-0.3293264824322545
+6,4–30 Hz phase slope · depth difference · first half,4,1 → 2,-0.08703569187082445
+6,4–30 Hz phase slope · depth difference · first half,4,3 → 2,-0.03740003871680397
+6,4–30 Hz phase slope · depth difference · first half,4,3 → 1,-0.44489307735597655
+6,4–30 Hz phase slope · depth difference · second half,4,1 → 2,-0.07548372613744678
+6,4–30 Hz phase slope · depth difference · second half,4,3 → 2,-0.03632112053066568
+6,4–30 Hz phase slope · depth difference · second half,4,3 → 1,-0.27403771056414283
+7,Width ≤0.35 ms and rate ≥10 Hz (%),4,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),4,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),4,Area 3,0.0
+7,Median trough half-height width (ms),4,Area 1,0.23333333333333334
+7,Median trough half-height width (ms),4,Area 2,0.25
+7,Median trough half-height width (ms),4,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),4,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),4,Area 2,16.666666666666664
+7,Width ≤0.35 ms and rate ≥5 Hz (%),4,Area 3,11.76470588235294
+7,Width ≤0.35 ms and rate ≥15 Hz (%),4,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),4,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),4,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),4,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),4,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),4,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),4,Area 1,0.050352467270896276
+9,Replicating short-latency peaks (% eligible pairs),4,Area 2,0.0
+9,Replicating short-latency peaks (% eligible pairs),4,Area 3,3.056768558951965
+9,Replicating short-latency troughs (% eligible pairs),4,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),4,Area 2,0.0
+9,Replicating short-latency troughs (% eligible pairs),4,Area 3,0.6550218340611353
+10,Early baseline r (100–250 ms),4,Area 1,0.10127256874333393
+10,Early baseline r (100–250 ms),4,Area 2,0.15990628714951016
+10,Early baseline r (100–250 ms),4,Area 3,0.10766545740500666
+10,Late baseline r (300–450 ms),4,Area 1,0.07107401757303351
+10,Late baseline r (300–450 ms),4,Area 2,0.12492048335854826
+10,Late baseline r (300–450 ms),4,Area 3,0.09259563988233041
+10,"Baseline retention, late / early",4,Area 1,0.7018091715750207
+10,"Baseline retention, late / early",4,Area 2,0.7812105801803111
+10,"Baseline retention, late / early",4,Area 3,0.8600310825227082
+11,"Trial start, 0–200 ms",4,Area 1,-0.010719653117644652
+11,"Trial start, 0–200 ms",4,Area 2,-0.02349807591997589
+11,"Trial start, 0–200 ms",4,Area 3,-0.018520255657470053
+11,"Stimulus, 0–200 ms",4,Area 1,-0.00528209363073436
+11,"Stimulus, 0–200 ms",4,Area 2,-0.012309496066404286
+11,"Stimulus, 0–200 ms",4,Area 3,-0.0008644900227756122
+11,"Outcome, 0–200 ms",4,Area 1,-0.0014180251622325632
+11,"Outcome, 0–200 ms",4,Area 2,-0.0079534166560543
+11,"Outcome, 0–200 ms",4,Area 3,0.0055312036737627055
+11,Three early windows combined,4,Area 1,-0.01656779712857026
+11,Three early windows combined,4,Area 2,-0.03433616415098375
+11,Three early windows combined,4,Area 3,-0.011883732563696967
+11,Bridge · legacy recipe · cap 12,4,Area 1,0.00441758484346296
+11,Bridge · legacy recipe · cap 12,4,Area 2,0.009032057248531416
+11,Bridge · legacy recipe · cap 12,4,Area 3,0.022941570618508482
+11,Bridge · revised recipe · cap 12,4,Area 1,0.024473555473777546
+11,Bridge · revised recipe · cap 12,4,Area 2,0.0059297227039385725
+11,Bridge · revised recipe · cap 12,4,Area 3,0.02156402411803128
+11,Bridge · legacy recipe · full match,4,Area 1,0.00441758484346296
+11,Bridge · legacy recipe · full match,4,Area 2,0.009032057248531416
+11,Bridge · legacy recipe · full match,4,Area 3,0.022941570618508482
+11,Bridge · revised recipe · full match,4,Area 1,0.024473555473777546
+11,Bridge · revised recipe · full match,4,Area 2,0.0059297227039385725
+11,Bridge · revised recipe · full match,4,Area 3,0.02156402411803128
+14,training Q · whole record,4,Area 1,0.04387332991294326
+14,training Q · whole record,4,Area 2,2.220446049250313e-16
+14,training Q · whole record,4,Area 3,0.09857237841099616
+14,held-out Q · whole record,4,Area 1,0.037943822825754966
+14,held-out Q · whole record,4,Area 2,2.220446049250313e-16
+14,held-out Q · whole record,4,Area 3,0.09105124367317041
+14,training Q · locally detrended,4,Area 1,0.08945152037545571
+14,training Q · locally detrended,4,Area 2,5.551115123125783e-17
+14,training Q · locally detrended,4,Area 3,0.07208492403695928
+14,held-out Q · locally detrended,4,Area 1,0.07346540165723837
+14,held-out Q · locally detrended,4,Area 2,5.551115123125783e-17
+14,held-out Q · locally detrended,4,Area 3,0.06794681867857659
+3,Ripple plus slow deflection,5,Area 1,0.06163543462226724
+3,Ripple plus slow deflection,5,Area 2,0.09245315193340085
+3,Ripple plus slow deflection,5,Area 3,0.5084923356337047
+3,"Ripple plus deflection, excess over shifts",5,Area 1,0.03466993197502532
+3,"Ripple plus deflection, excess over shifts",5,Area 2,0.05393100529448383
+3,"Ripple plus deflection, excess over shifts",5,Area 3,0.3428471050863615
+3,Multisite candidate excess,5,Area 1,0.5219750869573256
+3,Multisite candidate excess,5,Area 2,0.8340044747325536
+3,Multisite candidate excess,5,Area 3,0.608649916894889
+4,100 ms absolute r above 1 s jitter null,5,Area 1,0.01965354142150943
+4,100 ms absolute r above 1 s jitter null,5,Area 2,0.041083050808455424
+4,100 ms absolute r above 1 s jitter null,5,Area 3,0.05108489373317247
+4,100 ms signed r after local centering,5,Area 1,0.020186769997295604
+4,100 ms signed r after local centering,5,Area 2,0.02489912748812995
+4,100 ms signed r after local centering,5,Area 3,0.04813392135905659
+4,Mean absolute r under jitter,5,Area 1,0.004423820645469597
+4,Mean absolute r under jitter,5,Area 2,0.004385821343583542
+4,Mean absolute r under jitter,5,Area 3,0.004414896428677259
+5,4–30 Hz wPLI² · midpoint,5,1 ↔ 2,0.1764017540245706
+5,4–30 Hz wPLI² · midpoint,5,1 ↔ 3,0.14625527056455226
+5,4–30 Hz wPLI² · midpoint,5,2 ↔ 3,0.1401861454988614
+6,4–30 Hz phase slope · midpoint · all,5,1 → 2,0.03315479698267278
+6,4–30 Hz phase slope · midpoint · all,5,3 → 2,-0.15006708563896917
+6,4–30 Hz phase slope · midpoint · all,5,3 → 1,-0.08540453282217579
+6,4–30 Hz phase slope · midpoint · first half,5,1 → 2,0.03164336141471436
+6,4–30 Hz phase slope · midpoint · first half,5,3 → 2,-0.1436168538585964
+6,4–30 Hz phase slope · midpoint · first half,5,3 → 1,-0.08992140931909466
+6,4–30 Hz phase slope · midpoint · second half,5,1 → 2,0.03451057908316969
+6,4–30 Hz phase slope · midpoint · second half,5,3 → 2,-0.1575168916527797
+6,4–30 Hz phase slope · midpoint · second half,5,3 → 1,-0.08238908045367704
+5,4–30 Hz wPLI² · depth difference,5,1 ↔ 2,0.025847699438953275
+5,4–30 Hz wPLI² · depth difference,5,1 ↔ 3,0.22384524189338156
+5,4–30 Hz wPLI² · depth difference,5,2 ↔ 3,0.009928637253241316
+6,4–30 Hz phase slope · depth difference · all,5,1 → 2,0.029060091707703323
+6,4–30 Hz phase slope · depth difference · all,5,3 → 2,-0.02671451304323914
+6,4–30 Hz phase slope · depth difference · all,5,3 → 1,-0.27147075133642523
+6,4–30 Hz phase slope · depth difference · first half,5,1 → 2,0.0402547566550434
+6,4–30 Hz phase slope · depth difference · first half,5,3 → 2,-0.019056762918907885
+6,4–30 Hz phase slope · depth difference · first half,5,3 → 1,-0.25225908855398654
+6,4–30 Hz phase slope · depth difference · second half,5,1 → 2,0.010764310299926047
+6,4–30 Hz phase slope · depth difference · second half,5,3 → 2,-0.03559358122269411
+6,4–30 Hz phase slope · depth difference · second half,5,3 → 1,-0.29364358806269236
+7,Width ≤0.35 ms and rate ≥10 Hz (%),5,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),5,Area 2,5.263157894736842
+7,Width ≤0.35 ms and rate ≥10 Hz (%),5,Area 3,7.6923076923076925
+7,Median trough half-height width (ms),5,Area 1,0.23333333333333334
+7,Median trough half-height width (ms),5,Area 2,0.23333333333333334
+7,Median trough half-height width (ms),5,Area 3,0.16666666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),5,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),5,Area 2,7.017543859649122
+7,Width ≤0.35 ms and rate ≥5 Hz (%),5,Area 3,7.6923076923076925
+7,Width ≤0.35 ms and rate ≥15 Hz (%),5,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),5,Area 2,3.508771929824561
+7,Width ≤0.35 ms and rate ≥15 Hz (%),5,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),5,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),5,Area 2,1.7543859649122806
+7,Width ≤0.35 ms and rate ≥20 Hz (%),5,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),5,Area 1,0.1056125528062764
+9,Replicating short-latency peaks (% eligible pairs),5,Area 2,0.6311360448807855
+9,Replicating short-latency peaks (% eligible pairs),5,Area 3,2.8368794326241136
+9,Replicating short-latency troughs (% eligible pairs),5,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),5,Area 2,0.19284712482468444
+9,Replicating short-latency troughs (% eligible pairs),5,Area 3,0.0
+10,Early baseline r (100–250 ms),5,Area 1,0.17969484121635904
+10,Early baseline r (100–250 ms),5,Area 2,0.16006674703678764
+10,Early baseline r (100–250 ms),5,Area 3,0.09149761817984228
+10,Late baseline r (300–450 ms),5,Area 1,0.1313258370346068
+10,Late baseline r (300–450 ms),5,Area 2,0.12409004156416231
+10,Late baseline r (300–450 ms),5,Area 3,0.06951508878864072
+10,"Baseline retention, late / early",5,Area 1,0.7308269739167735
+10,"Baseline retention, late / early",5,Area 2,0.7752393539655247
+10,"Baseline retention, late / early",5,Area 3,0.759747523176024
+11,"Trial start, 0–200 ms",5,Area 1,-0.04574443919925854
+11,"Trial start, 0–200 ms",5,Area 2,-0.04030333118561709
+11,"Trial start, 0–200 ms",5,Area 3,-0.02778966695723292
+11,"Stimulus, 0–200 ms",5,Area 1,-0.0386159888590158
+11,"Stimulus, 0–200 ms",5,Area 2,-4.063717053083365e-06
+11,"Stimulus, 0–200 ms",5,Area 3,-0.03378698016514597
+11,"Outcome, 0–200 ms",5,Area 1,0.03787796932947518
+11,"Outcome, 0–200 ms",5,Area 2,0.053784901067674626
+11,"Outcome, 0–200 ms",5,Area 3,0.08362153901666211
+11,Three early windows combined,5,Area 1,-0.0647109897525146
+11,Three early windows combined,5,Area 2,-0.04098014667751453
+11,Three early windows combined,5,Area 3,0.009393881939212591
+11,Bridge · legacy recipe · cap 12,5,Area 1,0.03294744962137873
+11,Bridge · legacy recipe · cap 12,5,Area 2,0.18682683440617606
+11,Bridge · legacy recipe · cap 12,5,Area 3,0.08585348067482323
+11,Bridge · revised recipe · cap 12,5,Area 1,0.055608947976171955
+11,Bridge · revised recipe · cap 12,5,Area 2,0.16313196295356858
+11,Bridge · revised recipe · cap 12,5,Area 3,0.10117429423590854
+11,Bridge · legacy recipe · full match,5,Area 1,0.041593025794900054
+11,Bridge · legacy recipe · full match,5,Area 2,0.1935191953403208
+11,Bridge · legacy recipe · full match,5,Area 3,0.09720000994602528
+11,Bridge · revised recipe · full match,5,Area 1,0.06076825076081914
+11,Bridge · revised recipe · full match,5,Area 2,0.17207291705124364
+11,Bridge · revised recipe · full match,5,Area 3,0.11789935837537467
+14,training Q · whole record,5,Area 1,0.07854446021301127
+14,training Q · whole record,5,Area 2,0.2049550182038986
+14,training Q · whole record,5,Area 3,0.32061244929237026
+14,held-out Q · whole record,5,Area 1,0.065641561363732
+14,held-out Q · whole record,5,Area 2,0.1955310328407217
+14,held-out Q · whole record,5,Area 3,0.30988771109254465
+14,training Q · locally detrended,5,Area 1,0.12028904192395616
+14,training Q · locally detrended,5,Area 2,0.13875629010024396
+14,training Q · locally detrended,5,Area 3,0.33028179405677827
+14,held-out Q · locally detrended,5,Area 1,0.10149120988005654
+14,held-out Q · locally detrended,5,Area 2,0.12994801352027827
+14,held-out Q · locally detrended,5,Area 3,0.33005671764774114
+3,Ripple plus slow deflection,6,Area 1,0.3558519859082614
+3,Ripple plus slow deflection,6,Area 2,0.37279731857055953
+3,Ripple plus slow deflection,6,Area 3,0.37279731857055953
+3,"Ripple plus deflection, excess over shifts",6,Area 1,0.21605299144430157
+3,"Ripple plus deflection, excess over shifts",6,Area 2,0.25417998993447244
+3,"Ripple plus deflection, excess over shifts",6,Area 3,0.19698949219921613
+3,Multisite candidate excess,6,Area 1,0.5549596446902648
+3,Multisite candidate excess,6,Area 2,1.6521699345740708
+3,Multisite candidate excess,6,Area 3,1.779259929541307
+4,100 ms absolute r above 1 s jitter null,6,Area 1,0.037586927084108684
+4,100 ms absolute r above 1 s jitter null,6,Area 2,0.026904404942881772
+4,100 ms absolute r above 1 s jitter null,6,Area 3,0.11855039035551367
+4,100 ms signed r after local centering,6,Area 1,0.040733544157601574
+4,100 ms signed r after local centering,6,Area 2,0.029149250133292556
+4,100 ms signed r after local centering,6,Area 3,0.11164176053578186
+4,Mean absolute r under jitter,6,Area 1,0.004688971486865948
+4,Mean absolute r under jitter,6,Area 2,0.004457596747561667
+4,Mean absolute r under jitter,6,Area 3,0.00471038548568749
+5,4–30 Hz wPLI² · midpoint,6,1 ↔ 2,0.23033933717306634
+5,4–30 Hz wPLI² · midpoint,6,1 ↔ 3,0.039388392081519695
+5,4–30 Hz wPLI² · midpoint,6,2 ↔ 3,0.08558072970198988
+6,4–30 Hz phase slope · midpoint · all,6,1 → 2,-0.03735835160474647
+6,4–30 Hz phase slope · midpoint · all,6,3 → 2,-0.03814412865287045
+6,4–30 Hz phase slope · midpoint · all,6,3 → 1,0.02990277618492545
+6,4–30 Hz phase slope · midpoint · first half,6,1 → 2,0.009324403662899178
+6,4–30 Hz phase slope · midpoint · first half,6,3 → 2,-0.029069346424916504
+6,4–30 Hz phase slope · midpoint · first half,6,3 → 1,0.0747582684180229
+6,4–30 Hz phase slope · midpoint · second half,6,1 → 2,-0.07909655225979488
+6,4–30 Hz phase slope · midpoint · second half,6,3 → 2,-0.04938507256651622
+6,4–30 Hz phase slope · midpoint · second half,6,3 → 1,-0.004275981737619949
+5,4–30 Hz wPLI² · depth difference,6,1 ↔ 2,0.012699391644898932
+5,4–30 Hz wPLI² · depth difference,6,1 ↔ 3,0.17652440006150388
+5,4–30 Hz wPLI² · depth difference,6,2 ↔ 3,0.019004913460059236
+6,4–30 Hz phase slope · depth difference · all,6,1 → 2,0.046387697469106766
+6,4–30 Hz phase slope · depth difference · all,6,3 → 2,-0.0638778849017155
+6,4–30 Hz phase slope · depth difference · all,6,3 → 1,-0.1585136220772157
+6,4–30 Hz phase slope · depth difference · first half,6,1 → 2,0.07645551066023042
+6,4–30 Hz phase slope · depth difference · first half,6,3 → 2,-0.05706896568687555
+6,4–30 Hz phase slope · depth difference · first half,6,3 → 1,-0.15981159465823827
+6,4–30 Hz phase slope · depth difference · second half,6,1 → 2,0.0279632338052001
+6,4–30 Hz phase slope · depth difference · second half,6,3 → 2,-0.07252442324492056
+6,4–30 Hz phase slope · depth difference · second half,6,3 → 1,-0.1593145316944673
+7,Width ≤0.35 ms and rate ≥10 Hz (%),6,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),6,Area 2,4.166666666666666
+7,Width ≤0.35 ms and rate ≥10 Hz (%),6,Area 3,30.0
+7,Median trough half-height width (ms),6,Area 1,0.23333333333333334
+7,Median trough half-height width (ms),6,Area 2,0.23333333333333334
+7,Median trough half-height width (ms),6,Area 3,0.13333333333333333
+7,Width ≤0.35 ms and rate ≥5 Hz (%),6,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),6,Area 2,4.166666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),6,Area 3,40.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),6,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),6,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),6,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),6,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),6,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),6,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),6,Area 1,2.6046986721144023
+9,Replicating short-latency peaks (% eligible pairs),6,Area 2,1.0869565217391304
+9,Replicating short-latency peaks (% eligible pairs),6,Area 3,8.928571428571429
+9,Replicating short-latency troughs (% eligible pairs),6,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),6,Area 2,0.9316770186335404
+9,Replicating short-latency troughs (% eligible pairs),6,Area 3,3.5714285714285716
+10,Early baseline r (100–250 ms),6,Area 1,0.13193496643533872
+10,Early baseline r (100–250 ms),6,Area 2,0.16783758169366084
+10,Early baseline r (100–250 ms),6,Area 3,0.14336355532671535
+10,Late baseline r (300–450 ms),6,Area 1,0.09638836180036958
+10,Late baseline r (300–450 ms),6,Area 2,0.14047205372130522
+10,Late baseline r (300–450 ms),6,Area 3,0.10117259819192459
+10,"Baseline retention, late / early",6,Area 1,0.7305748006356562
+10,"Baseline retention, late / early",6,Area 2,0.836952322023422
+10,"Baseline retention, late / early",6,Area 3,0.7057065372113536
+11,"Trial start, 0–200 ms",6,Area 1,-0.03185102641678304
+11,"Trial start, 0–200 ms",6,Area 2,-0.027647397537341245
+11,"Trial start, 0–200 ms",6,Area 3,-0.03780572805582309
+11,"Stimulus, 0–200 ms",6,Area 1,-0.016419098438168123
+11,"Stimulus, 0–200 ms",6,Area 2,-0.041137059252542435
+11,"Stimulus, 0–200 ms",6,Area 3,-0.006101205814242784
+11,"Outcome, 0–200 ms",6,Area 1,0.026060511575563248
+11,"Outcome, 0–200 ms",6,Area 2,0.002115321672478418
+11,"Outcome, 0–200 ms",6,Area 3,-0.04050182284653878
+11,Three early windows combined,6,Area 1,-0.019016122121634314
+11,Three early windows combined,6,Area 2,-0.05047113128240948
+11,Three early windows combined,6,Area 3,-0.0795205370275294
+11,Bridge · legacy recipe · cap 12,6,Area 1,0.30905872185389216
+11,Bridge · legacy recipe · cap 12,6,Area 2,0.08774923516384724
+11,Bridge · legacy recipe · cap 12,6,Area 3,0.2317106404666436
+11,Bridge · revised recipe · cap 12,6,Area 1,0.30505078688748555
+11,Bridge · revised recipe · cap 12,6,Area 2,0.09445718152792645
+11,Bridge · revised recipe · cap 12,6,Area 3,0.22807491784040848
+11,Bridge · legacy recipe · full match,6,Area 1,0.30905872185389216
+11,Bridge · legacy recipe · full match,6,Area 2,0.08774923516384724
+11,Bridge · legacy recipe · full match,6,Area 3,0.2317106404666436
+11,Bridge · revised recipe · full match,6,Area 1,0.30505078688748555
+11,Bridge · revised recipe · full match,6,Area 2,0.09445718152792645
+11,Bridge · revised recipe · full match,6,Area 3,0.22807491784040848
+14,training Q · whole record,6,Area 1,0.08432708914393718
+14,training Q · whole record,6,Area 2,0.12073464335199795
+14,training Q · whole record,6,Area 3,0.12187873901020281
+14,held-out Q · whole record,6,Area 1,0.07547914725259691
+14,held-out Q · whole record,6,Area 2,0.10076380209417628
+14,held-out Q · whole record,6,Area 3,0.09509825062638921
+14,training Q · locally detrended,6,Area 1,0.1457748666261788
+14,training Q · locally detrended,6,Area 2,0.16545904718241636
+14,training Q · locally detrended,6,Area 3,0.0849468684631134
+14,held-out Q · locally detrended,6,Area 1,0.13593335630282613
+14,held-out Q · locally detrended,6,Area 2,0.15123106966448882
+14,held-out Q · locally detrended,6,Area 3,0.0849468684631134
+3,Ripple plus slow deflection,7,Area 1,0.14461998172967563
+3,Ripple plus slow deflection,7,Area 2,0.2375899699844671
+3,Ripple plus slow deflection,7,Area 3,1.2705898394821502
+3,"Ripple plus deflection, excess over shifts",7,Area 1,0.09038748858104727
+3,"Ripple plus deflection, excess over shifts",7,Area 2,0.12266873450284986
+3,"Ripple plus deflection, excess over shifts",7,Area 3,0.9439036307535079
+3,Multisite candidate excess,7,Area 1,0.7179349093008898
+3,Multisite candidate excess,7,Area 2,1.4010060730062326
+3,Multisite candidate excess,7,Area 3,2.126688481328355
+4,100 ms absolute r above 1 s jitter null,7,Area 1,0.010496296579727445
+4,100 ms absolute r above 1 s jitter null,7,Area 2,0.01978519820179419
+4,100 ms absolute r above 1 s jitter null,7,Area 3,0.1306596588307273
+4,100 ms signed r after local centering,7,Area 1,0.005823054953470816
+4,100 ms signed r after local centering,7,Area 2,0.021446287956679362
+4,100 ms signed r after local centering,7,Area 3,0.12356564988909004
+4,Mean absolute r under jitter,7,Area 1,0.0035752552775845515
+4,Mean absolute r under jitter,7,Area 2,0.0032162991259964487
+4,Mean absolute r under jitter,7,Area 3,0.0036214429949374253
+5,4–30 Hz wPLI² · midpoint,7,1 ↔ 2,0.08484755298366464
+5,4–30 Hz wPLI² · midpoint,7,1 ↔ 3,0.197203594619252
+5,4–30 Hz wPLI² · midpoint,7,2 ↔ 3,0.21887482163412045
+6,4–30 Hz phase slope · midpoint · all,7,1 → 2,-0.04690753105291361
+6,4–30 Hz phase slope · midpoint · all,7,3 → 2,-0.26198091942677665
+6,4–30 Hz phase slope · midpoint · all,7,3 → 1,-0.16744370721083413
+6,4–30 Hz phase slope · midpoint · first half,7,1 → 2,-0.0672714135992742
+6,4–30 Hz phase slope · midpoint · first half,7,3 → 2,-0.23957952067473856
+6,4–30 Hz phase slope · midpoint · first half,7,3 → 1,-0.15110040337370353
+6,4–30 Hz phase slope · midpoint · second half,7,1 → 2,-0.026818424741004408
+6,4–30 Hz phase slope · midpoint · second half,7,3 → 2,-0.2909001929243103
+6,4–30 Hz phase slope · midpoint · second half,7,3 → 1,-0.18740538867389003
+5,4–30 Hz wPLI² · depth difference,7,1 ↔ 2,0.018358567390667466
+5,4–30 Hz wPLI² · depth difference,7,1 ↔ 3,0.09362842532612992
+5,4–30 Hz wPLI² · depth difference,7,2 ↔ 3,0.05496957259972443
+6,4–30 Hz phase slope · depth difference · all,7,1 → 2,0.01638952379982285
+6,4–30 Hz phase slope · depth difference · all,7,3 → 2,-0.02240218985302127
+6,4–30 Hz phase slope · depth difference · all,7,3 → 1,-0.2167612812943233
+6,4–30 Hz phase slope · depth difference · first half,7,1 → 2,-0.001785778557082914
+6,4–30 Hz phase slope · depth difference · first half,7,3 → 2,-0.02709482847201968
+6,4–30 Hz phase slope · depth difference · first half,7,3 → 1,-0.1785389997037393
+6,4–30 Hz phase slope · depth difference · second half,7,1 → 2,0.023618713865586095
+6,4–30 Hz phase slope · depth difference · second half,7,3 → 2,-0.015273343332422477
+6,4–30 Hz phase slope · depth difference · second half,7,3 → 1,-0.2769330247773614
+7,Width ≤0.35 ms and rate ≥10 Hz (%),7,Area 1,5.128205128205128
+7,Width ≤0.35 ms and rate ≥10 Hz (%),7,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),7,Area 3,20.0
+7,Median trough half-height width (ms),7,Area 1,0.2
+7,Median trough half-height width (ms),7,Area 2,0.2
+7,Median trough half-height width (ms),7,Area 3,0.16666666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),7,Area 1,7.6923076923076925
+7,Width ≤0.35 ms and rate ≥5 Hz (%),7,Area 2,3.4482758620689653
+7,Width ≤0.35 ms and rate ≥5 Hz (%),7,Area 3,36.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),7,Area 1,2.564102564102564
+7,Width ≤0.35 ms and rate ≥15 Hz (%),7,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),7,Area 3,8.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),7,Area 1,2.564102564102564
+7,Width ≤0.35 ms and rate ≥20 Hz (%),7,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),7,Area 3,4.0
+9,Replicating short-latency peaks (% eligible pairs),7,Area 1,0.07733952049497293
+9,Replicating short-latency peaks (% eligible pairs),7,Area 2,0.0
+9,Replicating short-latency peaks (% eligible pairs),7,Area 3,10.22167487684729
+9,Replicating short-latency troughs (% eligible pairs),7,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),7,Area 2,0.0
+9,Replicating short-latency troughs (% eligible pairs),7,Area 3,0.7389162561576355
+10,Early baseline r (100–250 ms),7,Area 1,0.14161267562701155
+10,Early baseline r (100–250 ms),7,Area 2,0.25894607411527637
+10,Early baseline r (100–250 ms),7,Area 3,0.16556615793866974
+10,Late baseline r (300–450 ms),7,Area 1,0.08703889924968133
+10,Late baseline r (300–450 ms),7,Area 2,0.22442844696490272
+10,Late baseline r (300–450 ms),7,Area 3,0.13254237533471924
+10,"Baseline retention, late / early",7,Area 1,0.6146264722723686
+10,"Baseline retention, late / early",7,Area 2,0.8666995540739217
+10,"Baseline retention, late / early",7,Area 3,0.8005402612761998
+11,"Trial start, 0–200 ms",7,Area 1,-0.11321647505754433
+11,"Trial start, 0–200 ms",7,Area 2,-0.09992472585557584
+11,"Trial start, 0–200 ms",7,Area 3,-0.04240379457578289
+11,"Stimulus, 0–200 ms",7,Area 1,-0.10202180591201786
+11,"Stimulus, 0–200 ms",7,Area 2,-0.05688282861639375
+11,"Stimulus, 0–200 ms",7,Area 3,-0.010496926999164435
+11,"Outcome, 0–200 ms",7,Area 1,0.04385912857608725
+11,"Outcome, 0–200 ms",7,Area 2,-0.10437736131070738
+11,"Outcome, 0–200 ms",7,Area 3,0.15429651202515254
+11,Three early windows combined,7,Area 1,-0.0840776131236718
+11,Three early windows combined,7,Area 2,-0.25991084214952737
+11,Three early windows combined,7,Area 3,0.09293581054060873
+11,Bridge · legacy recipe · cap 12,7,Area 1,0.10282564491005015
+11,Bridge · legacy recipe · cap 12,7,Area 2,-0.23192146359052368
+11,Bridge · legacy recipe · cap 12,7,Area 3,0.1682624519097618
+11,Bridge · revised recipe · cap 12,7,Area 1,0.12218983337787245
+11,Bridge · revised recipe · cap 12,7,Area 2,-0.012675649287945342
+11,Bridge · revised recipe · cap 12,7,Area 3,0.17061674556149617
+11,Bridge · legacy recipe · full match,7,Area 1,0.19072602522157425
+11,Bridge · legacy recipe · full match,7,Area 2,-0.6510759464586009
+11,Bridge · legacy recipe · full match,7,Area 3,0.203348914840779
+11,Bridge · revised recipe · full match,7,Area 1,0.1985329881857207
+11,Bridge · revised recipe · full match,7,Area 2,-0.029292431469807888
+11,Bridge · revised recipe · full match,7,Area 3,0.190971449463498
+14,training Q · whole record,7,Area 1,0.23899334783581247
+14,training Q · whole record,7,Area 2,0.4553396924082307
+14,training Q · whole record,7,Area 3,0.14250594157204816
+14,held-out Q · whole record,7,Area 1,0.22800574680201033
+14,held-out Q · whole record,7,Area 2,0.4553396924082307
+14,held-out Q · whole record,7,Area 3,0.13790697970890148
+14,training Q · locally detrended,7,Area 1,0.33698220845803895
+14,training Q · locally detrended,7,Area 2,0.30535699505539643
+14,training Q · locally detrended,7,Area 3,0.12949197865505618
+14,held-out Q · locally detrended,7,Area 1,0.32380309483502523
+14,held-out Q · locally detrended,7,Area 2,0.30267801728127297
+14,held-out Q · locally detrended,7,Area 3,0.12949197865505618
+3,Ripple plus slow deflection,8,Area 1,0.3105768231183035
+3,Ripple plus slow deflection,8,Area 2,0.21999191637546495
+3,Ripple plus slow deflection,8,Area 3,0.27175472022851554
+3,"Ripple plus deflection, excess over shifts",8,Area 1,0.2798426583305547
+3,"Ripple plus deflection, excess over shifts",8,Area 2,0.17793463824486136
+3,"Ripple plus deflection, excess over shifts",8,Area 3,0.17308187538363787
+3,Multisite candidate excess,8,Area 1,1.287599745844633
+3,Multisite candidate excess,8,Area 2,0.9349656445957261
+3,Multisite candidate excess,8,Area 3,0.6842395634325124
+4,100 ms absolute r above 1 s jitter null,8,Area 1,0.0119197240557334
+4,100 ms absolute r above 1 s jitter null,8,Area 2,0.019584098506702813
+4,100 ms absolute r above 1 s jitter null,8,Area 3,0.07859212766067544
+4,100 ms signed r after local centering,8,Area 1,0.011121377580774677
+4,100 ms signed r after local centering,8,Area 2,0.01839143227488929
+4,100 ms signed r after local centering,8,Area 3,0.07143496193290293
+4,Mean absolute r under jitter,8,Area 1,0.004025280840678076
+4,Mean absolute r under jitter,8,Area 2,0.004190472465239806
+4,Mean absolute r under jitter,8,Area 3,0.003896847942245303
+5,4–30 Hz wPLI² · midpoint,8,1 ↔ 2,0.12278601390226221
+5,4–30 Hz wPLI² · midpoint,8,1 ↔ 3,0.23919591336221263
+5,4–30 Hz wPLI² · midpoint,8,2 ↔ 3,0.14109385763831567
+6,4–30 Hz phase slope · midpoint · all,8,1 → 2,0.08337281565712384
+6,4–30 Hz phase slope · midpoint · all,8,3 → 2,-0.21285616307701102
+6,4–30 Hz phase slope · midpoint · all,8,3 → 1,-0.12131685902239218
+6,4–30 Hz phase slope · midpoint · first half,8,1 → 2,0.09958843348697768
+6,4–30 Hz phase slope · midpoint · first half,8,3 → 2,-0.24134359667208
+6,4–30 Hz phase slope · midpoint · first half,8,3 → 1,-0.14893930982123038
+6,4–30 Hz phase slope · midpoint · second half,8,1 → 2,0.06848529186260342
+6,4–30 Hz phase slope · midpoint · second half,8,3 → 2,-0.1811051664199314
+6,4–30 Hz phase slope · midpoint · second half,8,3 → 1,-0.10155228912064096
+5,4–30 Hz wPLI² · depth difference,8,1 ↔ 2,0.010994662748633185
+5,4–30 Hz wPLI² · depth difference,8,1 ↔ 3,0.1409721838275303
+5,4–30 Hz wPLI² · depth difference,8,2 ↔ 3,0.020658186060176126
+6,4–30 Hz phase slope · depth difference · all,8,1 → 2,-0.00782398720073436
+6,4–30 Hz phase slope · depth difference · all,8,3 → 2,0.010389594631443407
+6,4–30 Hz phase slope · depth difference · all,8,3 → 1,-0.27757608236328457
+6,4–30 Hz phase slope · depth difference · first half,8,1 → 2,-0.044739683849938504
+6,4–30 Hz phase slope · depth difference · first half,8,3 → 2,0.007967687573613443
+6,4–30 Hz phase slope · depth difference · first half,8,3 → 1,-0.26979456243432637
+6,4–30 Hz phase slope · depth difference · second half,8,1 → 2,0.01968756063446613
+6,4–30 Hz phase slope · depth difference · second half,8,3 → 2,0.01072600615840625
+6,4–30 Hz phase slope · depth difference · second half,8,3 → 1,-0.2796284479614847
+7,Width ≤0.35 ms and rate ≥10 Hz (%),8,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),8,Area 2,3.125
+7,Width ≤0.35 ms and rate ≥10 Hz (%),8,Area 3,4.0
+7,Median trough half-height width (ms),8,Area 1,0.23333333333333334
+7,Median trough half-height width (ms),8,Area 2,0.2
+7,Median trough half-height width (ms),8,Area 3,0.16666666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),8,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),8,Area 2,9.375
+7,Width ≤0.35 ms and rate ≥5 Hz (%),8,Area 3,20.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),8,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),8,Area 2,3.125
+7,Width ≤0.35 ms and rate ≥15 Hz (%),8,Area 3,4.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),8,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),8,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),8,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),8,Area 1,0.09727626459143969
+9,Replicating short-latency peaks (% eligible pairs),8,Area 2,0.9784735812133072
+9,Replicating short-latency peaks (% eligible pairs),8,Area 3,7.121212121212121
+9,Replicating short-latency troughs (% eligible pairs),8,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),8,Area 2,0.3913894324853229
+9,Replicating short-latency troughs (% eligible pairs),8,Area 3,2.727272727272727
+10,Early baseline r (100–250 ms),8,Area 1,0.1573577474232541
+10,Early baseline r (100–250 ms),8,Area 2,0.20387771382384065
+10,Early baseline r (100–250 ms),8,Area 3,0.1686267237659917
+10,Late baseline r (300–450 ms),8,Area 1,0.10539750360504963
+10,Late baseline r (300–450 ms),8,Area 2,0.16937581271059662
+10,Late baseline r (300–450 ms),8,Area 3,0.1059887970556045
+10,"Baseline retention, late / early",8,Area 1,0.6697954522795497
+10,"Baseline retention, late / early",8,Area 2,0.8307715911359729
+10,"Baseline retention, late / early",8,Area 3,0.628540925711682
+11,"Trial start, 0–200 ms",8,Area 1,-0.06283144686383638
+11,"Trial start, 0–200 ms",8,Area 2,-0.05361364468686999
+11,"Trial start, 0–200 ms",8,Area 3,-0.06303900366812212
+11,"Stimulus, 0–200 ms",8,Area 1,-0.04764928768233483
+11,"Stimulus, 0–200 ms",8,Area 2,-0.05290745974120494
+11,"Stimulus, 0–200 ms",8,Area 3,-0.05927106628078178
+11,"Outcome, 0–200 ms",8,Area 1,0.056294924875712644
+11,"Outcome, 0–200 ms",8,Area 2,0.10572086031308163
+11,"Outcome, 0–200 ms",8,Area 3,0.16548060620868735
+11,Three early windows combined,8,Area 1,-0.023921232138263845
+11,Three early windows combined,8,Area 2,0.009236923265092335
+11,Three early windows combined,8,Area 3,0.1017062196808227
+11,Bridge · legacy recipe · cap 12,8,Area 1,0.20460610596499385
+11,Bridge · legacy recipe · cap 12,8,Area 2,0.32461476710711595
+11,Bridge · legacy recipe · cap 12,8,Area 3,0.30856888889641715
+11,Bridge · revised recipe · cap 12,8,Area 1,0.17846493134503394
+11,Bridge · revised recipe · cap 12,8,Area 2,0.32200798022924215
+11,Bridge · revised recipe · cap 12,8,Area 3,0.2788462442629998
+11,Bridge · legacy recipe · full match,8,Area 1,0.29573835687576017
+11,Bridge · legacy recipe · full match,8,Area 2,0.48117493272632383
+11,Bridge · legacy recipe · full match,8,Area 3,0.43711945451804995
+11,Bridge · revised recipe · full match,8,Area 1,0.31552012634122195
+11,Bridge · revised recipe · full match,8,Area 2,0.4802159935786202
+11,Bridge · revised recipe · full match,8,Area 3,0.38912456434426396
+14,training Q · whole record,8,Area 1,0.16528650373114537
+14,training Q · whole record,8,Area 2,0.12785073343633033
+14,training Q · whole record,8,Area 3,0.19419146411906585
+14,held-out Q · whole record,8,Area 1,0.15783541891883082
+14,held-out Q · whole record,8,Area 2,0.11557833916487088
+14,held-out Q · whole record,8,Area 3,0.19419146411906588
+14,training Q · locally detrended,8,Area 1,0.22553444387296498
+14,training Q · locally detrended,8,Area 2,0.1841724695442776
+14,training Q · locally detrended,8,Area 3,0.13652469980948392
+14,held-out Q · locally detrended,8,Area 1,0.2067501150365412
+14,held-out Q · locally detrended,8,Area 2,0.1654032308905852
+14,held-out Q · locally detrended,8,Area 3,0.13458093708417032
+3,Ripple plus slow deflection,9,Area 1,0.3408258877241175
+3,Ripple plus slow deflection,9,Area 2,0.4818572895409937
+3,Ripple plus slow deflection,9,Area 3,0.658146541812089
+3,"Ripple plus deflection, excess over shifts",9,Area 1,0.15866032704398572
+3,"Ripple plus deflection, excess over shifts",9,Area 2,0.2688411097134203
+3,"Ripple plus deflection, excess over shifts",9,Area 3,0.3643311213602635
+3,Multisite candidate excess,9,Area 1,1.3618344737942107
+3,Multisite candidate excess,9,Area 2,1.9347745436752704
+3,Multisite candidate excess,9,Area 3,2.7883083400878235
+4,100 ms absolute r above 1 s jitter null,9,Area 1,0.013580850482024207
+4,100 ms absolute r above 1 s jitter null,9,Area 2,0.09547379959593304
+4,100 ms absolute r above 1 s jitter null,9,Area 3,0.09898308570538117
+4,100 ms signed r after local centering,9,Area 1,0.010016835679752796
+4,100 ms signed r after local centering,9,Area 2,0.09618625714361356
+4,100 ms signed r after local centering,9,Area 3,0.09831201647326936
+4,Mean absolute r under jitter,9,Area 1,0.0037976850892669674
+4,Mean absolute r under jitter,9,Area 2,0.004338148776422679
+4,Mean absolute r under jitter,9,Area 3,0.0039030397520479
+5,4–30 Hz wPLI² · midpoint,9,1 ↔ 2,0.17452152501577026
+5,4–30 Hz wPLI² · midpoint,9,1 ↔ 3,0.09100380845511549
+5,4–30 Hz wPLI² · midpoint,9,2 ↔ 3,0.043568053122030014
+6,4–30 Hz phase slope · midpoint · all,9,1 → 2,0.025618459518184117
+6,4–30 Hz phase slope · midpoint · all,9,3 → 2,-0.1425544736770241
+6,4–30 Hz phase slope · midpoint · all,9,3 → 1,-0.13064622182632218
+6,4–30 Hz phase slope · midpoint · first half,9,1 → 2,0.021167387825317678
+6,4–30 Hz phase slope · midpoint · first half,9,3 → 2,-0.14091654811933552
+6,4–30 Hz phase slope · midpoint · first half,9,3 → 1,-0.13254565194494272
+6,4–30 Hz phase slope · midpoint · second half,9,1 → 2,0.03546427587910904
+6,4–30 Hz phase slope · midpoint · second half,9,3 → 2,-0.14234979062459577
+6,4–30 Hz phase slope · midpoint · second half,9,3 → 1,-0.1369586424014838
+5,4–30 Hz wPLI² · depth difference,9,1 ↔ 2,0.004825561386811658
+5,4–30 Hz wPLI² · depth difference,9,1 ↔ 3,0.2335960984874325
+5,4–30 Hz wPLI² · depth difference,9,2 ↔ 3,0.14229412876546577
+6,4–30 Hz phase slope · depth difference · all,9,1 → 2,0.011460438315715273
+6,4–30 Hz phase slope · depth difference · all,9,3 → 2,-0.01353722161158959
+6,4–30 Hz phase slope · depth difference · all,9,3 → 1,-0.2985337699073449
+6,4–30 Hz phase slope · depth difference · first half,9,1 → 2,0.011486906903029896
+6,4–30 Hz phase slope · depth difference · first half,9,3 → 2,-0.018090636892620877
+6,4–30 Hz phase slope · depth difference · first half,9,3 → 1,-0.2901023593995151
+6,4–30 Hz phase slope · depth difference · second half,9,1 → 2,0.011481705087917142
+6,4–30 Hz phase slope · depth difference · second half,9,3 → 2,-0.0089755888065336
+6,4–30 Hz phase slope · depth difference · second half,9,3 → 1,-0.30671360227849753
+7,Width ≤0.35 ms and rate ≥10 Hz (%),9,Area 1,1.9230769230769231
+7,Width ≤0.35 ms and rate ≥10 Hz (%),9,Area 2,15.625
+7,Width ≤0.35 ms and rate ≥10 Hz (%),9,Area 3,4.166666666666666
+7,Median trough half-height width (ms),9,Area 1,0.2
+7,Median trough half-height width (ms),9,Area 2,0.16666666666666666
+7,Median trough half-height width (ms),9,Area 3,0.16666666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),9,Area 1,3.8461538461538463
+7,Width ≤0.35 ms and rate ≥5 Hz (%),9,Area 2,31.25
+7,Width ≤0.35 ms and rate ≥5 Hz (%),9,Area 3,16.666666666666664
+7,Width ≤0.35 ms and rate ≥15 Hz (%),9,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),9,Area 2,6.25
+7,Width ≤0.35 ms and rate ≥15 Hz (%),9,Area 3,4.166666666666666
+7,Width ≤0.35 ms and rate ≥20 Hz (%),9,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),9,Area 2,3.125
+7,Width ≤0.35 ms and rate ≥20 Hz (%),9,Area 3,4.166666666666666
+9,Replicating short-latency peaks (% eligible pairs),9,Area 1,0.15521924718665114
+9,Replicating short-latency peaks (% eligible pairs),9,Area 2,1.1140235910878113
+9,Replicating short-latency peaks (% eligible pairs),9,Area 3,4.994903160040774
+9,Replicating short-latency troughs (% eligible pairs),9,Area 1,0.05820721769499418
+9,Replicating short-latency troughs (% eligible pairs),9,Area 2,0.3931847968545216
+9,Replicating short-latency troughs (% eligible pairs),9,Area 3,0.254841997961264
+10,Early baseline r (100–250 ms),9,Area 1,0.12244465144151795
+10,Early baseline r (100–250 ms),9,Area 2,0.20830644389931166
+10,Early baseline r (100–250 ms),9,Area 3,0.11178753025271948
+10,Late baseline r (300–450 ms),9,Area 1,0.08312229074569692
+10,Late baseline r (300–450 ms),9,Area 2,0.15664310466800127
+10,Late baseline r (300–450 ms),9,Area 3,0.08309432688240886
+10,"Baseline retention, late / early",9,Area 1,0.6788560363161131
+10,"Baseline retention, late / early",9,Area 2,0.7519839604372358
+10,"Baseline retention, late / early",9,Area 3,0.7433237561878008
+11,"Trial start, 0–200 ms",9,Area 1,-0.08816475396049415
+11,"Trial start, 0–200 ms",9,Area 2,-0.076379989007172
+11,"Trial start, 0–200 ms",9,Area 3,-0.0784345197572914
+11,"Stimulus, 0–200 ms",9,Area 1,-0.07387724892707037
+11,"Stimulus, 0–200 ms",9,Area 2,-0.10537263693409865
+11,"Stimulus, 0–200 ms",9,Area 3,-0.06305743348542159
+11,"Outcome, 0–200 ms",9,Area 1,0.4608837791407511
+11,"Outcome, 0–200 ms",9,Area 2,0.20095694289897761
+11,"Outcome, 0–200 ms",9,Area 3,0.08582501581529133
+11,Three early windows combined,9,Area 1,0.4210789618160126
+11,Three early windows combined,9,Area 2,0.14223038527605616
+11,Three early windows combined,9,Area 3,0.016517238895106937
+11,Bridge · legacy recipe · cap 12,9,Area 1,0.15451034296682134
+11,Bridge · legacy recipe · cap 12,9,Area 2,-0.04839772253002691
+11,Bridge · legacy recipe · cap 12,9,Area 3,0.12095707608981392
+11,Bridge · revised recipe · cap 12,9,Area 1,0.1465644449675596
+11,Bridge · revised recipe · cap 12,9,Area 2,0.043091731558133006
+11,Bridge · revised recipe · cap 12,9,Area 3,0.11377893047738535
+11,Bridge · legacy recipe · full match,9,Area 1,0.40694069236302516
+11,Bridge · legacy recipe · full match,9,Area 2,-0.19872143827727815
+11,Bridge · legacy recipe · full match,9,Area 3,0.18447763859867977
+11,Bridge · revised recipe · full match,9,Area 1,0.3797217436082083
+11,Bridge · revised recipe · full match,9,Area 2,0.04874489017496813
+11,Bridge · revised recipe · full match,9,Area 3,0.19372685291593567
+14,training Q · whole record,9,Area 1,0.2137272714882246
+14,training Q · whole record,9,Area 2,0.10026628373645696
+14,training Q · whole record,9,Area 3,0.176762278457146
+14,held-out Q · whole record,9,Area 1,0.20818053193404992
+14,held-out Q · whole record,9,Area 2,0.09861814220793062
+14,held-out Q · whole record,9,Area 3,0.17488180758208471
+14,training Q · locally detrended,9,Area 1,0.2700106479766991
+14,training Q · locally detrended,9,Area 2,0.1128459815081575
+14,training Q · locally detrended,9,Area 3,0.15047310809134734
+14,held-out Q · locally detrended,9,Area 1,0.2630450034037934
+14,held-out Q · locally detrended,9,Area 2,0.11204975507320097
+14,held-out Q · locally detrended,9,Area 3,0.1489353182879814
+3,Ripple plus slow deflection,10,Area 1,0.28237874284199305
+3,Ripple plus slow deflection,10,Area 2,0.20001827617974505
+3,Ripple plus slow deflection,10,Area 3,0.3882707714077404
+3,"Ripple plus deflection, excess over shifts",10,Area 1,0.1073627511847161
+3,"Ripple plus deflection, excess over shifts",10,Area 2,0.11177491904162223
+3,"Ripple plus deflection, excess over shifts",10,Area 3,0.1838403273710892
+3,Multisite candidate excess,10,Area 1,2.7502512974714945
+3,Multisite candidate excess,10,Area 2,1.407481546353059
+3,Multisite candidate excess,10,Area 3,1.0133278844694438
+4,100 ms absolute r above 1 s jitter null,10,Area 1,0.019109617466215322
+4,100 ms absolute r above 1 s jitter null,10,Area 2,0.10334292097093978
+4,100 ms absolute r above 1 s jitter null,10,Area 3,0.0550899139067736
+4,100 ms signed r after local centering,10,Area 1,0.014971379005332505
+4,100 ms signed r after local centering,10,Area 2,0.10818528503749776
+4,100 ms signed r after local centering,10,Area 3,0.04435212388949707
+4,Mean absolute r under jitter,10,Area 1,0.0038445561767670423
+4,Mean absolute r under jitter,10,Area 2,0.0048423640665579805
+4,Mean absolute r under jitter,10,Area 3,0.0037215519693537466
+5,4–30 Hz wPLI² · midpoint,10,1 ↔ 2,0.17548966448415268
+5,4–30 Hz wPLI² · midpoint,10,1 ↔ 3,0.15601919158514746
+5,4–30 Hz wPLI² · midpoint,10,2 ↔ 3,0.15914464402294
+6,4–30 Hz phase slope · midpoint · all,10,1 → 2,0.09790299127564413
+6,4–30 Hz phase slope · midpoint · all,10,3 → 2,0.06216053294208048
+6,4–30 Hz phase slope · midpoint · all,10,3 → 1,-0.06450930211117456
+6,4–30 Hz phase slope · midpoint · first half,10,1 → 2,0.12843830643031062
+6,4–30 Hz phase slope · midpoint · first half,10,3 → 2,0.06501207576344875
+6,4–30 Hz phase slope · midpoint · first half,10,3 → 1,-0.07002554288690584
+6,4–30 Hz phase slope · midpoint · second half,10,1 → 2,0.07716400103542358
+6,4–30 Hz phase slope · midpoint · second half,10,3 → 2,0.051365126637784746
+6,4–30 Hz phase slope · midpoint · second half,10,3 → 1,-0.0671175152757732
+5,4–30 Hz wPLI² · depth difference,10,1 ↔ 2,0.044813883201169934
+5,4–30 Hz wPLI² · depth difference,10,1 ↔ 3,0.16382606056404309
+5,4–30 Hz wPLI² · depth difference,10,2 ↔ 3,0.12404916654373027
+6,4–30 Hz phase slope · depth difference · all,10,1 → 2,-0.009283449593038718
+6,4–30 Hz phase slope · depth difference · all,10,3 → 2,-0.06069993187041734
+6,4–30 Hz phase slope · depth difference · all,10,3 → 1,-0.224936764123203
+6,4–30 Hz phase slope · depth difference · first half,10,1 → 2,-0.048626376001453066
+6,4–30 Hz phase slope · depth difference · first half,10,3 → 2,-0.06799521433146478
+6,4–30 Hz phase slope · depth difference · first half,10,3 → 1,-0.175317388988244
+6,4–30 Hz phase slope · depth difference · second half,10,1 → 2,0.005780864451564776
+6,4–30 Hz phase slope · depth difference · second half,10,3 → 2,-0.05839459278013956
+6,4–30 Hz phase slope · depth difference · second half,10,3 → 1,-0.25922225240573327
+7,Width ≤0.35 ms and rate ≥10 Hz (%),10,Area 1,4.3478260869565215
+7,Width ≤0.35 ms and rate ≥10 Hz (%),10,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),10,Area 3,0.0
+7,Median trough half-height width (ms),10,Area 1,0.2
+7,Median trough half-height width (ms),10,Area 2,0.2
+7,Median trough half-height width (ms),10,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),10,Area 1,4.3478260869565215
+7,Width ≤0.35 ms and rate ≥5 Hz (%),10,Area 2,20.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),10,Area 3,23.076923076923077
+7,Width ≤0.35 ms and rate ≥15 Hz (%),10,Area 1,4.3478260869565215
+7,Width ≤0.35 ms and rate ≥15 Hz (%),10,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),10,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),10,Area 1,4.3478260869565215
+7,Width ≤0.35 ms and rate ≥20 Hz (%),10,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),10,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),10,Area 1,0.0
+9,Replicating short-latency peaks (% eligible pairs),10,Area 2,0.0
+9,Replicating short-latency peaks (% eligible pairs),10,Area 3,1.3513513513513513
+9,Replicating short-latency troughs (% eligible pairs),10,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),10,Area 2,0.0
+9,Replicating short-latency troughs (% eligible pairs),10,Area 3,0.6756756756756757
+10,Early baseline r (100–250 ms),10,Area 1,0.19782502482968078
+10,Early baseline r (100–250 ms),10,Area 2,0.16601793694742054
+10,Early baseline r (100–250 ms),10,Area 3,0.05786626628966189
+10,Late baseline r (300–450 ms),10,Area 1,0.15531640452489193
+10,Late baseline r (300–450 ms),10,Area 2,0.1398311234113255
+10,Late baseline r (300–450 ms),10,Area 3,0.04761231835605815
+10,"Baseline retention, late / early",10,Area 1,0.7851201063091637
+10,"Baseline retention, late / early",10,Area 2,0.8422651550935207
+10,"Baseline retention, late / early",10,Area 3,0.822799212890712
+11,"Trial start, 0–200 ms",10,Area 1,-0.014070802159981088
+11,"Trial start, 0–200 ms",10,Area 2,-0.0023455468332430184
+11,"Trial start, 0–200 ms",10,Area 3,-0.00910364124708553
+11,"Stimulus, 0–200 ms",10,Area 1,0.013561724014006545
+11,"Stimulus, 0–200 ms",10,Area 2,0.015679849823337352
+11,"Stimulus, 0–200 ms",10,Area 3,0.004373478745794904
+11,"Outcome, 0–200 ms",10,Area 1,-0.001190094386424655
+11,"Outcome, 0–200 ms",10,Area 2,-0.021372836084884925
+11,"Outcome, 0–200 ms",10,Area 3,-0.0037464852185268038
+11,Three early windows combined,10,Area 1,0.0019049239969098019
+11,Three early windows combined,10,Area 2,-0.003792292766599553
+11,Three early windows combined,10,Area 3,-0.011570472726569907
+11,Bridge · legacy recipe · cap 12,10,Area 1,-0.000910393426063953
+11,Bridge · legacy recipe · cap 12,10,Area 2,0.091224694881376
+11,Bridge · legacy recipe · cap 12,10,Area 3,0.11546187982377448
+11,Bridge · revised recipe · cap 12,10,Area 1,0.008522671515465654
+11,Bridge · revised recipe · cap 12,10,Area 2,0.09058203938740682
+11,Bridge · revised recipe · cap 12,10,Area 3,0.11254538837893861
+11,Bridge · legacy recipe · full match,10,Area 1,-0.000910393426063953
+11,Bridge · legacy recipe · full match,10,Area 2,0.091224694881376
+11,Bridge · legacy recipe · full match,10,Area 3,0.11546187982377448
+11,Bridge · revised recipe · full match,10,Area 1,0.008522671515465654
+11,Bridge · revised recipe · full match,10,Area 2,0.09058203938740682
+11,Bridge · revised recipe · full match,10,Area 3,0.11254538837893861
+14,training Q · whole record,10,Area 1,0.10549188412432244
+14,training Q · whole record,10,Area 2,2.220446049250313e-16
+14,training Q · whole record,10,Area 3,0.10350563158538456
+14,held-out Q · whole record,10,Area 1,0.08791825186022167
+14,held-out Q · whole record,10,Area 2,2.220446049250313e-16
+14,held-out Q · whole record,10,Area 3,0.10287677874969604
+14,training Q · locally detrended,10,Area 1,0.07253488933173861
+14,training Q · locally detrended,10,Area 2,1.1102230246251565e-16
+14,training Q · locally detrended,10,Area 3,0.10415890585330188
+14,held-out Q · locally detrended,10,Area 1,0.06931998501671428
+14,held-out Q · locally detrended,10,Area 2,1.1102230246251565e-16
+14,held-out Q · locally detrended,10,Area 3,0.1035035556599856
+3,Ripple plus slow deflection,11,Area 1,0.07330500502139284
+3,Ripple plus slow deflection,11,Area 2,0.09163125627674104
+3,Ripple plus slow deflection,11,Area 3,0.27489376883022315
+3,"Ripple plus deflection, excess over shifts",11,Area 1,0.04123406532453347
+3,"Ripple plus deflection, excess over shifts",11,Area 2,0.07330500502139284
+3,"Ripple plus deflection, excess over shifts",11,Area 3,0.16951782411197094
+3,Multisite candidate excess,11,Area 1,0.49480878389440164
+3,Multisite candidate excess,11,Area 2,0.49480878389440164
+3,Multisite candidate excess,11,Area 3,0.7261777059931728
+4,100 ms absolute r above 1 s jitter null,11,Area 1,0.012127987241232967
+4,100 ms absolute r above 1 s jitter null,11,Area 2,0.019389861714695752
+4,100 ms absolute r above 1 s jitter null,11,Area 3,0.05732544192220384
+4,100 ms signed r after local centering,11,Area 1,0.013360298881504864
+4,100 ms signed r after local centering,11,Area 2,0.012841706450816861
+4,100 ms signed r after local centering,11,Area 3,0.04852830822602858
+4,Mean absolute r under jitter,11,Area 1,0.0049900174774065754
+4,Mean absolute r under jitter,11,Area 2,0.0047108500865463
+4,Mean absolute r under jitter,11,Area 3,0.004719452326654693
+5,4–30 Hz wPLI² · midpoint,11,1 ↔ 2,0.037846401709894055
+5,4–30 Hz wPLI² · midpoint,11,1 ↔ 3,0.05126031708451467
+5,4–30 Hz wPLI² · midpoint,11,2 ↔ 3,0.045702920094777603
+6,4–30 Hz phase slope · midpoint · all,11,1 → 2,-0.023670609243940585
+6,4–30 Hz phase slope · midpoint · all,11,3 → 2,-0.1628671563551183
+6,4–30 Hz phase slope · midpoint · all,11,3 → 1,-0.11710494142108702
+6,4–30 Hz phase slope · midpoint · first half,11,1 → 2,-0.03321413374238321
+6,4–30 Hz phase slope · midpoint · first half,11,3 → 2,-0.18350233767456434
+6,4–30 Hz phase slope · midpoint · first half,11,3 → 1,-0.12551344851392077
+6,4–30 Hz phase slope · midpoint · second half,11,1 → 2,-0.013287477008382856
+6,4–30 Hz phase slope · midpoint · second half,11,3 → 2,-0.1404738342921269
+6,4–30 Hz phase slope · midpoint · second half,11,3 → 1,-0.10793780926384763
+5,4–30 Hz wPLI² · depth difference,11,1 ↔ 2,0.028680705573470355
+5,4–30 Hz wPLI² · depth difference,11,1 ↔ 3,0.13926380078630723
+5,4–30 Hz wPLI² · depth difference,11,2 ↔ 3,0.016715811286097563
+6,4–30 Hz phase slope · depth difference · all,11,1 → 2,0.02271470699727109
+6,4–30 Hz phase slope · depth difference · all,11,3 → 2,-0.03603640340723058
+6,4–30 Hz phase slope · depth difference · all,11,3 → 1,-0.2012044472804331
+6,4–30 Hz phase slope · depth difference · first half,11,1 → 2,0.029932025287233245
+6,4–30 Hz phase slope · depth difference · first half,11,3 → 2,-0.036139388712978296
+6,4–30 Hz phase slope · depth difference · first half,11,3 → 1,-0.22439039242119
+6,4–30 Hz phase slope · depth difference · second half,11,1 → 2,0.021973418543287406
+6,4–30 Hz phase slope · depth difference · second half,11,3 → 2,-0.031397365844452234
+6,4–30 Hz phase slope · depth difference · second half,11,3 → 1,-0.17785409003177416
+7,Width ≤0.35 ms and rate ≥10 Hz (%),11,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),11,Area 2,5.263157894736842
+7,Width ≤0.35 ms and rate ≥10 Hz (%),11,Area 3,10.526315789473683
+7,Median trough half-height width (ms),11,Area 1,0.25
+7,Median trough half-height width (ms),11,Area 2,0.2
+7,Median trough half-height width (ms),11,Area 3,0.16666666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),11,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),11,Area 2,10.526315789473683
+7,Width ≤0.35 ms and rate ≥5 Hz (%),11,Area 3,15.789473684210526
+7,Width ≤0.35 ms and rate ≥15 Hz (%),11,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),11,Area 2,5.263157894736842
+7,Width ≤0.35 ms and rate ≥15 Hz (%),11,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),11,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),11,Area 2,2.631578947368421
+7,Width ≤0.35 ms and rate ≥20 Hz (%),11,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),11,Area 1,0.0
+9,Replicating short-latency peaks (% eligible pairs),11,Area 2,0.41821561338289964
+9,Replicating short-latency peaks (% eligible pairs),11,Area 3,3.5580524344569286
+9,Replicating short-latency troughs (% eligible pairs),11,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),11,Area 2,0.5111524163568774
+9,Replicating short-latency troughs (% eligible pairs),11,Area 3,0.0
+10,Early baseline r (100–250 ms),11,Area 1,0.15902600511355064
+10,Early baseline r (100–250 ms),11,Area 2,0.17923119842928117
+10,Early baseline r (100–250 ms),11,Area 3,0.11112840685311454
+10,Late baseline r (300–450 ms),11,Area 1,0.10715145265100137
+10,Late baseline r (300–450 ms),11,Area 2,0.15163963173934106
+10,Late baseline r (300–450 ms),11,Area 3,0.10505001059903091
+10,"Baseline retention, late / early",11,Area 1,0.673798304714321
+10,"Baseline retention, late / early",11,Area 2,0.8460560051389331
+10,"Baseline retention, late / early",11,Area 3,0.9453029479481531
+11,"Trial start, 0–200 ms",11,Area 1,-0.05220217135452936
+11,"Trial start, 0–200 ms",11,Area 2,-0.036050035209436365
+11,"Trial start, 0–200 ms",11,Area 3,-0.018984556599573505
+11,"Stimulus, 0–200 ms",11,Area 1,-0.048719708697122215
+11,"Stimulus, 0–200 ms",11,Area 2,0.0013066709025603006
+11,"Stimulus, 0–200 ms",11,Area 3,-0.012168536222294517
+11,"Outcome, 0–200 ms",11,Area 1,-0.01919399163256218
+11,"Outcome, 0–200 ms",11,Area 2,0.04679129501203431
+11,"Outcome, 0–200 ms",11,Area 3,-0.0178397194856566
+11,Three early windows combined,11,Area 1,-0.13361385434604447
+11,Three early windows combined,11,Area 2,0.01893299325662779
+11,Three early windows combined,11,Area 3,-0.05542897270007364
+11,Bridge · legacy recipe · cap 12,11,Area 1,0.07018698646246228
+11,Bridge · legacy recipe · cap 12,11,Area 2,0.2694140811045395
+11,Bridge · legacy recipe · cap 12,11,Area 3,0.16300331462460582
+11,Bridge · revised recipe · cap 12,11,Area 1,0.05692060743993957
+11,Bridge · revised recipe · cap 12,11,Area 2,0.24211370083129533
+11,Bridge · revised recipe · cap 12,11,Area 3,0.16022773365767587
+11,Bridge · legacy recipe · full match,11,Area 1,0.0390203232341774
+11,Bridge · legacy recipe · full match,11,Area 2,0.28769270620056697
+11,Bridge · legacy recipe · full match,11,Area 3,0.19959250857084154
+11,Bridge · revised recipe · full match,11,Area 1,0.03948901852562425
+11,Bridge · revised recipe · full match,11,Area 2,0.28442609997568347
+11,Bridge · revised recipe · full match,11,Area 3,0.20028116429422022
+14,training Q · whole record,11,Area 1,0.0525887309831451
+14,training Q · whole record,11,Area 2,0.24810087922500088
+14,training Q · whole record,11,Area 3,0.308486192507281
+14,held-out Q · whole record,11,Area 1,0.027009561199199023
+14,held-out Q · whole record,11,Area 2,0.23399385100011916
+14,held-out Q · whole record,11,Area 3,0.30648067513280924
+14,training Q · locally detrended,11,Area 1,0.10426399287607006
+14,training Q · locally detrended,11,Area 2,0.2752636842360436
+14,training Q · locally detrended,11,Area 3,0.3382891865603574
+14,held-out Q · locally detrended,11,Area 1,0.06855357357584325
+14,held-out Q · locally detrended,11,Area 2,0.26117254626364966
+14,held-out Q · locally detrended,11,Area 3,0.3362422255007238
+3,Ripple plus slow deflection,12,Area 1,0.7239370395637726
+3,Ripple plus slow deflection,12,Area 2,0.35583346012456624
+3,Ripple plus slow deflection,12,Area 3,0.5889657271027303
+3,"Ripple plus deflection, excess over shifts",12,Area 1,0.5306826603581893
+3,"Ripple plus deflection, excess over shifts",12,Area 2,0.22392967749218393
+3,"Ripple plus deflection, excess over shifts",12,Area 3,0.30521921795167534
+3,Multisite candidate excess,12,Area 1,3.1319479550619147
+3,Multisite candidate excess,12,Area 2,1.7024790549063298
+3,Multisite candidate excess,12,Area 3,1.5015558511290963
+4,100 ms absolute r above 1 s jitter null,12,Area 1,0.008665217542884775
+4,100 ms absolute r above 1 s jitter null,12,Area 2,0.04510149948845643
+4,100 ms absolute r above 1 s jitter null,12,Area 3,0.08957409852744057
+4,100 ms signed r after local centering,12,Area 1,0.005818784695274493
+4,100 ms signed r after local centering,12,Area 2,0.038571143462026024
+4,100 ms signed r after local centering,12,Area 3,0.0818169587045214
+4,Mean absolute r under jitter,12,Area 1,0.003835471757624248
+4,Mean absolute r under jitter,12,Area 2,0.003719436655010235
+4,Mean absolute r under jitter,12,Area 3,0.003680975703921526
+5,4–30 Hz wPLI² · midpoint,12,1 ↔ 2,0.1792032826988058
+5,4–30 Hz wPLI² · midpoint,12,1 ↔ 3,0.21129227620341778
+5,4–30 Hz wPLI² · midpoint,12,2 ↔ 3,0.17804872542418987
+6,4–30 Hz phase slope · midpoint · all,12,1 → 2,0.13933715308953604
+6,4–30 Hz phase slope · midpoint · all,12,3 → 2,-0.18117986042126685
+6,4–30 Hz phase slope · midpoint · all,12,3 → 1,-0.11264489994681821
+6,4–30 Hz phase slope · midpoint · first half,12,1 → 2,0.13173312020802538
+6,4–30 Hz phase slope · midpoint · first half,12,3 → 2,-0.17437047511780823
+6,4–30 Hz phase slope · midpoint · first half,12,3 → 1,-0.07365385717383734
+6,4–30 Hz phase slope · midpoint · second half,12,1 → 2,0.14502728529117934
+6,4–30 Hz phase slope · midpoint · second half,12,3 → 2,-0.1668670634393854
+6,4–30 Hz phase slope · midpoint · second half,12,3 → 1,-0.12449905131997877
+5,4–30 Hz wPLI² · depth difference,12,1 ↔ 2,0.006553498425580288
+5,4–30 Hz wPLI² · depth difference,12,1 ↔ 3,0.1247019906638822
+5,4–30 Hz wPLI² · depth difference,12,2 ↔ 3,0.018199834050292078
+6,4–30 Hz phase slope · depth difference · all,12,1 → 2,0.011991593643894882
+6,4–30 Hz phase slope · depth difference · all,12,3 → 2,-0.011116655456751553
+6,4–30 Hz phase slope · depth difference · all,12,3 → 1,-0.29715874273782583
+6,4–30 Hz phase slope · depth difference · first half,12,1 → 2,0.026621961589964473
+6,4–30 Hz phase slope · depth difference · first half,12,3 → 2,-0.0322095311799927
+6,4–30 Hz phase slope · depth difference · first half,12,3 → 1,-0.290776161156889
+6,4–30 Hz phase slope · depth difference · second half,12,1 → 2,0.008346632729271102
+6,4–30 Hz phase slope · depth difference · second half,12,3 → 2,-0.009787013060367666
+6,4–30 Hz phase slope · depth difference · second half,12,3 → 1,-0.2930297211161848
+7,Width ≤0.35 ms and rate ≥10 Hz (%),12,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),12,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),12,Area 3,27.27272727272727
+7,Median trough half-height width (ms),12,Area 1,0.23333333333333334
+7,Median trough half-height width (ms),12,Area 2,0.2
+7,Median trough half-height width (ms),12,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),12,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),12,Area 2,8.333333333333332
+7,Width ≤0.35 ms and rate ≥5 Hz (%),12,Area 3,27.27272727272727
+7,Width ≤0.35 ms and rate ≥15 Hz (%),12,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),12,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),12,Area 3,18.181818181818183
+7,Width ≤0.35 ms and rate ≥20 Hz (%),12,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),12,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),12,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),12,Area 1,0.9259259259259259
+9,Replicating short-latency peaks (% eligible pairs),12,Area 2,0.0
+9,Replicating short-latency peaks (% eligible pairs),12,Area 3,8.910891089108912
+9,Replicating short-latency troughs (% eligible pairs),12,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),12,Area 2,0.0
+9,Replicating short-latency troughs (% eligible pairs),12,Area 3,0.9900990099009901
+10,Early baseline r (100–250 ms),12,Area 1,0.14025779088253323
+10,Early baseline r (100–250 ms),12,Area 2,0.2695433158694174
+10,Early baseline r (100–250 ms),12,Area 3,0.09856360913890397
+10,Late baseline r (300–450 ms),12,Area 1,0.08097572888384115
+10,Late baseline r (300–450 ms),12,Area 2,0.23726146707685697
+10,Late baseline r (300–450 ms),12,Area 3,0.07796300548012662
+10,"Baseline retention, late / early",12,Area 1,0.5773349799274881
+10,"Baseline retention, late / early",12,Area 2,0.8802350238645886
+10,"Baseline retention, late / early",12,Area 3,0.7909917885642227
+11,"Trial start, 0–200 ms",12,Area 1,-0.05488962427805501
+11,"Trial start, 0–200 ms",12,Area 2,-0.0540877734731347
+11,"Trial start, 0–200 ms",12,Area 3,-0.05295420242543627
+11,"Stimulus, 0–200 ms",12,Area 1,-0.018750678721148648
+11,"Stimulus, 0–200 ms",12,Area 2,-0.041421485995003636
+11,"Stimulus, 0–200 ms",12,Area 3,-0.0405470817334911
+11,"Outcome, 0–200 ms",12,Area 1,0.10448132343880571
+11,"Outcome, 0–200 ms",12,Area 2,-0.02599281750637831
+11,"Outcome, 0–200 ms",12,Area 3,0.01681224258259038
+11,Three early windows combined,12,Area 1,0.012145351549094983
+11,Three early windows combined,12,Area 2,-0.09993383421927332
+11,Three early windows combined,12,Area 3,-0.0864022670742265
+11,Bridge · legacy recipe · cap 12,12,Area 1,0.09038664889828488
+11,Bridge · legacy recipe · cap 12,12,Area 2,0.07882596224940146
+11,Bridge · legacy recipe · cap 12,12,Area 3,0.1472424423994377
+11,Bridge · revised recipe · cap 12,12,Area 1,0.09860942624969697
+11,Bridge · revised recipe · cap 12,12,Area 2,0.11019075773931217
+11,Bridge · revised recipe · cap 12,12,Area 3,0.13519334886791434
+11,Bridge · legacy recipe · full match,12,Area 1,0.09038664889828488
+11,Bridge · legacy recipe · full match,12,Area 2,0.07882596224940146
+11,Bridge · legacy recipe · full match,12,Area 3,0.1472424423994377
+11,Bridge · revised recipe · full match,12,Area 1,0.09860942624969697
+11,Bridge · revised recipe · full match,12,Area 2,0.11019075773931217
+11,Bridge · revised recipe · full match,12,Area 3,0.13519334886791434
+14,training Q · whole record,12,Area 1,0.16575596167409368
+14,training Q · whole record,12,Area 2,0.24159015591574906
+14,training Q · whole record,12,Area 3,0.16826293954572769
+14,held-out Q · whole record,12,Area 1,0.1254596353795134
+14,held-out Q · whole record,12,Area 2,0.24159015591574898
+14,held-out Q · whole record,12,Area 3,0.16826293954572769
+14,training Q · locally detrended,12,Area 1,0.27008682668704026
+14,training Q · locally detrended,12,Area 2,0.042990349582204795
+14,training Q · locally detrended,12,Area 3,0.1480855689363966
+14,held-out Q · locally detrended,12,Area 1,0.22051488014629603
+14,held-out Q · locally detrended,12,Area 2,0.038775963237491266
+14,held-out Q · locally detrended,12,Area 3,0.1480855689363966
+3,Ripple plus slow deflection,13,Area 1,0.17645648901582864
+3,Ripple plus slow deflection,13,Area 2,0.23527531868777155
+3,Ripple plus slow deflection,13,Area 3,0.264684733523743
+3,"Ripple plus deflection, excess over shifts",13,Area 1,0.1323423667618715
+3,"Ripple plus deflection, excess over shifts",13,Area 2,0.1580756047433465
+3,"Ripple plus deflection, excess over shifts",13,Area 3,0.15256133946160186
+3,Multisite candidate excess,13,Area 1,0.2058659038518001
+3,Multisite candidate excess,13,Area 2,0.7793494931532432
+3,Multisite candidate excess,13,Area 3,1.0054343697047736
+4,100 ms absolute r above 1 s jitter null,13,Area 1,0.018454806561985965
+4,100 ms absolute r above 1 s jitter null,13,Area 2,0.07656605486783656
+4,100 ms absolute r above 1 s jitter null,13,Area 3,0.1418396163455542
+4,100 ms signed r after local centering,13,Area 1,0.016412077571519565
+4,100 ms signed r after local centering,13,Area 2,0.07980419208408011
+4,100 ms signed r after local centering,13,Area 3,0.13717456995897975
+4,Mean absolute r under jitter,13,Area 1,0.004377508479048983
+4,Mean absolute r under jitter,13,Area 2,0.0044328876658353885
+4,Mean absolute r under jitter,13,Area 3,0.004280041649241483
+5,4–30 Hz wPLI² · midpoint,13,1 ↔ 2,0.08728938369558
+5,4–30 Hz wPLI² · midpoint,13,1 ↔ 3,0.08077304833097405
+5,4–30 Hz wPLI² · midpoint,13,2 ↔ 3,0.031076409976608894
+6,4–30 Hz phase slope · midpoint · all,13,1 → 2,-0.13006808394191158
+6,4–30 Hz phase slope · midpoint · all,13,3 → 2,-0.09602363389264804
+6,4–30 Hz phase slope · midpoint · all,13,3 → 1,-0.004996576996417265
+6,4–30 Hz phase slope · midpoint · first half,13,1 → 2,-0.11712190774212125
+6,4–30 Hz phase slope · midpoint · first half,13,3 → 2,-0.08462028582850327
+6,4–30 Hz phase slope · midpoint · first half,13,3 → 1,-0.015217398494473556
+6,4–30 Hz phase slope · midpoint · second half,13,1 → 2,-0.14045542311638998
+6,4–30 Hz phase slope · midpoint · second half,13,3 → 2,-0.09646696683876552
+6,4–30 Hz phase slope · midpoint · second half,13,3 → 1,0.015226310887794291
+5,4–30 Hz wPLI² · depth difference,13,1 ↔ 2,0.0047554825493212535
+5,4–30 Hz wPLI² · depth difference,13,1 ↔ 3,0.048512057738577904
+5,4–30 Hz wPLI² · depth difference,13,2 ↔ 3,0.009824556028219635
+6,4–30 Hz phase slope · depth difference · all,13,1 → 2,0.019956541536628052
+6,4–30 Hz phase slope · depth difference · all,13,3 → 2,0.002156294932397405
+6,4–30 Hz phase slope · depth difference · all,13,3 → 1,-0.11655944162638984
+6,4–30 Hz phase slope · depth difference · first half,13,1 → 2,0.03255358971945963
+6,4–30 Hz phase slope · depth difference · first half,13,3 → 2,0.017012429271235332
+6,4–30 Hz phase slope · depth difference · first half,13,3 → 1,-0.11932350095951107
+6,4–30 Hz phase slope · depth difference · second half,13,1 → 2,0.012754016891382926
+6,4–30 Hz phase slope · depth difference · second half,13,3 → 2,-0.011805239541512668
+6,4–30 Hz phase slope · depth difference · second half,13,3 → 1,-0.11411662818029113
+7,Width ≤0.35 ms and rate ≥10 Hz (%),13,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),13,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),13,Area 3,18.75
+7,Median trough half-height width (ms),13,Area 1,0.2
+7,Median trough half-height width (ms),13,Area 2,0.23333333333333334
+7,Median trough half-height width (ms),13,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),13,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),13,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),13,Area 3,18.75
+7,Width ≤0.35 ms and rate ≥15 Hz (%),13,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),13,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),13,Area 3,6.25
+7,Width ≤0.35 ms and rate ≥20 Hz (%),13,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),13,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),13,Area 3,6.25
+9,Replicating short-latency peaks (% eligible pairs),13,Area 1,0.03249566724436742
+9,Replicating short-latency peaks (% eligible pairs),13,Area 2,0.12285012285012285
+9,Replicating short-latency peaks (% eligible pairs),13,Area 3,6.521739130434782
+9,Replicating short-latency troughs (% eligible pairs),13,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),13,Area 2,0.2457002457002457
+9,Replicating short-latency troughs (% eligible pairs),13,Area 3,1.6304347826086956
+10,Early baseline r (100–250 ms),13,Area 1,0.0792922250556022
+10,Early baseline r (100–250 ms),13,Area 2,0.1335772613754431
+10,Early baseline r (100–250 ms),13,Area 3,0.0859675085658353
+10,Late baseline r (300–450 ms),13,Area 1,0.05181236124797313
+10,Late baseline r (300–450 ms),13,Area 2,0.11163276050263575
+10,Late baseline r (300–450 ms),13,Area 3,0.06466876364411829
+10,"Baseline retention, late / early",13,Area 1,0.6534355822609427
+10,"Baseline retention, late / early",13,Area 2,0.8357167930615949
+10,"Baseline retention, late / early",13,Area 3,0.7522465722569349
+11,"Trial start, 0–200 ms",13,Area 1,-0.04704355825019339
+11,"Trial start, 0–200 ms",13,Area 2,-0.029668763637035092
+11,"Trial start, 0–200 ms",13,Area 3,-0.0684444540677397
+11,"Stimulus, 0–200 ms",13,Area 1,-0.04516838757311536
+11,"Stimulus, 0–200 ms",13,Area 2,-0.02865269894241882
+11,"Stimulus, 0–200 ms",13,Area 3,-0.01899247432469591
+11,"Outcome, 0–200 ms",13,Area 1,0.11168676938578946
+11,"Outcome, 0–200 ms",13,Area 2,0.04470443680067226
+11,"Outcome, 0–200 ms",13,Area 3,-0.009452648155619787
+11,Three early windows combined,13,Area 1,0.024318120933709872
+11,Three early windows combined,13,Area 2,-0.03680515423939347
+11,Three early windows combined,13,Area 3,-0.07412489075421087
+11,Bridge · legacy recipe · cap 12,13,Area 1,0.10216973332809401
+11,Bridge · legacy recipe · cap 12,13,Area 2,-0.03677792005515932
+11,Bridge · legacy recipe · cap 12,13,Area 3,0.16392539096952094
+11,Bridge · revised recipe · cap 12,13,Area 1,0.11973964620794887
+11,Bridge · revised recipe · cap 12,13,Area 2,0.02237642057880376
+11,Bridge · revised recipe · cap 12,13,Area 3,0.16300767209726041
+11,Bridge · legacy recipe · full match,13,Area 1,0.1297653048369748
+11,Bridge · legacy recipe · full match,13,Area 2,-0.08968284317834484
+11,Bridge · legacy recipe · full match,13,Area 3,0.17090304795834468
+11,Bridge · revised recipe · full match,13,Area 1,0.14547679466738844
+11,Bridge · revised recipe · full match,13,Area 2,0.028077988540997686
+11,Bridge · revised recipe · full match,13,Area 3,0.17182566164470423
+14,training Q · whole record,13,Area 1,0.13816099789156186
+14,training Q · whole record,13,Area 2,0.10102886749348981
+14,training Q · whole record,13,Area 3,0.07498043908825229
+14,held-out Q · whole record,13,Area 1,0.12890396319622266
+14,held-out Q · whole record,13,Area 2,0.09808831944030034
+14,held-out Q · whole record,13,Area 3,0.07339033207906477
+14,training Q · locally detrended,13,Area 1,0.21469205269590186
+14,training Q · locally detrended,13,Area 2,0.05807477657368216
+14,training Q · locally detrended,13,Area 3,0.0647703149372129
+14,held-out Q · locally detrended,13,Area 1,0.20303075554263483
+14,held-out Q · locally detrended,13,Area 2,0.054076951336762685
+14,held-out Q · locally detrended,13,Area 3,0.06178667937954698
+3,Ripple plus slow deflection,14,Area 1,1.2235589155474027
+3,Ripple plus slow deflection,14,Area 2,0.4552777360176382
+3,Ripple plus slow deflection,14,Area 3,1.4796526420573242
+3,"Ripple plus deflection, excess over shifts",14,Area 1,0.2614290124788782
+3,"Ripple plus deflection, excess over shifts",14,Area 2,0.19562715219507892
+3,"Ripple plus deflection, excess over shifts",14,Area 3,0.9781357609753947
+3,Multisite candidate excess,14,Area 1,13.761480942595643
+3,Multisite candidate excess,14,Area 2,3.95878218896587
+3,Multisite candidate excess,14,Area 3,1.643268078438663
+4,100 ms absolute r above 1 s jitter null,14,Area 1,0.06189883813790973
+4,100 ms absolute r above 1 s jitter null,14,Area 2,0.07875611364691593
+4,100 ms absolute r above 1 s jitter null,14,Area 3,0.010142055812644657
+4,100 ms signed r after local centering,14,Area 1,0.055250694169319166
+4,100 ms signed r after local centering,14,Area 2,0.08253515571742091
+4,100 ms signed r after local centering,14,Area 3,0.008894470961462108
+4,Mean absolute r under jitter,14,Area 1,0.004132304545838688
+4,Mean absolute r under jitter,14,Area 2,0.00529960954134031
+4,Mean absolute r under jitter,14,Area 3,0.004066915678801911
+5,4–30 Hz wPLI² · midpoint,14,1 ↔ 2,0.20295707047472145
+5,4–30 Hz wPLI² · midpoint,14,1 ↔ 3,0.10448903347220301
+5,4–30 Hz wPLI² · midpoint,14,2 ↔ 3,0.18832481423971337
+6,4–30 Hz phase slope · midpoint · all,14,1 → 2,0.19245885589819015
+6,4–30 Hz phase slope · midpoint · all,14,3 → 2,-0.09915927410629549
+6,4–30 Hz phase slope · midpoint · all,14,3 → 1,-0.11546611138772526
+6,4–30 Hz phase slope · midpoint · first half,14,1 → 2,0.23512255117551512
+6,4–30 Hz phase slope · midpoint · first half,14,3 → 2,-0.16096952822756183
+6,4–30 Hz phase slope · midpoint · first half,14,3 → 1,-0.15816186444847424
+6,4–30 Hz phase slope · midpoint · second half,14,1 → 2,0.1650705538239601
+6,4–30 Hz phase slope · midpoint · second half,14,3 → 2,-0.04928322921173218
+6,4–30 Hz phase slope · midpoint · second half,14,3 → 1,-0.08364638573005695
+5,4–30 Hz wPLI² · depth difference,14,1 ↔ 2,0.08084387856809795
+5,4–30 Hz wPLI² · depth difference,14,1 ↔ 3,0.11799375365156523
+5,4–30 Hz wPLI² · depth difference,14,2 ↔ 3,0.035987984354519026
+6,4–30 Hz phase slope · depth difference · all,14,1 → 2,0.0485007210065028
+6,4–30 Hz phase slope · depth difference · all,14,3 → 2,0.07721607567476275
+6,4–30 Hz phase slope · depth difference · all,14,3 → 1,-0.18899481115679648
+6,4–30 Hz phase slope · depth difference · first half,14,1 → 2,0.10458496945112393
+6,4–30 Hz phase slope · depth difference · first half,14,3 → 2,0.041167228517262074
+6,4–30 Hz phase slope · depth difference · first half,14,3 → 1,-0.17270346704518227
+6,4–30 Hz phase slope · depth difference · second half,14,1 → 2,0.012804147053797166
+6,4–30 Hz phase slope · depth difference · second half,14,3 → 2,0.056950925807392874
+6,4–30 Hz phase slope · depth difference · second half,14,3 → 1,-0.20446491516563317
+7,Width ≤0.35 ms and rate ≥10 Hz (%),14,Area 1,17.647058823529413
+7,Width ≤0.35 ms and rate ≥10 Hz (%),14,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),14,Area 3,0.0
+7,Median trough half-height width (ms),14,Area 1,0.13333333333333333
+7,Median trough half-height width (ms),14,Area 2,0.18333333333333335
+7,Median trough half-height width (ms),14,Area 3,0.16666666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),14,Area 1,47.05882352941176
+7,Width ≤0.35 ms and rate ≥5 Hz (%),14,Area 2,10.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),14,Area 3,12.5
+7,Width ≤0.35 ms and rate ≥15 Hz (%),14,Area 1,5.88235294117647
+7,Width ≤0.35 ms and rate ≥15 Hz (%),14,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),14,Area 3,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),14,Area 1,5.88235294117647
+7,Width ≤0.35 ms and rate ≥20 Hz (%),14,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),14,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),14,Area 1,0.3508771929824561
+9,Replicating short-latency peaks (% eligible pairs),14,Area 2,0.0
+9,Replicating short-latency peaks (% eligible pairs),14,Area 3,0.8547008547008547
+9,Replicating short-latency troughs (% eligible pairs),14,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),14,Area 2,0.0
+9,Replicating short-latency troughs (% eligible pairs),14,Area 3,0.0
+10,Early baseline r (100–250 ms),14,Area 1,0.14231363707291395
+10,Early baseline r (100–250 ms),14,Area 2,0.2233631763712445
+10,Early baseline r (100–250 ms),14,Area 3,0.0684944835118784
+10,Late baseline r (300–450 ms),14,Area 1,0.09491460711290278
+10,Late baseline r (300–450 ms),14,Area 2,0.18796827458051127
+10,Late baseline r (300–450 ms),14,Area 3,0.0370127345007736
+10,"Baseline retention, late / early",14,Area 1,0.6669396486878737
+10,"Baseline retention, late / early",14,Area 2,0.8415365398820057
+10,"Baseline retention, late / early",14,Area 3,0.5403754083984706
+11,"Trial start, 0–200 ms",14,Area 1,-0.023082869516951623
+11,"Trial start, 0–200 ms",14,Area 2,-0.006301970131916554
+11,"Trial start, 0–200 ms",14,Area 3,-0.014543247300629714
+11,"Stimulus, 0–200 ms",14,Area 1,-0.013249098253845909
+11,"Stimulus, 0–200 ms",14,Area 2,-0.0077392664323462455
+11,"Stimulus, 0–200 ms",14,Area 3,-0.023242498741667478
+11,"Outcome, 0–200 ms",14,Area 1,0.14142289337929842
+11,"Outcome, 0–200 ms",14,Area 2,0.018750319707742397
+11,"Outcome, 0–200 ms",14,Area 3,0.0076858855166230845
+11,Three early windows combined,14,Area 1,0.09943575668930996
+11,Three early windows combined,14,Area 2,0.014576743360467588
+11,Three early windows combined,14,Area 3,-0.057676444783345916
+11,Bridge · legacy recipe · cap 12,14,Area 1,0.09211268014717118
+11,Bridge · legacy recipe · cap 12,14,Area 2,0.023767879938294184
+11,Bridge · legacy recipe · cap 12,14,Area 3,0.2462280888242822
+11,Bridge · revised recipe · cap 12,14,Area 1,0.09724137176096365
+11,Bridge · revised recipe · cap 12,14,Area 2,0.05380844572782974
+11,Bridge · revised recipe · cap 12,14,Area 3,0.2467471870422419
+11,Bridge · legacy recipe · full match,14,Area 1,0.09211268014717118
+11,Bridge · legacy recipe · full match,14,Area 2,0.023767879938294184
+11,Bridge · legacy recipe · full match,14,Area 3,0.2462280888242822
+11,Bridge · revised recipe · full match,14,Area 1,0.09724137176096365
+11,Bridge · revised recipe · full match,14,Area 2,0.05380844572782974
+11,Bridge · revised recipe · full match,14,Area 3,0.2467471870422419
+14,training Q · whole record,14,Area 1,0.17925775990720647
+14,training Q · whole record,14,Area 2,0.038994848832279445
+14,training Q · whole record,14,Area 3,0.15866080604741092
+14,held-out Q · whole record,14,Area 1,0.17252720612891861
+14,held-out Q · whole record,14,Area 2,0.038994848832279445
+14,held-out Q · whole record,14,Area 3,0.13150344472175987
+14,training Q · locally detrended,14,Area 1,0.10358924780327324
+14,training Q · locally detrended,14,Area 2,0.03942600596068397
+14,training Q · locally detrended,14,Area 3,0.1521250838402982
+14,held-out Q · locally detrended,14,Area 1,0.09932650291454798
+14,held-out Q · locally detrended,14,Area 2,0.03942600596068397
+14,held-out Q · locally detrended,14,Area 3,0.11631127143096666
+3,Ripple plus slow deflection,15,Area 1,0.41211055552502884
+3,Ripple plus slow deflection,15,Area 2,0.0457900617250032
+3,Ripple plus slow deflection,15,Area 3,0.305267078166688
+3,"Ripple plus deflection, excess over shifts",15,Area 1,0.015263353908334401
+3,"Ripple plus deflection, excess over shifts",15,Area 2,0.0076316769541672005
+3,"Ripple plus deflection, excess over shifts",15,Area 3,0.1984236008083472
+3,Multisite candidate excess,15,Area 1,12.46443638539358
+3,Multisite candidate excess,15,Area 2,6.116789078765011
+3,Multisite candidate excess,15,Area 3,0.9463279423167329
+4,100 ms absolute r above 1 s jitter null,15,Area 1,0.021605654556145604
+4,100 ms absolute r above 1 s jitter null,15,Area 2,0.0689551733569619
+4,100 ms absolute r above 1 s jitter null,15,Area 3,0.08269542269366346
+4,100 ms signed r after local centering,15,Area 1,0.014260271545818616
+4,100 ms signed r after local centering,15,Area 2,0.05640776011309002
+4,100 ms signed r after local centering,15,Area 3,0.08472805363968079
+4,Mean absolute r under jitter,15,Area 1,0.004358729899614927
+4,Mean absolute r under jitter,15,Area 2,0.00433943547279152
+4,Mean absolute r under jitter,15,Area 3,0.0043728859495786735
+5,4–30 Hz wPLI² · midpoint,15,1 ↔ 2,0.0060871437140026735
+5,4–30 Hz wPLI² · midpoint,15,1 ↔ 3,0.01816953081719561
+5,4–30 Hz wPLI² · midpoint,15,2 ↔ 3,0.02130150774497201
+6,4–30 Hz phase slope · midpoint · all,15,1 → 2,-0.013521753876021968
+6,4–30 Hz phase slope · midpoint · all,15,3 → 2,-0.11901423040365444
+6,4–30 Hz phase slope · midpoint · all,15,3 → 1,-0.10498366840146287
+6,4–30 Hz phase slope · midpoint · first half,15,1 → 2,-0.016980593725393768
+6,4–30 Hz phase slope · midpoint · first half,15,3 → 2,-0.08274215626342339
+6,4–30 Hz phase slope · midpoint · first half,15,3 → 1,-0.07227702046323066
+6,4–30 Hz phase slope · midpoint · second half,15,1 → 2,-0.009425665298979787
+6,4–30 Hz phase slope · midpoint · second half,15,3 → 2,-0.1505005773751162
+6,4–30 Hz phase slope · midpoint · second half,15,3 → 1,-0.13685614123345657
+5,4–30 Hz wPLI² · depth difference,15,1 ↔ 2,0.0017749564393376063
+5,4–30 Hz wPLI² · depth difference,15,1 ↔ 3,0.010043362497988718
+5,4–30 Hz wPLI² · depth difference,15,2 ↔ 3,0.005887339524304944
+6,4–30 Hz phase slope · depth difference · all,15,1 → 2,0.00043059588993563173
+6,4–30 Hz phase slope · depth difference · all,15,3 → 2,0.004589877844113875
+6,4–30 Hz phase slope · depth difference · all,15,3 → 1,-0.07303323020573799
+6,4–30 Hz phase slope · depth difference · first half,15,1 → 2,-0.005152501789806076
+6,4–30 Hz phase slope · depth difference · first half,15,3 → 2,0.011404120249913845
+6,4–30 Hz phase slope · depth difference · first half,15,3 → 1,-0.047213456872407064
+6,4–30 Hz phase slope · depth difference · second half,15,1 → 2,0.006649083415312828
+6,4–30 Hz phase slope · depth difference · second half,15,3 → 2,0.007730365462203028
+6,4–30 Hz phase slope · depth difference · second half,15,3 → 1,-0.09780632025898643
+7,Width ≤0.35 ms and rate ≥10 Hz (%),15,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),15,Area 2,12.121212121212121
+7,Width ≤0.35 ms and rate ≥10 Hz (%),15,Area 3,20.0
+7,Median trough half-height width (ms),15,Area 1,0.13333333333333333
+7,Median trough half-height width (ms),15,Area 2,0.16666666666666666
+7,Median trough half-height width (ms),15,Area 3,0.16666666666666666
+7,Width ≤0.35 ms and rate ≥5 Hz (%),15,Area 1,7.142857142857142
+7,Width ≤0.35 ms and rate ≥5 Hz (%),15,Area 2,12.121212121212121
+7,Width ≤0.35 ms and rate ≥5 Hz (%),15,Area 3,20.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),15,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),15,Area 2,6.0606060606060606
+7,Width ≤0.35 ms and rate ≥15 Hz (%),15,Area 3,20.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),15,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),15,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),15,Area 3,6.666666666666667
+9,Replicating short-latency peaks (% eligible pairs),15,Area 1,0.27624309392265195
+9,Replicating short-latency peaks (% eligible pairs),15,Area 2,1.3319672131147542
+9,Replicating short-latency peaks (% eligible pairs),15,Area 3,4.822335025380711
+9,Replicating short-latency troughs (% eligible pairs),15,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),15,Area 2,0.3073770491803279
+9,Replicating short-latency troughs (% eligible pairs),15,Area 3,2.030456852791878
+10,Early baseline r (100–250 ms),15,Area 1,0.13929472510488788
+10,Early baseline r (100–250 ms),15,Area 2,0.18311046760185218
+10,Early baseline r (100–250 ms),15,Area 3,0.10338753674887924
+10,Late baseline r (300–450 ms),15,Area 1,0.09049458805887038
+10,Late baseline r (300–450 ms),15,Area 2,0.11937280671917753
+10,Late baseline r (300–450 ms),15,Area 3,0.08991594261194866
+10,"Baseline retention, late / early",15,Area 1,0.6496627061127307
+10,"Baseline retention, late / early",15,Area 2,0.6519168908395604
+10,"Baseline retention, late / early",15,Area 3,0.8696980839223194
+11,"Trial start, 0–200 ms",15,Area 1,-0.07512962964424048
+11,"Trial start, 0–200 ms",15,Area 2,-0.0501236848455319
+11,"Trial start, 0–200 ms",15,Area 3,-0.04765916224370565
+11,"Stimulus, 0–200 ms",15,Area 1,-0.08118072206472651
+11,"Stimulus, 0–200 ms",15,Area 2,-0.048170516206200595
+11,"Stimulus, 0–200 ms",15,Area 3,-0.05270579397711413
+11,"Outcome, 0–200 ms",15,Area 1,0.28002753785923545
+11,"Outcome, 0–200 ms",15,Area 2,0.046442187459091976
+11,"Outcome, 0–200 ms",15,Area 3,0.061140694615412036
+11,Three early windows combined,15,Area 1,0.1987452211128225
+11,Three early windows combined,15,Area 2,-0.03273016066451657
+11,Three early windows combined,15,Area 3,-0.054588276578500336
+11,Bridge · legacy recipe · cap 12,15,Area 1,0.15815779829316132
+11,Bridge · legacy recipe · cap 12,15,Area 2,0.08942874778267645
+11,Bridge · legacy recipe · cap 12,15,Area 3,0.39404516626204944
+11,Bridge · revised recipe · cap 12,15,Area 1,0.15127746386023425
+11,Bridge · revised recipe · cap 12,15,Area 2,0.10086995766138368
+11,Bridge · revised recipe · cap 12,15,Area 3,0.4117399765027439
+11,Bridge · legacy recipe · full match,15,Area 1,0.16663523010911208
+11,Bridge · legacy recipe · full match,15,Area 2,0.08438925848896821
+11,Bridge · legacy recipe · full match,15,Area 3,0.4396899004530566
+11,Bridge · revised recipe · full match,15,Area 1,0.1648677966355139
+11,Bridge · revised recipe · full match,15,Area 2,0.10575753476862197
+11,Bridge · revised recipe · full match,15,Area 3,0.4577706022889432
+14,training Q · whole record,15,Area 1,0.15240863749189174
+14,training Q · whole record,15,Area 2,0.145152641899045
+14,training Q · whole record,15,Area 3,0.15917916770083748
+14,held-out Q · whole record,15,Area 1,0.14547007374606777
+14,held-out Q · whole record,15,Area 2,0.14000375638719811
+14,held-out Q · whole record,15,Area 3,0.15329738498862727
+14,training Q · locally detrended,15,Area 1,0.3573120763917778
+14,training Q · locally detrended,15,Area 2,0.1401339211429121
+14,training Q · locally detrended,15,Area 3,0.10475961307825583
+14,held-out Q · locally detrended,15,Area 1,0.35038450787183345
+14,held-out Q · locally detrended,15,Area 2,0.1362022626633201
+14,held-out Q · locally detrended,15,Area 3,0.10462998098734964
+3,Ripple plus slow deflection,16,Area 1,0.3817101968710102
+3,Ripple plus slow deflection,16,Area 2,0.13121288017440977
+3,Ripple plus slow deflection,16,Area 3,0.5606368516542962
+3,"Ripple plus deflection, excess over shifts",16,Area 1,0.2728631485445112
+3,"Ripple plus deflection, excess over shifts",16,Area 2,0.07157066191331442
+3,"Ripple plus deflection, excess over shifts",16,Area 3,0.46819141334959846
+3,Multisite candidate excess,16,Area 1,1.173460644287051
+3,Multisite candidate excess,16,Area 2,1.5551708411580611
+3,Multisite candidate excess,16,Area 3,0.5531815743716594
+4,100 ms absolute r above 1 s jitter null,16,Area 1,0.013915670678117279
+4,100 ms absolute r above 1 s jitter null,16,Area 2,0.03129998720427926
+4,100 ms absolute r above 1 s jitter null,16,Area 3,0.10487708321237044
+4,100 ms signed r after local centering,16,Area 1,0.012671259555617865
+4,100 ms signed r after local centering,16,Area 2,0.02450721377078746
+4,100 ms signed r after local centering,16,Area 3,0.0938461950561516
+4,Mean absolute r under jitter,16,Area 1,0.00400041452536293
+4,Mean absolute r under jitter,16,Area 2,0.00404336951941293
+4,Mean absolute r under jitter,16,Area 3,0.0038716329688013146
+5,4–30 Hz wPLI² · midpoint,16,1 ↔ 2,0.038673095262101484
+5,4–30 Hz wPLI² · midpoint,16,1 ↔ 3,0.14923740303166672
+5,4–30 Hz wPLI² · midpoint,16,2 ↔ 3,0.13074177409391305
+6,4–30 Hz phase slope · midpoint · all,16,1 → 2,0.12060470805764284
+6,4–30 Hz phase slope · midpoint · all,16,3 → 2,-0.14222614091552693
+6,4–30 Hz phase slope · midpoint · all,16,3 → 1,-0.155413278969408
+6,4–30 Hz phase slope · midpoint · first half,16,1 → 2,0.09550609901176137
+6,4–30 Hz phase slope · midpoint · first half,16,3 → 2,-0.14460551754558415
+6,4–30 Hz phase slope · midpoint · first half,16,3 → 1,-0.1466554307331489
+6,4–30 Hz phase slope · midpoint · second half,16,1 → 2,0.14589441019617602
+6,4–30 Hz phase slope · midpoint · second half,16,3 → 2,-0.14031271863109535
+6,4–30 Hz phase slope · midpoint · second half,16,3 → 1,-0.15552756076122146
+5,4–30 Hz wPLI² · depth difference,16,1 ↔ 2,0.13750585023323086
+5,4–30 Hz wPLI² · depth difference,16,1 ↔ 3,0.2989703500540414
+5,4–30 Hz wPLI² · depth difference,16,2 ↔ 3,0.022263894694632042
+6,4–30 Hz phase slope · depth difference · all,16,1 → 2,0.038921102550172
+6,4–30 Hz phase slope · depth difference · all,16,3 → 2,-0.020056995732863167
+6,4–30 Hz phase slope · depth difference · all,16,3 → 1,-0.3299668822839755
+6,4–30 Hz phase slope · depth difference · first half,16,1 → 2,0.03450720604306062
+6,4–30 Hz phase slope · depth difference · first half,16,3 → 2,-0.005718064313044518
+6,4–30 Hz phase slope · depth difference · first half,16,3 → 1,-0.3389513085808659
+6,4–30 Hz phase slope · depth difference · second half,16,1 → 2,0.0324430102111715
+6,4–30 Hz phase slope · depth difference · second half,16,3 → 2,-0.03785641757103466
+6,4–30 Hz phase slope · depth difference · second half,16,3 → 1,-0.3153384513982807
+7,Width ≤0.35 ms and rate ≥10 Hz (%),16,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),16,Area 2,8.108108108108109
+7,Width ≤0.35 ms and rate ≥10 Hz (%),16,Area 3,14.285714285714285
+7,Median trough half-height width (ms),16,Area 1,0.23333333333333334
+7,Median trough half-height width (ms),16,Area 2,0.16666666666666666
+7,Median trough half-height width (ms),16,Area 3,0.13333333333333333
+7,Width ≤0.35 ms and rate ≥5 Hz (%),16,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),16,Area 2,8.108108108108109
+7,Width ≤0.35 ms and rate ≥5 Hz (%),16,Area 3,28.57142857142857
+7,Width ≤0.35 ms and rate ≥15 Hz (%),16,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),16,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),16,Area 3,14.285714285714285
+7,Width ≤0.35 ms and rate ≥20 Hz (%),16,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),16,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),16,Area 3,0.0
+9,Replicating short-latency peaks (% eligible pairs),16,Area 1,0.3782668500687758
+9,Replicating short-latency peaks (% eligible pairs),16,Area 2,1.238532110091743
+9,Replicating short-latency peaks (% eligible pairs),16,Area 3,11.428571428571429
+9,Replicating short-latency troughs (% eligible pairs),16,Area 1,0.0859697386519945
+9,Replicating short-latency troughs (% eligible pairs),16,Area 2,0.09174311926605505
+9,Replicating short-latency troughs (% eligible pairs),16,Area 3,1.4285714285714286
+10,Early baseline r (100–250 ms),16,Area 1,0.14047111676074656
+10,Early baseline r (100–250 ms),16,Area 2,0.17352800235756152
+10,Early baseline r (100–250 ms),16,Area 3,0.1768538239020798
+10,Late baseline r (300–450 ms),16,Area 1,0.08294456023360344
+10,Late baseline r (300–450 ms),16,Area 2,0.1332434219985999
+10,Late baseline r (300–450 ms),16,Area 3,0.13896223728639084
+10,"Baseline retention, late / early",16,Area 1,0.5904741283923614
+10,"Baseline retention, late / early",16,Area 2,0.7678496852862191
+10,"Baseline retention, late / early",16,Area 3,0.7857462972546824
+11,"Trial start, 0–200 ms",16,Area 1,-0.011047049047413817
+11,"Trial start, 0–200 ms",16,Area 2,-0.021828792289206114
+11,"Trial start, 0–200 ms",16,Area 3,-0.05468628449691512
+11,"Stimulus, 0–200 ms",16,Area 1,-0.021699675152140857
+11,"Stimulus, 0–200 ms",16,Area 2,-0.014714523130003859
+11,"Stimulus, 0–200 ms",16,Area 3,-0.004548213554055479
+11,"Outcome, 0–200 ms",16,Area 1,-0.011418779394178416
+11,"Outcome, 0–200 ms",16,Area 2,0.002850375031658579
+11,"Outcome, 0–200 ms",16,Area 3,0.04431485664924826
+11,Three early windows combined,16,Area 1,-0.046017722877869024
+11,Three early windows combined,16,Area 2,-0.03279301540151089
+11,Three early windows combined,16,Area 3,-0.014519443209110909
+11,Bridge · legacy recipe · cap 12,16,Area 1,0.023490325037878783
+11,Bridge · legacy recipe · cap 12,16,Area 2,0.07076270681456709
+11,Bridge · legacy recipe · cap 12,16,Area 3,0.21966499500523268
+11,Bridge · revised recipe · cap 12,16,Area 1,0.030009366450718864
+11,Bridge · revised recipe · cap 12,16,Area 2,0.07236501170391194
+11,Bridge · revised recipe · cap 12,16,Area 3,0.22061382259843393
+11,Bridge · legacy recipe · full match,16,Area 1,0.023490325037878783
+11,Bridge · legacy recipe · full match,16,Area 2,0.07076270681456709
+11,Bridge · legacy recipe · full match,16,Area 3,0.21966499500523268
+11,Bridge · revised recipe · full match,16,Area 1,0.030009366450718864
+11,Bridge · revised recipe · full match,16,Area 2,0.07236501170391194
+11,Bridge · revised recipe · full match,16,Area 3,0.22061382259843393
+14,training Q · whole record,16,Area 1,0.048331205462396214
+14,training Q · whole record,16,Area 2,0.14135690596608488
+14,training Q · whole record,16,Area 3,0.23528912371660948
+14,held-out Q · whole record,16,Area 1,0.037102949514173256
+14,held-out Q · whole record,16,Area 2,0.12941346380738777
+14,held-out Q · whole record,16,Area 3,0.2352891237166095
+14,training Q · locally detrended,16,Area 1,0.1485974613959184
+14,training Q · locally detrended,16,Area 2,0.13724908325232418
+14,training Q · locally detrended,16,Area 3,0.14366692351811935
+14,held-out Q · locally detrended,16,Area 1,0.09319263868209382
+14,held-out Q · locally detrended,16,Area 2,0.12754114973761643
+14,held-out Q · locally detrended,16,Area 3,0.1369468436585919
+3,Ripple plus slow deflection,17,Area 1,0.21845761640894734
+3,Ripple plus slow deflection,17,Area 2,0.23831739971885166
+3,Ripple plus slow deflection,17,Area 3,0.4865646910926555
+3,"Ripple plus deflection, excess over shifts",17,Area 1,0.1241236456869019
+3,"Ripple plus deflection, excess over shifts",17,Area 2,0.18618546853035287
+3,"Ripple plus deflection, excess over shifts",17,Area 3,0.31030911421725477
+3,Multisite candidate excess,17,Area 1,0.516354366057512
+3,Multisite candidate excess,17,Area 2,0.913550032255598
+3,Multisite candidate excess,17,Area 3,1.3889435952364324
+4,100 ms absolute r above 1 s jitter null,17,Area 1,0.014145528739941909
+4,100 ms absolute r above 1 s jitter null,17,Area 2,0.03586234805571094
+4,100 ms absolute r above 1 s jitter null,17,Area 3,0.06931067648823162
+4,100 ms signed r after local centering,17,Area 1,0.015522303927414946
+4,100 ms signed r after local centering,17,Area 2,0.029874505141673946
+4,100 ms signed r after local centering,17,Area 3,0.05817356160512051
+4,Mean absolute r under jitter,17,Area 1,0.003840054749152779
+4,Mean absolute r under jitter,17,Area 2,0.003485238466467816
+4,Mean absolute r under jitter,17,Area 3,0.003444712570220405
+5,4–30 Hz wPLI² · midpoint,17,1 ↔ 2,0.049867820452088
+5,4–30 Hz wPLI² · midpoint,17,1 ↔ 3,0.09627867821635575
+5,4–30 Hz wPLI² · midpoint,17,2 ↔ 3,0.003654439273085531
+6,4–30 Hz phase slope · midpoint · all,17,1 → 2,0.052129111402418195
+6,4–30 Hz phase slope · midpoint · all,17,3 → 2,0.014099726182121972
+6,4–30 Hz phase slope · midpoint · all,17,3 → 1,-0.06719843854485427
+6,4–30 Hz phase slope · midpoint · first half,17,1 → 2,0.08354622428143275
+6,4–30 Hz phase slope · midpoint · first half,17,3 → 2,0.021756136067003044
+6,4–30 Hz phase slope · midpoint · first half,17,3 → 1,-0.08790423256526313
+6,4–30 Hz phase slope · midpoint · second half,17,1 → 2,0.02816856639652601
+6,4–30 Hz phase slope · midpoint · second half,17,3 → 2,0.008168523940475141
+6,4–30 Hz phase slope · midpoint · second half,17,3 → 1,-0.05918821721687148
+5,4–30 Hz wPLI² · depth difference,17,1 ↔ 2,0.011129729043783603
+5,4–30 Hz wPLI² · depth difference,17,1 ↔ 3,0.12764426084670963
+5,4–30 Hz wPLI² · depth difference,17,2 ↔ 3,0.032278457110932836
+6,4–30 Hz phase slope · depth difference · all,17,1 → 2,0.03457658854655546
+6,4–30 Hz phase slope · depth difference · all,17,3 → 2,-0.006638262181766128
+6,4–30 Hz phase slope · depth difference · all,17,3 → 1,-0.2317460023629305
+6,4–30 Hz phase slope · depth difference · first half,17,1 → 2,0.0298831572876485
+6,4–30 Hz phase slope · depth difference · first half,17,3 → 2,-0.01231532705705932
+6,4–30 Hz phase slope · depth difference · first half,17,3 → 1,-0.27316576688974953
+6,4–30 Hz phase slope · depth difference · second half,17,1 → 2,0.03864465400723986
+6,4–30 Hz phase slope · depth difference · second half,17,3 → 2,-0.0017561832548676866
+6,4–30 Hz phase slope · depth difference · second half,17,3 → 1,-0.20074143193038316
+7,Width ≤0.35 ms and rate ≥10 Hz (%),17,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥10 Hz (%),17,Area 2,2.272727272727273
+7,Width ≤0.35 ms and rate ≥10 Hz (%),17,Area 3,5.555555555555555
+7,Median trough half-height width (ms),17,Area 1,0.2
+7,Median trough half-height width (ms),17,Area 2,0.2
+7,Median trough half-height width (ms),17,Area 3,0.18333333333333335
+7,Width ≤0.35 ms and rate ≥5 Hz (%),17,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥5 Hz (%),17,Area 2,6.8181818181818175
+7,Width ≤0.35 ms and rate ≥5 Hz (%),17,Area 3,8.333333333333332
+7,Width ≤0.35 ms and rate ≥15 Hz (%),17,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),17,Area 2,2.272727272727273
+7,Width ≤0.35 ms and rate ≥15 Hz (%),17,Area 3,5.555555555555555
+7,Width ≤0.35 ms and rate ≥20 Hz (%),17,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),17,Area 2,2.272727272727273
+7,Width ≤0.35 ms and rate ≥20 Hz (%),17,Area 3,5.555555555555555
+9,Replicating short-latency peaks (% eligible pairs),17,Area 1,0.6493506493506493
+9,Replicating short-latency peaks (% eligible pairs),17,Area 2,0.966183574879227
+9,Replicating short-latency peaks (% eligible pairs),17,Area 3,6.947483588621444
+9,Replicating short-latency troughs (% eligible pairs),17,Area 1,0.0
+9,Replicating short-latency troughs (% eligible pairs),17,Area 2,0.7648953301127214
+9,Replicating short-latency troughs (% eligible pairs),17,Area 3,2.352297592997812
+10,Early baseline r (100–250 ms),17,Area 1,0.12413477215789545
+10,Early baseline r (100–250 ms),17,Area 2,0.19446482132210582
+10,Early baseline r (100–250 ms),17,Area 3,0.08733061795036223
+10,Late baseline r (300–450 ms),17,Area 1,0.08660570929284754
+10,Late baseline r (300–450 ms),17,Area 2,0.15532144353735836
+10,Late baseline r (300–450 ms),17,Area 3,0.05888819825094244
+10,"Baseline retention, late / early",17,Area 1,0.6976748560241272
+10,"Baseline retention, late / early",17,Area 2,0.7987122939839514
+10,"Baseline retention, late / early",17,Area 3,0.6743133122499356
+11,"Trial start, 0–200 ms",17,Area 1,-0.03343717871615028
+11,"Trial start, 0–200 ms",17,Area 2,-0.031917958324348586
+11,"Trial start, 0–200 ms",17,Area 3,-0.03648394161506463
+11,"Stimulus, 0–200 ms",17,Area 1,-0.023100023587435018
+11,"Stimulus, 0–200 ms",17,Area 2,-0.019231639160094023
+11,"Stimulus, 0–200 ms",17,Area 3,-0.02719099220053773
+11,"Outcome, 0–200 ms",17,Area 1,0.16760111115550133
+11,"Outcome, 0–200 ms",17,Area 2,0.09804046190596288
+11,"Outcome, 0–200 ms",17,Area 3,0.27773778489058093
+11,Three early windows combined,17,Area 1,0.15807394927800958
+11,Three early windows combined,17,Area 2,0.03399392346551846
+11,Three early windows combined,17,Area 3,0.248384766922499
+11,Bridge · legacy recipe · cap 12,17,Area 1,0.1174825899472142
+11,Bridge · legacy recipe · cap 12,17,Area 2,0.08756672920075312
+11,Bridge · legacy recipe · cap 12,17,Area 3,0.2289404014049268
+11,Bridge · revised recipe · cap 12,17,Area 1,0.11126627464173325
+11,Bridge · revised recipe · cap 12,17,Area 2,0.09005088992190538
+11,Bridge · revised recipe · cap 12,17,Area 3,0.21857702885388158
+11,Bridge · legacy recipe · full match,17,Area 1,0.21267224856076836
+11,Bridge · legacy recipe · full match,17,Area 2,0.1272036935712853
+11,Bridge · legacy recipe · full match,17,Area 3,0.2562077029466091
+11,Bridge · revised recipe · full match,17,Area 1,0.20540345229568888
+11,Bridge · revised recipe · full match,17,Area 2,0.14539381179428304
+11,Bridge · revised recipe · full match,17,Area 3,0.2935515481910988
+14,training Q · whole record,17,Area 1,0.06624387520652462
+14,training Q · whole record,17,Area 2,0.24754154340355786
+14,training Q · whole record,17,Area 3,0.23500761422636998
+14,held-out Q · whole record,17,Area 1,0.059993902080409965
+14,held-out Q · whole record,17,Area 2,0.24386212913046243
+14,held-out Q · whole record,17,Area 3,0.23434053743981198
+14,training Q · locally detrended,17,Area 1,0.2436364697899068
+14,training Q · locally detrended,17,Area 2,0.17231441071283538
+14,training Q · locally detrended,17,Area 3,0.19857379741712403
+14,held-out Q · locally detrended,17,Area 1,0.23344991088339195
+14,held-out Q · locally detrended,17,Area 2,0.16838130196554987
+14,held-out Q · locally detrended,17,Area 3,0.19849710699990486
+3,Ripple plus slow deflection,18,Area 1,0.27958837136045833
+3,Ripple plus slow deflection,18,Area 2,0.09785592997616041
+3,Ripple plus slow deflection,18,Area 3,0.32152662706452706
+3,"Ripple plus deflection, excess over shifts",18,Area 1,0.23415526101438386
+3,"Ripple plus deflection, excess over shifts",18,Area 2,0.06465481087710599
+3,"Ripple plus deflection, excess over shifts",18,Area 3,0.15901588621126067
+3,Multisite candidate excess,18,Area 1,0.438604257571719
+3,Multisite candidate excess,18,Area 2,1.0222449827866757
+3,Multisite candidate excess,18,Area 3,1.857515242226045
+4,100 ms absolute r above 1 s jitter null,18,Area 1,0.039841124053273086
+4,100 ms absolute r above 1 s jitter null,18,Area 2,0.11514163819871537
+4,100 ms absolute r above 1 s jitter null,18,Area 3,0.12122666281727365
+4,100 ms signed r after local centering,18,Area 1,0.02160755100017942
+4,100 ms signed r after local centering,18,Area 2,0.10733996047301976
+4,100 ms signed r after local centering,18,Area 3,0.08914593607973156
+4,Mean absolute r under jitter,18,Area 1,0.004142209443205258
+4,Mean absolute r under jitter,18,Area 2,0.004344230903456117
+4,Mean absolute r under jitter,18,Area 3,0.003998039418735728
+5,4–30 Hz wPLI² · midpoint,18,1 ↔ 2,0.021253101000529583
+5,4–30 Hz wPLI² · midpoint,18,1 ↔ 3,0.02004610766008084
+5,4–30 Hz wPLI² · midpoint,18,2 ↔ 3,0.08205901454906457
+6,4–30 Hz phase slope · midpoint · all,18,1 → 2,0.0019359693155044887
+6,4–30 Hz phase slope · midpoint · all,18,3 → 2,-0.10996301818543953
+6,4–30 Hz phase slope · midpoint · all,18,3 → 1,-0.03523530252564752
+6,4–30 Hz phase slope · midpoint · first half,18,1 → 2,-0.02073441692719014
+6,4–30 Hz phase slope · midpoint · first half,18,3 → 2,-0.1198220792164538
+6,4–30 Hz phase slope · midpoint · first half,18,3 → 1,-0.0450676882475982
+6,4–30 Hz phase slope · midpoint · second half,18,1 → 2,0.015198516922839534
+6,4–30 Hz phase slope · midpoint · second half,18,3 → 2,-0.10628398195436593
+6,4–30 Hz phase slope · midpoint · second half,18,3 → 1,-0.025531912041953087
+5,4–30 Hz wPLI² · depth difference,18,1 ↔ 2,0.0031159531163238432
+5,4–30 Hz wPLI² · depth difference,18,1 ↔ 3,0.0025313122255344995
+5,4–30 Hz wPLI² · depth difference,18,2 ↔ 3,0.01104645725584437
+6,4–30 Hz phase slope · depth difference · all,18,1 → 2,-0.0015352477925850952
+6,4–30 Hz phase slope · depth difference · all,18,3 → 2,0.009273419741443847
+6,4–30 Hz phase slope · depth difference · all,18,3 → 1,-0.005602610086221311
+6,4–30 Hz phase slope · depth difference · first half,18,1 → 2,-0.007474659384628526
+6,4–30 Hz phase slope · depth difference · first half,18,3 → 2,0.025237887938952205
+6,4–30 Hz phase slope · depth difference · first half,18,3 → 1,-0.01175363155493025
+6,4–30 Hz phase slope · depth difference · second half,18,1 → 2,0.0016261241563449232
+6,4–30 Hz phase slope · depth difference · second half,18,3 → 2,0.002272776343892483
+6,4–30 Hz phase slope · depth difference · second half,18,3 → 1,0.001173906939823887
+7,Width ≤0.35 ms and rate ≥10 Hz (%),18,Area 1,7.142857142857142
+7,Width ≤0.35 ms and rate ≥10 Hz (%),18,Area 2,4.545454545454546
+7,Width ≤0.35 ms and rate ≥10 Hz (%),18,Area 3,8.333333333333332
+7,Median trough half-height width (ms),18,Area 1,0.2
+7,Median trough half-height width (ms),18,Area 2,0.2
+7,Median trough half-height width (ms),18,Area 3,0.2
+7,Width ≤0.35 ms and rate ≥5 Hz (%),18,Area 1,7.142857142857142
+7,Width ≤0.35 ms and rate ≥5 Hz (%),18,Area 2,18.181818181818183
+7,Width ≤0.35 ms and rate ≥5 Hz (%),18,Area 3,33.33333333333333
+7,Width ≤0.35 ms and rate ≥15 Hz (%),18,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥15 Hz (%),18,Area 2,4.545454545454546
+7,Width ≤0.35 ms and rate ≥15 Hz (%),18,Area 3,8.333333333333332
+7,Width ≤0.35 ms and rate ≥20 Hz (%),18,Area 1,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),18,Area 2,0.0
+7,Width ≤0.35 ms and rate ≥20 Hz (%),18,Area 3,8.333333333333332
+9,Replicating short-latency peaks (% eligible pairs),18,Area 1,3.642384105960265
+9,Replicating short-latency peaks (% eligible pairs),18,Area 2,1.1527377521613833
+9,Replicating short-latency peaks (% eligible pairs),18,Area 3,9.0
+9,Replicating short-latency troughs (% eligible pairs),18,Area 1,3.642384105960265
+9,Replicating short-latency troughs (% eligible pairs),18,Area 2,0.4322766570605187
+9,Replicating short-latency troughs (% eligible pairs),18,Area 3,1.0
+10,Early baseline r (100–250 ms),18,Area 1,0.08671357550751903
+10,Early baseline r (100–250 ms),18,Area 2,0.13463383771256116
+10,Early baseline r (100–250 ms),18,Area 3,0.11551899951484257
+10,Late baseline r (300–450 ms),18,Area 1,0.07309225621253083
+10,Late baseline r (300–450 ms),18,Area 2,0.10343238382525276
+10,Late baseline r (300–450 ms),18,Area 3,0.09585644287038636
+10,"Baseline retention, late / early",18,Area 1,0.8429159538715242
+10,"Baseline retention, late / early",18,Area 2,0.7682495395108436
+10,"Baseline retention, late / early",18,Area 3,0.8297894136286227
+11,"Trial start, 0–200 ms",18,Area 1,-0.05617576295383884
+11,"Trial start, 0–200 ms",18,Area 2,-0.036406830215353056
+11,"Trial start, 0–200 ms",18,Area 3,-0.039723912570937145
+11,"Stimulus, 0–200 ms",18,Area 1,-0.010402905399701443
+11,"Stimulus, 0–200 ms",18,Area 2,0.022925914250946713
+11,"Stimulus, 0–200 ms",18,Area 3,0.005377775778493272
+11,"Outcome, 0–200 ms",18,Area 1,0.23671255020603288
+11,"Outcome, 0–200 ms",18,Area 2,0.1465232444089469
+11,"Outcome, 0–200 ms",18,Area 3,0.2701451508192618
+11,Three early windows combined,18,Area 1,0.19564467578404765
+11,Three early windows combined,18,Area 2,0.1273560257117991
+11,Three early windows combined,18,Area 3,0.22624990939573966
+11,Bridge · legacy recipe · cap 12,18,Area 1,0.5500844435855646
+11,Bridge · legacy recipe · cap 12,18,Area 2,0.6631710173435952
+11,Bridge · legacy recipe · cap 12,18,Area 3,0.6315350237680201
+11,Bridge · revised recipe · cap 12,18,Area 1,0.5325420155941388
+11,Bridge · revised recipe · cap 12,18,Area 2,0.6717755706120762
+11,Bridge · revised recipe · cap 12,18,Area 3,0.6503036774373073
+11,Bridge · legacy recipe · full match,18,Area 1,0.5500844435855646
+11,Bridge · legacy recipe · full match,18,Area 2,0.6631710173435952
+11,Bridge · legacy recipe · full match,18,Area 3,0.6315350237680201
+11,Bridge · revised recipe · full match,18,Area 1,0.5325420155941388
+11,Bridge · revised recipe · full match,18,Area 2,0.6717755706120762
+11,Bridge · revised recipe · full match,18,Area 3,0.6503036774373073
+14,training Q · whole record,18,Area 1,0.1251338220465098
+14,training Q · whole record,18,Area 2,0.07539178686481302
+14,training Q · whole record,18,Area 3,0.13725526751223177
+14,held-out Q · whole record,18,Area 1,0.12379042282191142
+14,held-out Q · whole record,18,Area 2,0.0747017092136882
+14,held-out Q · whole record,18,Area 3,0.13061241420552866
+14,training Q · locally detrended,18,Area 1,0.14443174433502534
+14,training Q · locally detrended,18,Area 2,0.018191219762163303
+14,training Q · locally detrended,18,Area 3,0.1432750988958058
+14,held-out Q · locally detrended,18,Area 1,0.13996819031040655
+14,held-out Q · locally detrended,18,Area 2,0.015733775790136417
+14,held-out Q · locally detrended,18,Area 3,0.1373847820316976

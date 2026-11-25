@@ -1,0 +1,17 @@
+{
+  "figure_inches": [
+    6.75,
+    2.22
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_script_sha256": "a91ee8059c9dbf5fde48be640494b26487b316e0737a347d0c5b7023509c302c",
+  "inputs": {
+    "results/evidence_review/m01.json": "bdf7e2a7a12306baa799cb61f35882596b3c490d6348c06818b87a6bc537730b"
+  },
+  "outputs": {
+    "q09_correlogram_examples_plot_data.csv": "3f7a032be6a0ceb9c9485b1a0043544558e35b1022abbceef634542952c73396",
+    "q09_correlogram_examples.png": "cac7d344ab82f1628fafbd863ecfa0fa2c8c54b75276af535aeff43dc0d58f20",
+    "q09_correlogram_examples.pdf": "38831294d7fd58e89b34ba5f4db2fc92cce6d5b40645b7d627faf09995362901",
+    "q09_correlogram_examples.svg": "708c4026b87ae7764e48cca29195aae2e649bfaa5c84863f3a184be530c0026b"
+  }
+}

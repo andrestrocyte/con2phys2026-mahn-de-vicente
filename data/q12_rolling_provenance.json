@@ -1,0 +1,240 @@
+{
+  "input_cache_files": [
+    {
+      "name": "m01.npz",
+      "sha256": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+      "mouse": 1,
+      "eligible_200ms_trials": 400,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m02.npz",
+      "sha256": "bc7a4dac05c447487b7b034d567128261e64b3eb968c0322c6bde2150535dfb7",
+      "mouse": 2,
+      "eligible_200ms_trials": 841,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m03.npz",
+      "sha256": "469fa1755aaf7cd35919d0cf28c533f19ae528949f1fdd0047301c8135b9540a",
+      "mouse": 3,
+      "eligible_200ms_trials": 472,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m04.npz",
+      "sha256": "f99cd3fef3a1c08e6408269e194cd5b6a697ad2cd79d25d497caa49bcf0a65d0",
+      "mouse": 4,
+      "eligible_200ms_trials": 475,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m05.npz",
+      "sha256": "98244598dbd8595f80ae8e7770c1682b5159f6714b933b52b253dd1cd8915a20",
+      "mouse": 5,
+      "eligible_200ms_trials": 402,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m06.npz",
+      "sha256": "63ed1ffaf7b64820258008564191ec4b6dc7cb6249293f3f7d9037523859caae",
+      "mouse": 6,
+      "eligible_200ms_trials": 462,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m07.npz",
+      "sha256": "6fd9c0535158fa3b6f95531c296571d0dfe96d3d8047f954ea7c7464b029480b",
+      "mouse": 7,
+      "eligible_200ms_trials": 457,
+      "labels": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "m08.npz",
+      "sha256": "9c683948a5df4b5e91e32e7c00637279ddaa22dd9ff775a4387a0065938bdf3f",
+      "mouse": 8,
+      "eligible_200ms_trials": 648,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m09.npz",
+      "sha256": "ffb661154aa29061a4b1637ed5c90690f65aa64dba3aeb075157d1fe9c2c95f1",
+      "mouse": 9,
+      "eligible_200ms_trials": 562,
+      "labels": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "m10.npz",
+      "sha256": "e38728e774b35a3811db45a3f241234364ef835212ff7dd31c37b089dd496f98",
+      "mouse": 10,
+      "eligible_200ms_trials": 648,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m11.npz",
+      "sha256": "e12fca33967862ec5849e1b6bb263dfb7056459b05a62196f398de2b27955529",
+      "mouse": 11,
+      "eligible_200ms_trials": 635,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m12.npz",
+      "sha256": "921627e7862342fba74909eeb77021fe1d659a076541be0e9cce31f269550540",
+      "mouse": 12,
+      "eligible_200ms_trials": 432,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m13.npz",
+      "sha256": "4534fbcc29ee5177c36c3dd93c34804878359d274cf6648e2ae4ecb72b1029c3",
+      "mouse": 13,
+      "eligible_200ms_trials": 520,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m14.npz",
+      "sha256": "66fc6a7ad8444302dd438b3d3f870ed4f552face48ac39666190f83bfea9bda9",
+      "mouse": 14,
+      "eligible_200ms_trials": 477,
+      "labels": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "m15.npz",
+      "sha256": "b14d2d1ede257d141875127bc009f64955b2f42d44429baa4afea59a171d74a5",
+      "mouse": 15,
+      "eligible_200ms_trials": 434,
+      "labels": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "m16.npz",
+      "sha256": "81e02a016a6183efe9e83a0ab76eb6a22060ec7f9d679d70cdad39de1e8d1ab7",
+      "mouse": 16,
+      "eligible_200ms_trials": 550,
+      "labels": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "m17.npz",
+      "sha256": "944fdba1fd06fb9469cb0db616c11ec8560f49f83ad87193f86f56600f54d25b",
+      "mouse": 17,
+      "eligible_200ms_trials": 868,
+      "labels": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "m18.npz",
+      "sha256": "b8992959b86804db10c780ee93ee7c29637060d1ff46c0ca54eaa48138c5919b",
+      "mouse": 18,
+      "eligible_200ms_trials": 557,
+      "labels": [
+        0,
+        2
+      ]
+    }
+  ],
+  "window_ms": 200,
+  "relative_window_starts_pct": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "elapsed_window_starts_ms": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    550,
+    600
+  ],
+  "elapsed_min_mice": 9,
+  "outcome_window_centers_ms": [
+    -100,
+    -75,
+    -50,
+    -25,
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "before_vs_after_outcome": {
+    "before_pct": 69.15607821394192,
+    "after_pct": 66.82922063664881,
+    "before_minus_after_pp": 2.3268575772931044,
+    "low95_pp": -0.3609565782331154,
+    "high95_pp": 4.933992558841777
+  },
+  "elapsed_min_trials_per_common_label": 10,
+  "interval": "pointwise 95% mouse bootstrap; 15000 draws; seed 20261212",
+  "control": "0% reproduces every archived matched 200 ms score within 1e-10 percentage points"
+}

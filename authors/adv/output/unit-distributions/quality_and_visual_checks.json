@@ -1,0 +1,19 @@
+{
+  "figures": 4,
+  "all_released_units": 1449,
+  "mouse_area_groups": 54,
+  "reference_Q1_agreement": true,
+  "waveform_mouse": 1,
+  "waveform_units": 88,
+  "figure_qa": "Inspected all PNGs and independently rendered each PDF; black Helvetica Neue text, readable labels and legends, shared axes and positive-rate log axes.",
+  "quality_provenance": "Public data description declares single-unit activity but gives no unit-quality labels or filtering criteria. Original mouse-1 NWB unit fields checked directly.",
+  "original_mouse1_unit_fields": [
+    "brain_area",
+    "cluster_id",
+    "id",
+    "spike_times",
+    "spike_times_index",
+    "waveform_mean"
+  ],
+  "source_url": "https://mchini.github.io/con2phys/data_structure.html"
+}

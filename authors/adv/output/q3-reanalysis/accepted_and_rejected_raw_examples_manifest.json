@@ -1,0 +1,22 @@
+{
+  "figure": "accepted_and_rejected_raw_examples",
+  "caption": "Earliest Mouse 1 Area 1 accepted event with sufficient matched controls, earliest raw-spectrum rejection that passes the cycle check, and earliest cycle rejection that passes the spectrum check. Selection uses no spike-count response. Rows show median-centered supplied preprocessed LFP, separately filtered LFP, unfiltered two-DPSS event spectra and median spectra from ten nearby windows, all 59 released unit spike trains, and rolling 50 ms population counts. Green shading marks the envelope event. Dashed rust line is the task/pre-activity-matched population control mean. Vertical alignment applies within time-domain rows; the spectral row has its own frequency axis. Acceptance means passing operational criteria, not confirmed physiological ripple identity.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "width_in": 8.8,
+  "height_in": 8.5,
+  "plot_script_sha256": "37a6212b5435353fcf19c29e908bd8b8fad85ef0f3a5967ff4af4c5b824d505f",
+  "analysis_script_sha256": "e3d6ea88547d150e117cb3637b4595d212762e01470d2eb19f892b8b09a6ba54",
+  "configuration_sha256": "6a546cc8e130de50cc39ebe6f57645cf1de9f91f9127b96eb9803c8ae7708b99",
+  "tables_sha256": {
+    "example_traces.csv": "e2073c227076a767cdd48b5e8751d0570885186e2f251c64f8e9c045381a561d",
+    "example_spikes.csv": "8b97d52083c13fd4ce3ea618d511eb0ad1a4d81a10cf490752b83d532f3da090",
+    "example_raw_spectra.csv": "852c539579c3551b68ed24165ee0e32246e0f8384a5728a3947b8fd0b809b5af",
+    "example_selection.json": "8902b5c064810fddb5d50d78851aa67bdefa216797488369845bddcfb6a9dbb9"
+  },
+  "outputs_sha256": {
+    "accepted_and_rejected_raw_examples.png": "a03b2a9dbb00ee2f8d8439b6c89e02c5f6ac924df08c36396a13b76c4d65adba",
+    "accepted_and_rejected_raw_examples.pdf": "3c3732b46070885a7bd08350735e06d773dbd1b23213172771b1a154593f546d",
+    "accepted_and_rejected_raw_examples.svg": "d03dadec8edd351213b3e9ede73bfb9ac3a10becc4f5e838bbc2e6b9c5d68494"
+  }
+}

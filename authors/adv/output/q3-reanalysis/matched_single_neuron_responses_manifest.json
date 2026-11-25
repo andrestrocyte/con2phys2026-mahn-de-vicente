@@ -1,0 +1,20 @@
+{
+  "figure": "matched_single_neuron_responses",
+  "caption": "Mouse 1, all released units in cluster-ID order, LFP-accepted primary-band events with adequate task/pre-activity matches. Top: mean 20 ms-bin rate minus each unit\u2019s event-weighted 50 ms control rate; common symmetric color scale saturates at the largest within-area 98th percentile. Bottom: equal-unit mean change in Hz. Cells are not sorted by their response. Responses are descriptive, not classifications of significant modulation or cell type. An LFP event can be accepted even if many neurons are silent or decrease their firing.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "width_in": 6.75,
+  "height_in": 5.6,
+  "plot_script_sha256": "37a6212b5435353fcf19c29e908bd8b8fad85ef0f3a5967ff4af4c5b824d505f",
+  "analysis_script_sha256": "e3d6ea88547d150e117cb3637b4595d212762e01470d2eb19f892b8b09a6ba54",
+  "configuration_sha256": "6a546cc8e130de50cc39ebe6f57645cf1de9f91f9127b96eb9803c8ae7708b99",
+  "tables_sha256": {
+    "mouse01_unit_peth.csv": "500149378e82b1c252fb4e5c3e6618c469afbc3e6362d729214e556d169aae27",
+    "per_mouse/m01/summary.json": "7091ab29ab70ad7ca3f823d75b5eb3b07dd2e50274d49474e51d31a4f7f45059"
+  },
+  "outputs_sha256": {
+    "matched_single_neuron_responses.png": "ffbbe5d35abba53138130badfc70f345c574b93edcdda1eb912daa5100c131ba",
+    "matched_single_neuron_responses.pdf": "9364d2290d3882e683efa4a821173d80f2fedfc14b3cac30bd3b3e2ee18928c1",
+    "matched_single_neuron_responses.svg": "bb8fd571ee8b99498fcf7283e4021f0777083f664309401a8c982afd969ad769"
+  }
+}

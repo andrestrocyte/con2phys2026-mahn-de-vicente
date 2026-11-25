@@ -1,0 +1,22 @@
+# Raw data (29 GB, password-protected download) never goes into git
+data/
+*.npy
+*.mat
+*.nwb
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large intermediate results
+cache/
+
+# Editors / OS
+.vscode/*
+!.vscode/settings.json
+.idea/
+Thumbs.db
+.DS_Store

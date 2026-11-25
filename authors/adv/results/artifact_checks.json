@@ -1,0 +1,66 @@
+{
+  "micropaper_pages": 7,
+  "questionnaire_pages": 18,
+  "black_text_all_paper_pages": true,
+  "scientific_choices": 15,
+  "personal_rating_selections": 0,
+  "local_html_offline_render": true,
+  "external_html_requests": 0,
+  "desktop_and_mobile_checked": true,
+  "live_jupyter_widget_test": "Changed Q12 to Q5 and regenerated plot and paired table on loopback JupyterLab.",
+  "notebooks": [
+    {
+      "notebook": "01_recordings_and_events.ipynb",
+      "executed_cells": 10,
+      "static_figures": 5,
+      "interactive_controls": 2
+    },
+    {
+      "notebook": "02_coupling_and_timescales.ipynb",
+      "executed_cells": 10,
+      "static_figures": 4,
+      "interactive_controls": 1
+    },
+    {
+      "notebook": "03_decoding_and_population_structure.ipynb",
+      "executed_cells": 10,
+      "static_figures": 3,
+      "interactive_controls": 1
+    },
+    {
+      "notebook": "04_weigh_the_evidence.ipynb",
+      "executed_cells": 7,
+      "static_figures": 1,
+      "interactive_controls": 1
+    },
+    {
+      "notebook": "05_unit_waveforms_and_firing_rates.ipynb",
+      "executed_cells": 6,
+      "static_figures": 5,
+      "interactive_controls": 1
+    }
+  ],
+  "notebook_cohort_rebuild": {
+    "mice": 18,
+    "question_group_entries": 810,
+    "paired_contrasts": 45,
+    "verified_pdf_choices": 15,
+    "observed_runtime_minutes": 3.0
+  },
+  "unit_distribution_review": {
+    "units": 1449,
+    "mouse_area_groups": 54,
+    "same_Q1_means_verified": true,
+    "additional_quality_filter": false,
+    "waveforms": "unit means on their own best detection channels; physical channel ID unavailable",
+    "interactive_inspector_test": "Changed mouse and area, checked cluster membership and invoked redraw."
+  },
+  "q09_answer_revision": {
+    "selected_area": 1,
+    "packet_pages": 4,
+    "form_fields_checked": true,
+    "rendered_all_packet_pages": true,
+    "all_other_form_field_values_preserved": true,
+    "inference": "Extracellular firing-output and spectral proxies, with cell-sampling caveat."
+  }
+}

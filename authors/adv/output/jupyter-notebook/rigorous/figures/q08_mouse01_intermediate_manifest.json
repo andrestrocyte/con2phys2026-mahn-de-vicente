@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Theta and one unit per area",
+      "x": "Recording clock (s)",
+      "y": "Theta z-score + offset"
+    },
+    "panel2": {
+      "title": "Full-session narrowband phase",
+      "x": "LFP phase at spike (radians)",
+      "y": "Density"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q08_mouse01_intermediate.pdf": "635653a1a2d94904c54c67540284608826d2bc2cb149a987d80792bce70efcfd",
+    "q08_mouse01_intermediate.png": "ae4478d1349223cbee3975d9ce352f9bc436e9d42ebfe9a202663bd21d9e0d5f",
+    "q08_mouse01_intermediate.svg": "bf81ecd4cf3628b414174921e34f7eb88ef5f90f7d026770e638652963c6f442",
+    "q08_mouse01_intermediate_plot_data.npz": "ed8b5a1cf313192550d862b490ba1d4830f7d15cbe97b52830a713c2185d8c71"
+  }
+}

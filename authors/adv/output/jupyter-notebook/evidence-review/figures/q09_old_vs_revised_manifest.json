@@ -1,0 +1,37 @@
+{
+  "figure_inches": [
+    6.75,
+    2.56
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_script_sha256": "a91ee8059c9dbf5fde48be640494b26487b316e0737a347d0c5b7023509c302c",
+  "inputs": {
+    "results/rigorous/per_mouse.csv": "302d0b2b14436ca17f25951f56be5702ef96fdec1d8b01475d6afcb757346f7d",
+    "results/rigorous/spike_metrics/m01.json": "3211c1ff75df6156977cb7b3f071f7b2f1af94b858bbe809c0358f8791a144fa",
+    "results/rigorous/spike_metrics/m02.json": "95e54e0c552147f8eb7846705f705196028a9015d7537c479027d91750b3f45a",
+    "results/rigorous/spike_metrics/m03.json": "454a3c1cd4bea276f6f30e6ed1ad1d3cb3275a4597d63b1c0341eb84f6e6d0c3",
+    "results/rigorous/spike_metrics/m04.json": "ffe3890899b59ea177186d827fe51f253201f5a058f079c21fd32076ab194f9a",
+    "results/rigorous/spike_metrics/m05.json": "ead414bf76114a443e5e958828561fa83977ffbc6ebf35eeb78084c8de8096f6",
+    "results/rigorous/spike_metrics/m06.json": "9f62b144811b20aa795d3318e67b4980a523a4267014673da0a62a8293b3fefc",
+    "results/rigorous/spike_metrics/m07.json": "e586e512f975a46f2e9777696f974ff61eeb8b4b8fe6bbc102ad71fbce72179b",
+    "results/rigorous/spike_metrics/m08.json": "ad28313b5ef90b23127bd67bc7afb653129366402723f8949b06ac3083fc9c24",
+    "results/rigorous/spike_metrics/m09.json": "d1faf485bfb0c22155b173617018047993505f92d880fbf724dcce8a574e4646",
+    "results/rigorous/spike_metrics/m10.json": "b1ee26742f651fafde27e0bed79c5620c2915f62e2dbb2ac435316334207aa38",
+    "results/rigorous/spike_metrics/m11.json": "52ef7f4a87e85225c0f31927f056bc4c42f66b7bbc336d898fceabc3b32e5521",
+    "results/rigorous/spike_metrics/m12.json": "c8c108908e9477890fb775b6cbde672e574065e4c5e88578ca28e329d88cce77",
+    "results/rigorous/spike_metrics/m13.json": "b1816e3db602e96f50a6c02a7fd5002e563730f033249bc60063b028d3f53d05",
+    "results/rigorous/spike_metrics/m14.json": "208793f9db37061cb3f8f76ac2a7becbd4254a1f9360227584db6eb189ba3f1f",
+    "results/rigorous/spike_metrics/m15.json": "22cc2ad4d341dac3b1fc195b81efe729f1cc5d7c859481048423abf972d64f9a",
+    "results/rigorous/spike_metrics/m16.json": "81943c7539084521bc076d3de34793eca57c2fa76c7d5daacb256f86b1207f46",
+    "results/rigorous/spike_metrics/m17.json": "063a40ddc96a547ffa274a3b963f3ad235160110ef5673c66feaa3999f415cbe",
+    "results/rigorous/spike_metrics/m18.json": "b02309c4a6070d9e4f0521d45c8969317359b12633c0624eaf148d09072642b7",
+    "results/rigorous/summary.json": "da89ebbe3646714082f38045b3c013ffdc5c6070c7c1295fba9ece02401dc14e",
+    "results/summary.json": "0209761be83c93ecc191ea6fd93451b8e451293341c04746bf406ddd1fa3fe32"
+  },
+  "outputs": {
+    "q09_old_vs_revised_plot_data.csv": "16b6c9567726f4d837df1e0b633912d17756f8b6febdf5d9edaf0cec68d294a4",
+    "q09_old_vs_revised.png": "296a881f4f640c3fd4d8eb3784d4f1211eeb2c68283eaf51469bfc6c7d343f87",
+    "q09_old_vs_revised.pdf": "ed4ae16f995123b0c1c2cb8f188955c3f4dd0b70db2bf742718b7ef8fc3e47b5",
+    "q09_old_vs_revised.svg": "413aa435b9af8dee66c312bf6babbc3007acdc73daae0aa432f29108a7288d1e"
+  }
+}

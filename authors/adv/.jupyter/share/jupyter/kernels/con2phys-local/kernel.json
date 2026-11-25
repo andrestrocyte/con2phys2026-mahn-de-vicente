@@ -1,0 +1,1 @@
+{"argv":["/Users/deviandr/miniforge3/envs/lfp/bin/python","-m","ipykernel_launcher","-f","{connection_file}"],"display_name":"CON²PHYS · local LFP","language":"python","env":{"OPENBLAS_NUM_THREADS":"1","OMP_NUM_THREADS":"1","VECLIB_MAXIMUM_THREADS":"1"}}

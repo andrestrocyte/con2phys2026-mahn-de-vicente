@@ -1,0 +1,166 @@
+{
+  "primary": [
+    {
+      "condition": "full_epoch",
+      "epoch": 0,
+      "segment": "Before stimulus",
+      "mean_accuracy": 47.124062667584624,
+      "ci95_low": 42.98160374920707,
+      "ci95_high": 50.958617879410504,
+      "mean_chance": 45.370370370370374,
+      "mice": 18
+    },
+    {
+      "condition": "full_epoch",
+      "epoch": 1,
+      "segment": "Stimulus to outcome",
+      "mean_accuracy": 67.81757012053966,
+      "ci95_low": 61.64984632465797,
+      "ci95_high": 73.5261791756008,
+      "mean_chance": 45.370370370370374,
+      "mice": 18
+    },
+    {
+      "condition": "full_epoch",
+      "epoch": 2,
+      "segment": "After outcome",
+      "mean_accuracy": 61.44276509292825,
+      "ci95_low": 55.58814433769577,
+      "ci95_high": 66.8677567592746,
+      "mean_chance": 45.370370370370374,
+      "mice": 18
+    }
+  ],
+  "conditions": {
+    "full_epoch": {
+      "means": [
+        47.124062667584624,
+        67.81757012053966,
+        61.44276509292825
+      ],
+      "during_minus_after": {
+        "condition": "full_epoch",
+        "first_epoch": 1,
+        "second_epoch": 2,
+        "mean_difference_pp": 6.374805027611426,
+        "ci98_33_low": 1.949833617474902,
+        "ci98_33_high": 11.273005681531309,
+        "mice_first_higher": 15,
+        "paired_t_p": 0.005678273067442624,
+        "bonferroni_t_p": 0.01703481920232787
+      }
+    },
+    "matched_within_trial": {
+      "means": [
+        47.61031725850683,
+        63.253435021069485,
+        66.3641070686561
+      ],
+      "during_minus_after": {
+        "condition": "matched_within_trial",
+        "first_epoch": 1,
+        "second_epoch": 2,
+        "mean_difference_pp": -3.110672047586603,
+        "ci98_33_low": -7.243636821807887,
+        "ci98_33_high": 0.9622474182184385,
+        "mice_first_higher": 6,
+        "paired_t_p": 0.09795835791486948,
+        "bonferroni_t_p": 0.2938750737446084
+      }
+    },
+    "duration_only": {
+      "means": [
+        45.40931533838854,
+        55.784726861749576,
+        49.169617803463495
+      ],
+      "during_minus_after": {
+        "condition": "duration_only",
+        "first_epoch": 1,
+        "second_epoch": 2,
+        "mean_difference_pp": 6.6151090582860785,
+        "ci98_33_low": 0.2659553865713733,
+        "ci98_33_high": 14.2326060582323,
+        "mice_first_higher": 12,
+        "paired_t_p": 0.04370304836660781,
+        "bonferroni_t_p": 0.1311091450998234
+      }
+    },
+    "shifted_labels": {
+      "means": [
+        45.14388799157499,
+        44.7865462491105,
+        45.009614831677396
+      ],
+      "during_minus_after": {
+        "condition": "shifted_labels",
+        "first_epoch": 1,
+        "second_epoch": 2,
+        "mean_difference_pp": -0.2230685825669004,
+        "ci98_33_low": -0.8801928308347248,
+        "ci98_33_high": 0.47929675641438957,
+        "mice_first_higher": 7,
+        "paired_t_p": 0.4569696259917895,
+        "bonferroni_t_p": 1
+      }
+    },
+    "common_labels": {
+      "means": [
+        52.13928082468129,
+        72.93828265129602,
+        66.97681604335382
+      ],
+      "during_minus_after": {
+        "condition": "common_labels",
+        "first_epoch": 1,
+        "second_epoch": 2,
+        "mean_difference_pp": 5.9614666079422145,
+        "ci98_33_low": 2.1435246191842903,
+        "ci98_33_high": 9.459373869596316,
+        "mice_first_higher": 16,
+        "paired_t_p": 0.0017437711043102981,
+        "bonferroni_t_p": 0.005231313312930894
+      }
+    },
+    "full_200ms_subset": {
+      "means": [
+        47.593529283854316,
+        66.86061632708513,
+        61.10261177031637
+      ],
+      "during_minus_after": {
+        "condition": "full_200ms_subset",
+        "first_epoch": 1,
+        "second_epoch": 2,
+        "mean_difference_pp": 5.758004556768768,
+        "ci98_33_low": 1.7743714770012295,
+        "ci98_33_high": 9.97990016303549,
+        "mice_first_higher": 16,
+        "paired_t_p": 0.005304700491796639,
+        "bonferroni_t_p": 0.015914101475389915
+      }
+    },
+    "fixed_200ms": {
+      "means": [
+        46.245806949618014,
+        55.204322959497624,
+        67.13134436109118
+      ],
+      "during_minus_after": {
+        "condition": "fixed_200ms",
+        "first_epoch": 1,
+        "second_epoch": 2,
+        "mean_difference_pp": -11.927021401593562,
+        "ci98_33_low": -17.546997390007544,
+        "ci98_33_high": -6.832595344119169,
+        "mice_first_higher": 1,
+        "paired_t_p": 8.522420894882144e-05,
+        "bonferroni_t_p": 0.00025567262684646436
+      }
+    }
+  },
+  "interpretation": "Full-epoch population decoding favors stimulus-to-outcome. Original within-trial exposure matching changes the largest mean to after-outcome without clearly separating that pair. In an exploratory fixed 200 ms analysis, after-outcome exceeds stimulus-to-outcome by 11.93 pp (paired 98.33% CI 6.83 to 17.55); full segments on the identical trial subset still favor stimulus-to-outcome. The ranking is conditional on the readout window, which changes both exposure and temporal coverage.",
+  "balanced_accuracy": "Mean recall across observed C codes, then equal mean over mice. Chance is 1/K per mouse, not always 50%.",
+  "sparse_labels": "Five mice have a rare C=1 code, with counts 7,13,3,5,1; one held-out example cannot support learning its own class.",
+  "causality": "Predictability does not identify the biological meaning of C or prove dedicated/causal representation."
+}

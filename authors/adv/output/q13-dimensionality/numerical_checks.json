@@ -1,0 +1,35 @@
+{
+  "reconstructed_mouse_area_estimates": 54,
+  "maximum_absolute_reconstruction_error": 0.0,
+  "ensemble_draws": 864,
+  "eigenvalue_and_trace_formulas_agree": true,
+  "cohort_means_and_intervals_match": true,
+  "all_three_adjusted_contrasts_match": true,
+  "matched_units_range": [
+    5,
+    12
+  ],
+  "area1_exceeds_area2_mice": 18,
+  "area1_exceeds_area3_mice": 17,
+  "example": {
+    "1": {
+      "dimension": 11.399585909935972,
+      "units": 12,
+      "raw_units": 52,
+      "offdiagonal_rms": 0.06919656835897954
+    },
+    "2": {
+      "dimension": 8.814395611846521,
+      "units": 12,
+      "raw_units": 32,
+      "offdiagonal_rms": 0.18126055627321497
+    },
+    "3": {
+      "dimension": 9.951083785267961,
+      "units": 12,
+      "raw_units": 49,
+      "offdiagonal_rms": 0.13681400794405493
+    }
+  },
+  "scope": "Q13 recomputed from retained spike times, trial clocks and original seeded ensembles; other questions not recomputed"
+}

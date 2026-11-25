@@ -1,0 +1,25 @@
+{
+  "description": "Signed 100 ms spike-count correlations. Upper triangle uses 5 s blocks, lower triangle the full recording. Colours saturate at \u00b10.4. Examples selected by mouse ID (01, 09, 18).",
+  "size_inches": [
+    6.75,
+    7.0
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "inputs_sha256": {
+    "source/derived_inputs/m01.npz": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+    "results/m01.json": "e404c2dda4440bd18c0aa17cde869f87a00bfb84a6e253f7e1909713829a4dd8",
+    "source/derived_inputs/m09.npz": "ffb661154aa29061a4b1637ed5c90690f65aa64dba3aeb075157d1fe9c2c95f1",
+    "results/m09.json": "5e136ea48e701d17acb7cdb1184e058bd2937cdb63b2533cc381bc7bfcb93331",
+    "source/derived_inputs/m18.npz": "b8992959b86804db10c780ee93ee7c29637060d1ff46c0ca54eaa48138c5919b",
+    "results/m18.json": "60d61732ee48c6a676680837ba4f0a623bd037f7cae6f44a6c8ae91996c6e45c",
+    "output/q04-correlations/example_neuron_pairs.csv": "14a2ba96fc37eacea36eb7be2fecabee1f2edbd4ecf612336a42443d1f04fca8",
+    "analysis/spikes.py": "903418caace5956d9c02d3203440b89445b7ef821a1f26b43ddfe07b7f7ea125",
+    "analysis/ripple_plot_style.py": "ba90181653dbe8adb5a3ee728e746d77f813fd33ac71f056f065920430b31605"
+  },
+  "script_sha256": "c3afb978f25dc9cf60ccf9f128f888fcdca17c988ca8b96d1fcd2c00c6c21cdd",
+  "outputs_sha256": {
+    "example_matrices.png": "291e6058d4163c8e7cbb893bfbdd4f31e63b85a4852e1962f47b6b646b4180aa",
+    "example_matrices.pdf": "fc8eddc3f7baf05f764d84300d64ed29a4d3d1e90d3b6aba5edd6c29d3efc551",
+    "example_matrices.svg": "ad6ff166c355e848515dd4fb535d47ba053a2547a831380da681d0ce07d5759a"
+  }
+}

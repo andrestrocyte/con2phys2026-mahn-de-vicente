@@ -1,0 +1,76 @@
+{
+  "version": "q3-lfp-independent-v1",
+  "seed": 1162026,
+  "primary_band_hz": [
+    80,
+    200
+  ],
+  "sensitivity_bands_hz": [
+    [
+      80,
+      150
+    ],
+    [
+      100,
+      180
+    ],
+    [
+      120,
+      200
+    ]
+  ],
+  "envelope_smoothing_ms": 4,
+  "envelope_boundary_robust_z": 2,
+  "envelope_peak_robust_z": 5,
+  "merge_gap_ms": 8,
+  "duration_ms": [
+    20,
+    150
+  ],
+  "clock_guard_s": 2,
+  "raw_spectrum_window_ms": 256,
+  "dpss_NW": 1.5,
+  "dpss_tapers": 2,
+  "raw_peak_prominence_db": 3,
+  "raw_peak_max_width_hz": 60,
+  "raw_peak_local_background_ratio": 2,
+  "lfp_control_lags_s": [
+    -1.5,
+    -1.25,
+    -1,
+    -0.75,
+    -0.5,
+    0.5,
+    0.75,
+    1,
+    1.25,
+    1.5
+  ],
+  "minimum_full_cycles": 4,
+  "maximum_cycle_period_cv": 0.35,
+  "cycle_frequency_tolerance_fraction": 0.25,
+  "spike_window_ms": 50,
+  "control_grid_ms": 50,
+  "match_task_labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "match_phase": true,
+  "match_phase_position_bins": 3,
+  "match_pre_activity_quartile": true,
+  "pre_activity_interval_ms": [
+    -250,
+    -50
+  ],
+  "maximum_control_distance_s": 300,
+  "maximum_controls": 32,
+  "minimum_controls": 8,
+  "control_exclusion_around_accepted_event_s": 0.15,
+  "spike_increase_quantile": 0.9,
+  "peth_bin_ms": 20,
+  "phase_jitters": 100,
+  "minimum_spikes_for_unit_PPC": 20,
+  "phase_caveat": "Phase interpolation cannot recover information lost by 500 Hz LFP sampling.",
+  "interpretation": "Oscillatory ripple-band candidates; no anatomical or physiological identity is established."
+}

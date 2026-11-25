@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "results",
+      "runtimeExecutable": "C:/Users/mahnmath/.conda/envs/con2phys/python.exe",
+      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "results"],
+      "port": 8765
+    }
+  ]
+}

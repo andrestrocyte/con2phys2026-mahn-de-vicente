@@ -1,0 +1,2 @@
+# Matplotlib writes multiline vector paths with a space before each line break.
+docs/**/*.svg linguist-generated=true whitespace=-blank-at-eol

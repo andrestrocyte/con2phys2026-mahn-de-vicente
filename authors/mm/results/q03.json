@@ -1,0 +1,109 @@
+{
+  "question": 3,
+  "answer": 3,
+  "top": 3,
+  "runner_up": 1,
+  "diff_ci_top_vs_runner_up": [
+    0.2518948318638516,
+    1.2072037412954548
+  ],
+  "p_top_ranked_first": 0.9987,
+  "units": "valid 110-140 Hz events per min",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 1.1020144555964042,
+      "ci_low": 0.7529431988088582,
+      "ci_high": 1.5158610489291142
+    },
+    {
+      "area": 2.0,
+      "mean": 0.48375411266328866,
+      "ci_low": 0.282788029361799,
+      "ci_high": 0.7295907270883679
+    },
+    {
+      "area": 3.0,
+      "mean": 1.839742601795871,
+      "ci_low": 1.4370957721690512,
+      "ci_high": 2.252355094001543
+    }
+  ],
+  "method": "FILTERING PROBLEM: the provided LFP (500 Hz) was low-pass filtered near 100 Hz before release. Above ~150 Hz the Welch spectra are a flat noise floor identical in all three areas (median 150-200 Hz PSD differs only 1.03x between areas vs 21x at 60-90 Hz), so the classic 150-250 Hz ripple band cannot be analysed. We therefore detected ripple-like events in the attenuated but still neural 110-140 Hz band: superlet transform (Moca et al. 2021; c1 = 3, order 5) of the channel with the highest 110-140 Hz power per mouse and area, power whitened per frequency (z-score); candidate = mean 110-140 Hz power > 3 SD for >= 15 ms; valid if narrowband (110-140 Hz power > 3x the 70-90 Hz power) and with a concurrent sharp wave (low-pass LFP 100-200 um away, |z| > 3). Density = valid events per minute over the whole recording. Mean of mouse means, bootstrap 95% CI over mice. LFP after a quality screen: channels whose spectrum deviates from their probe neighbours or that correlate poorly with them were removed (robust z beyond 5), mouse 2 (all areas) and area 1 of mouse 13 were excluded (poor neighbour correlation throughout), and each mouse's own mains peaks (50/100 Hz or 60/120 Hz) were removed with a zero-phase notch (Q = 30). The answer thus rests on fast ripple-band activity below the canonical ripple frequency and should be read with this caveat.",
+  "checks": {
+    "gate_150_200_no_neural_signal": true,
+    "gate_median_psd_by_area": {
+      "psd_60_90": {
+        "1": 1.51289,
+        "2": 4.72492,
+        "3": 31.99161
+      },
+      "psd_100_130": {
+        "1": 0.12228,
+        "2": 0.17751,
+        "3": 0.83211
+      },
+      "psd_150_200": {
+        "1": 0.01656,
+        "2": 0.01701,
+        "3": 0.01665
+      }
+    },
+    "gate_area_spread_60_90": 21.15,
+    "gate_area_spread_150_200": 1.027,
+    "candidates_answer": "Not enough data / no differences",
+    "candidates_per_min": {
+      "1": 10.315,
+      "2": 9.721,
+      "3": 9.125
+    },
+    "valid_coincident_all_areas_fraction": {
+      "1": 0.234,
+      "2": 0.238,
+      "3": 0.115
+    },
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": 0.61818,
+        "ci_low": 0.37251,
+        "ci_high": 0.90364,
+        "p_boot": 0.0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": -0.73997,
+        "ci_low": -1.2072,
+        "ci_high": -0.25189,
+        "p_boot": 0.0026
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -1.35815,
+        "ci_low": -1.80746,
+        "ci_high": -0.89727,
+        "p_boot": 0.0
+      }
+    ],
+    "lmm": {
+      "contrast": "3 - 1",
+      "estimate": 0.7472764839944754,
+      "ci": [
+        0.3166541829260827,
+        1.1778987850628682
+      ],
+      "p": 0.0006708934107985147,
+      "answer": 3,
+      "group_means": {
+        "1": 1.092466117801396,
+        "2": 0.48375411266328894,
+        "3": 1.8397426017958713
+      },
+      "nested_mouse_x_group": false,
+      "converged": true
+    }
+  }
+}

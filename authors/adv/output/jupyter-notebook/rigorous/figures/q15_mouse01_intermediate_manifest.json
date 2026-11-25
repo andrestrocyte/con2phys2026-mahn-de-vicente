@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Five samples of one ordinal pattern",
+      "x": "Recording clock (s)",
+      "y": "Scaled LFP + offset"
+    },
+    "panel2": {
+      "title": "Channel-mean entropy across delays",
+      "x": "Spacing within a pattern (ms)",
+      "y": "Normalized entropy"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q15_mouse01_intermediate.pdf": "dee9bb85d9ed964e57286b551562aba85681d26a6c9a002067091766ec24c62e",
+    "q15_mouse01_intermediate.png": "fe764d6726e92fa699b3d0ef65464b8f493deb9afd53a588af0fd11731b368e8",
+    "q15_mouse01_intermediate.svg": "97f2436212d5fe4ed144baabd518a973930b8af97eccd4fdac2bed154b322d15",
+    "q15_mouse01_intermediate_plot_data.npz": "bd5f9609e6445f62334d535b14f7691d4d29e88035798ded40a5f2030e5e8b1f"
+  }
+}

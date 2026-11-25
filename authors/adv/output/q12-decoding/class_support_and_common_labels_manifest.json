@@ -1,0 +1,62 @@
+{
+  "figure": "class_support_and_common_labels",
+  "caption": "Left: all complete-trial C-label counts; color is log-scaled for display while cells give exact counts. Right: within-mouse change in balanced accuracy after restricting to the two common codes, with equal-mouse means and 95% bootstrap intervals. The common-label condition has a 50% chance level for every mouse, unlike the original mixed two-/three-class cohort. Filtering out rare-code trials also moves cross-validation block boundaries; this is a sensitivity analysis, not a pure correction of class weighting. Fold-level training and test label supports are retained separately.",
+  "size_inches": [
+    7.6,
+    5.7
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "script_sha256": "7243877391b51f2a2e049c6f3a75e9f7b46b41dc54af133626b028d303906f9e",
+  "inputs_sha256": {
+    "source/derived_inputs/m01.npz": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+    "source/trials/m01.csv": "630e1cbdabc0d775c96e1538f497a7dc243ec96c1bf60b95b7feb3c589f475fc",
+    "source/derived_inputs/m02.npz": "bc7a4dac05c447487b7b034d567128261e64b3eb968c0322c6bde2150535dfb7",
+    "source/trials/m02.csv": "09f8869005c61805dc2e9a673c276d87b215a4831e94106e638ae9d635ab816f",
+    "source/derived_inputs/m03.npz": "469fa1755aaf7cd35919d0cf28c533f19ae528949f1fdd0047301c8135b9540a",
+    "source/trials/m03.csv": "b18fe0168732e43672d086830356dfb4c07c82a2c82ab893c092b1a427a7db74",
+    "source/derived_inputs/m04.npz": "f99cd3fef3a1c08e6408269e194cd5b6a697ad2cd79d25d497caa49bcf0a65d0",
+    "source/trials/m04.csv": "0c9f3c7dc8a381b55e0df3652bb691bb7ad11c199c4cd33bfcc2944931048e06",
+    "source/derived_inputs/m05.npz": "98244598dbd8595f80ae8e7770c1682b5159f6714b933b52b253dd1cd8915a20",
+    "source/trials/m05.csv": "b435d9738b35e60b0cd71862598f77a7e1f0d5532383db97991c3d112c208030",
+    "source/derived_inputs/m06.npz": "63ed1ffaf7b64820258008564191ec4b6dc7cb6249293f3f7d9037523859caae",
+    "source/trials/m06.csv": "97cbe626c19a0c4963bcc2b5ffd0c47b6b47a177e329ded1ed397d04b839bedd",
+    "source/derived_inputs/m07.npz": "6fd9c0535158fa3b6f95531c296571d0dfe96d3d8047f954ea7c7464b029480b",
+    "source/trials/m07.csv": "a88a587b27bab03c4c11455d290ddbe6d8f1d43d27bd4bf538b758b336298150",
+    "source/derived_inputs/m08.npz": "9c683948a5df4b5e91e32e7c00637279ddaa22dd9ff775a4387a0065938bdf3f",
+    "source/trials/m08.csv": "4246574134b8cf2d32624d1a7402e4c9a945f1cc6f39236a4262218ddb7f7ca9",
+    "source/derived_inputs/m09.npz": "ffb661154aa29061a4b1637ed5c90690f65aa64dba3aeb075157d1fe9c2c95f1",
+    "source/trials/m09.csv": "010810b19f3ff2da91c06a7763f5182773549a046d8fa0cac36a0ab99b01aaaa",
+    "source/derived_inputs/m10.npz": "e38728e774b35a3811db45a3f241234364ef835212ff7dd31c37b089dd496f98",
+    "source/trials/m10.csv": "af276359e899e491d72fff43a6c45a39a0b10f8c4aa74cd5b71f0b3e0c8e7a13",
+    "source/derived_inputs/m11.npz": "e12fca33967862ec5849e1b6bb263dfb7056459b05a62196f398de2b27955529",
+    "source/trials/m11.csv": "3e10d2a2c96f1403f03b801b7c56c4d6a332de883202fefa49004966695b36f1",
+    "source/derived_inputs/m12.npz": "921627e7862342fba74909eeb77021fe1d659a076541be0e9cce31f269550540",
+    "source/trials/m12.csv": "72d038c1c3c81b6f65cf04e0559f3bd6ec669c44edee81beeb366cd0d540b189",
+    "source/derived_inputs/m13.npz": "4534fbcc29ee5177c36c3dd93c34804878359d274cf6648e2ae4ecb72b1029c3",
+    "source/trials/m13.csv": "ddba0c115c59f458470f0c7447805f4b3ea48edd536d64bf2330a18acdc566ff",
+    "source/derived_inputs/m14.npz": "66fc6a7ad8444302dd438b3d3f870ed4f552face48ac39666190f83bfea9bda9",
+    "source/trials/m14.csv": "c3e218b42248347434a42bc2276fc95a1551b4b8e4c45e524f2f144cf82d6610",
+    "source/derived_inputs/m15.npz": "b14d2d1ede257d141875127bc009f64955b2f42d44429baa4afea59a171d74a5",
+    "source/trials/m15.csv": "fe6ea72d5e90564858e3662ea3ffb6bf71208bb46337b5c3c7d3af008cc30c21",
+    "source/derived_inputs/m16.npz": "81e02a016a6183efe9e83a0ab76eb6a22060ec7f9d679d70cdad39de1e8d1ab7",
+    "source/trials/m16.csv": "7f71cfc8cc2b81a71d98a350f2a3af1ceb2fd266fd42c31d58c7775b69fbbcb4",
+    "source/derived_inputs/m17.npz": "944fdba1fd06fb9469cb0db616c11ec8560f49f83ad87193f86f56600f54d25b",
+    "source/trials/m17.csv": "a4f4e4b9a8ec7159b5d174209b3bf058df7c75367920ee6b28912b147b578a42",
+    "source/derived_inputs/m18.npz": "b8992959b86804db10c780ee93ee7c29637060d1ff46c0ca54eaa48138c5919b",
+    "source/trials/m18.csv": "e84a62e577d2ac4e6cc946a66af405555c6952fd5ad3ae4f88bb6ff504596807",
+    "analysis/spikes.py": "903418caace5956d9c02d3203440b89445b7ef821a1f26b43ddfe07b7f7ea125",
+    "analysis/summarize.py": "b4bf8341ec75fed338df3b9cc8f1fa24a772a66a0748d62a1d64e4d747bdae31",
+    "results/summary.json": "0209761be83c93ecc191ea6fd93451b8e451293341c04746bf406ddd1fa3fe32"
+  },
+  "tables_sha256": {
+    "class_support.csv": "dff4fbcd3cfde1a74359c67168eb1e930bf2bd4e9f10015004b232a314179785",
+    "scores_by_mouse.csv": "ba74cff085b5107251c29f994dfc9ea780d9732ccca0246b68aa50ca5e69333b",
+    "fold_label_support.csv": "0384cc05d32f1c3796fb489271563014f2fe6998ad41be22c2483bdbe9d8f9c7"
+  },
+  "outputs_sha256": {
+    "class_support_and_common_labels.png": "7c20d1127dc256b46f58d44e46310d879066d8dd0f8d140d77a309d4f8b37919",
+    "class_support_and_common_labels.pdf": "86073618db82160b1a423839f44e967a50030435a79861e8472c95674a05a539",
+    "class_support_and_common_labels.svg": "2b2ab06c095d1c349642a46aa0ef6a8ba2ea7830933820a00c358c2c7e072886"
+  }
+}

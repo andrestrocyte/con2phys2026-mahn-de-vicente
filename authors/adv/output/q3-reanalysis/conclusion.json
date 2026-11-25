@@ -1,0 +1,67 @@
+{
+  "primary_band_hz": [
+    80,
+    200
+  ],
+  "rates": [
+    {
+      "band": "80-200",
+      "area": 1,
+      "mean": 2.7633887271411344,
+      "ci_low": 0.8387396137619116,
+      "ci_high": 5.264408287053116,
+      "mice": 18
+    },
+    {
+      "band": "80-200",
+      "area": 2,
+      "mean": 1.2950388080177349,
+      "ci_low": 0.6456038884137921,
+      "ci_high": 2.4582333345085754,
+      "mice": 18
+    },
+    {
+      "band": "80-200",
+      "area": 3,
+      "mean": 1.0363937454239829,
+      "ci_low": 0.8156857032599534,
+      "ci_high": 1.326502799325061,
+      "mice": 18
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "band": "80-200",
+      "area_a": 1,
+      "area_b": 2,
+      "mean_difference": 1.4683499191233997,
+      "ci_low": -0.016122910765996347,
+      "ci_high": 4.249316750876727,
+      "mice": 18,
+      "confidence": 0.9833333333333333
+    },
+    {
+      "band": "80-200",
+      "area_a": 1,
+      "area_b": 3,
+      "mean_difference": 1.7269949817171515,
+      "ci_low": -0.35203332847279695,
+      "ci_high": 4.753880819419721,
+      "mice": 18,
+      "confidence": 0.9833333333333333
+    },
+    {
+      "band": "80-200",
+      "area_a": 2,
+      "area_b": 3,
+      "mean_difference": 0.25864506259375186,
+      "ci_low": -0.5597644037998981,
+      "ci_high": 1.9119718133038741,
+      "mice": 18,
+      "confidence": 0.9833333333333333
+    }
+  ],
+  "scientific_conclusion": "No clear regional winner under the revised primary analysis; physiological ripple identity remains unvalidated.",
+  "interpretation": "A consistent highest mean across parameter variants is not proof of a population difference or event identity.",
+  "original_questionnaire": "Retained as the original draft; this supplement records the revised interpretation."
+}

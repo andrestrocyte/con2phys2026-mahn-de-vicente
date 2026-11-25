@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Two Area 2 spike-count series",
+      "x": "Recording clock (s)",
+      "y": "Spikes per 100 ms"
+    },
+    "panel2": {
+      "title": "After subtracting 5 s means, r = -0.08",
+      "x": "Unit 1 residual count",
+      "y": "Unit 2 residual count"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q04_mouse01_intermediate.pdf": "5715e3bf88043e4e8efc52299f6b137a753483eaa27cc701fb068655491744d8",
+    "q04_mouse01_intermediate.png": "f04f5258626be3ae3122680b502fe5d994f4ad807c383a8625401ba01f2374fe",
+    "q04_mouse01_intermediate.svg": "46b84d59b835694c669d1b74600dc9a22462a625f3619cb65778af6d10175ee6",
+    "q04_mouse01_intermediate_plot_data.npz": "a3b9ab5cf56ad561749ec36973d1422e92a72d7399d7463a48748aec59fad2f4"
+  }
+}

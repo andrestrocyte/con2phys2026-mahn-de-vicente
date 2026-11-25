@@ -1,0 +1,122 @@
+{
+  "configuration": {
+    "version": "q3-lfp-independent-v1",
+    "seed": 1162026,
+    "primary_band_hz": [
+      80,
+      200
+    ],
+    "sensitivity_bands_hz": [
+      [
+        80,
+        150
+      ],
+      [
+        100,
+        180
+      ],
+      [
+        120,
+        200
+      ]
+    ],
+    "envelope_smoothing_ms": 4,
+    "envelope_boundary_robust_z": 2,
+    "envelope_peak_robust_z": 5,
+    "merge_gap_ms": 8,
+    "duration_ms": [
+      20,
+      150
+    ],
+    "clock_guard_s": 2,
+    "raw_spectrum_window_ms": 256,
+    "dpss_NW": 1.5,
+    "dpss_tapers": 2,
+    "raw_peak_prominence_db": 3,
+    "raw_peak_max_width_hz": 60,
+    "raw_peak_local_background_ratio": 2,
+    "lfp_control_lags_s": [
+      -1.5,
+      -1.25,
+      -1,
+      -0.75,
+      -0.5,
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5
+    ],
+    "minimum_full_cycles": 4,
+    "maximum_cycle_period_cv": 0.35,
+    "cycle_frequency_tolerance_fraction": 0.25,
+    "spike_window_ms": 50,
+    "control_grid_ms": 50,
+    "match_task_labels": [
+      "A",
+      "B",
+      "C"
+    ],
+    "match_phase": true,
+    "match_phase_position_bins": 3,
+    "match_pre_activity_quartile": true,
+    "pre_activity_interval_ms": [
+      -250,
+      -50
+    ],
+    "maximum_control_distance_s": 300,
+    "maximum_controls": 32,
+    "minimum_controls": 8,
+    "control_exclusion_around_accepted_event_s": 0.15,
+    "spike_increase_quantile": 0.9,
+    "peth_bin_ms": 20,
+    "phase_jitters": 100,
+    "minimum_spikes_for_unit_PPC": 20,
+    "phase_caveat": "Phase interpolation cannot recover information lost by 500 Hz LFP sampling.",
+    "interpretation": "Oscillatory ripple-band candidates; no anatomical or physiological identity is established."
+  },
+  "input_sha256": {
+    "m01.npz": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+    "m01_lfp.npz": "34da926e0490b42d56f38800e60c72cbda116802eecb8dfd04f7b344f4c5a042",
+    "m02.npz": "bc7a4dac05c447487b7b034d567128261e64b3eb968c0322c6bde2150535dfb7",
+    "m02_lfp.npz": "eb4f7b384f5acdc2504f89d2e6b9f984300aa4e9725779a289430df7b029dc75",
+    "m03.npz": "469fa1755aaf7cd35919d0cf28c533f19ae528949f1fdd0047301c8135b9540a",
+    "m03_lfp.npz": "6064f148ae610482112bfa41a6549e76cefb9e16a5ab312112c7ed1a17388f12",
+    "m04.npz": "f99cd3fef3a1c08e6408269e194cd5b6a697ad2cd79d25d497caa49bcf0a65d0",
+    "m04_lfp.npz": "ed1d94b91277b74d1821a50c9997b7a244608aa4cb2e09d76ceb6f59d2b95128",
+    "m05.npz": "98244598dbd8595f80ae8e7770c1682b5159f6714b933b52b253dd1cd8915a20",
+    "m05_lfp.npz": "a3fe4b19f6185d6b9e05d3fdddfe95fb97c1e8a4d1edbae02e8c3f5d0d9441e1",
+    "m06.npz": "63ed1ffaf7b64820258008564191ec4b6dc7cb6249293f3f7d9037523859caae",
+    "m06_lfp.npz": "c5e76f21eae03d478a884db87045967b4b82b29e9aa1a5aabb3bcc9389e1f4f0",
+    "m07.npz": "6fd9c0535158fa3b6f95531c296571d0dfe96d3d8047f954ea7c7464b029480b",
+    "m07_lfp.npz": "e0ecbec214ef9d52b09698801b1a0133f89606bbb686b741e89d2d5cd2a2e950",
+    "m08.npz": "9c683948a5df4b5e91e32e7c00637279ddaa22dd9ff775a4387a0065938bdf3f",
+    "m08_lfp.npz": "2291914d36f663fa042daedca630c51300b590223e8d2a19ee9d8eabdfac9560",
+    "m09.npz": "ffb661154aa29061a4b1637ed5c90690f65aa64dba3aeb075157d1fe9c2c95f1",
+    "m09_lfp.npz": "0f5e6ee79c0b1716aa4b9a881fffd708436c831ecb356d95f097a7f092bbaeb6",
+    "m10.npz": "e38728e774b35a3811db45a3f241234364ef835212ff7dd31c37b089dd496f98",
+    "m10_lfp.npz": "a391b82947f8f64dad969dcec59f6ce70277c4c83f079b72377b34b3898dda49",
+    "m11.npz": "e12fca33967862ec5849e1b6bb263dfb7056459b05a62196f398de2b27955529",
+    "m11_lfp.npz": "f21f73a8076cb0d18ad248749d16a7c7bcb5389d3a5a2ba3f31007e5b8332091",
+    "m12.npz": "921627e7862342fba74909eeb77021fe1d659a076541be0e9cce31f269550540",
+    "m12_lfp.npz": "44523d4597cd2f5ebded1717ec2ab4ebe7d30c26cc1e31f26b69ca991f031123",
+    "m13.npz": "4534fbcc29ee5177c36c3dd93c34804878359d274cf6648e2ae4ecb72b1029c3",
+    "m13_lfp.npz": "6a5208247cb4003ed8e91020960f85c7f409322932d4071db3b9a9b7346b9b5a",
+    "m14.npz": "66fc6a7ad8444302dd438b3d3f870ed4f552face48ac39666190f83bfea9bda9",
+    "m14_lfp.npz": "db27c934ecaa7986137b72a6419cde3bc2f746ddce6f72c7faa1dd214b300cef",
+    "m15.npz": "b14d2d1ede257d141875127bc009f64955b2f42d44429baa4afea59a171d74a5",
+    "m15_lfp.npz": "63d55012d7420a94b8318a75dc61c01319fe4768998bc0efe89d8acd3f0c4d6c",
+    "m16.npz": "81e02a016a6183efe9e83a0ab76eb6a22060ec7f9d679d70cdad39de1e8d1ab7",
+    "m16_lfp.npz": "324faec20638745dfc288396be7cca1e02fd9897cca2488466bcd041104f0a25",
+    "m17.npz": "944fdba1fd06fb9469cb0db616c11ec8560f49f83ad87193f86f56600f54d25b",
+    "m17_lfp.npz": "0f774765ddf66885d32d43509bbead296685843fef3e0bd377ac396417e12e8f",
+    "m18.npz": "b8992959b86804db10c780ee93ee7c29637060d1ff46c0ca54eaa48138c5919b",
+    "m18_lfp.npz": "0944f6abfb41b083ffc6249b89c1b9b38aaf98f0e5a79704f501d943525be308"
+  },
+  "analysis_script_sha256": "e3d6ea88547d150e117cb3637b4595d212762e01470d2eb19f892b8b09a6ba54",
+  "injection_script_sha256": "fd20d295214408391a5b327b1de309936e7fc5e3629e7199b1984ef4ed94e976",
+  "plot_script_sha256": "37a6212b5435353fcf19c29e908bd8b8fad85ef0f3a5967ff4af4c5b824d505f",
+  "inference": "Equal mouse means; 10,000 seeded mouse bootstrap samples; paired differences use 98.33% intervals.",
+  "result_scope": "Operational screen-passing ripple-band candidates; physiological identity unverified.",
+  "visual_qa": "All seven final PNGs inspected for legibility, clipping, annotation overlap, and faithful labels. Final updated raw-example and injection plots rechecked. Local gallery references all seven existing figures and contains no external scripts."
+}

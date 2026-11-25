@@ -1,0 +1,85 @@
+{
+  "question": 2,
+  "answer": 3,
+  "top": 3,
+  "runner_up": 2,
+  "diff_ci_top_vs_runner_up": [
+    39401.04901151664,
+    48911.21626992053
+  ],
+  "p_top_ranked_first": 1.0,
+  "units": "\u00b5V\u00b2",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 1156.3575758540733,
+      "ci_low": 928.1295914473143,
+      "ci_high": 1395.4999255330295
+    },
+    {
+      "area": 2.0,
+      "mean": 8632.106995155737,
+      "ci_low": 7158.119171638052,
+      "ci_high": 10074.817975861546
+    },
+    {
+      "area": 3.0,
+      "mean": 52792.151292721,
+      "ci_low": 47342.41401128365,
+      "ci_high": 57960.83292770401
+    }
+  ],
+  "method": "LFP after a quality screen: channels whose spectrum deviates from their probe neighbours or that correlate poorly with them were removed (robust z beyond 5), mouse 2 (all areas) and area 1 of mouse 13 were excluded (poor neighbour correlation throughout), and each mouse's own mains peaks (50/100 Hz or 60/120 Hz) were removed with a zero-phase notch (Q = 30). External reference, 500 Hz. Welch PSD per channel over the whole recording (2 s Hann windows, 50% overlap, median across windows to resist artifacts), integrated over 1\u2013100 Hz (\u00b5V\u00b2). Channels averaged within mouse and area; mean of mouse means with hierarchical bootstrap 95% CI (mice, then channels). Checks: bipolar (neighbour-difference) signal and log10 power.",
+  "checks": {
+    "bipolar_answer": 3,
+    "bipolar_means": {
+      "1": 103.8,
+      "2": 101.7,
+      "3": 1503.9
+    },
+    "log10_answer": 3,
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": -7481.1,
+        "ci_low": -8887.17,
+        "ci_high": -6060.81,
+        "p_boot": 0.0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": -51677.39,
+        "ci_low": -56788.23,
+        "ci_high": -46220.53,
+        "p_boot": 0.0
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -44196.29,
+        "ci_low": -48911.22,
+        "ci_high": -39401.05,
+        "p_boot": 0.0
+      }
+    ],
+    "lmm": {
+      "contrast": "3 - 2",
+      "estimate": 44363.51620127861,
+      "ci": [
+        39867.50072149703,
+        48859.53168106019
+      ],
+      "p": 2.4966796758622288e-83,
+      "answer": 3,
+      "group_means": {
+        "2": 8534.091017506553,
+        "1": 1180.4046125052537,
+        "3": 52897.60721878516
+      },
+      "nested_mouse_x_group": true,
+      "converged": true
+    }
+  }
+}

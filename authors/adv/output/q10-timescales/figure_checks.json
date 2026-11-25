@@ -1,0 +1,25 @@
+{
+  "visual_review": {
+    "surface": "Final exported PNGs viewed with image tool",
+    "figures": [
+      "what_a_timescale_means",
+      "cohort_and_paired_evidence",
+      "why_the_choice_is_conservative"
+    ],
+    "findings": [
+      "No clipped labels, legends, ticks or captions; text bounds also checked against figure canvas.",
+      "Stable area colors and marker shapes across all figures.",
+      "Illustrative normalized exponentials are explicitly distinguished from measured autocovariances.",
+      "Regional 95% and paired 98.33% intervals are labeled separately.",
+      "Unadjusted paired 95% interval and its barely positive lower endpoint remain visible.",
+      "All 18 paired mice are retained; the Mouse 14 omission is labeled sensitivity only."
+    ]
+  },
+  "numerical_review": "All regional means, counts, 95% intervals and three paired 98.33% intervals reproduce saved results. All 54 fit amplitudes were reconstructed conditional on saved tau and offset; R2 agrees to 1.45e-15. Figure output, source-table and script hashes match manifests.",
+  "limits": [
+    "Saved mouse fits and saved autocovariances were checked; raw spike binning was not rerun.",
+    "Five Area 2 fits hit the 1500 ms upper bound and are excluded, matching the original analysis.",
+    "No definitive winner is conditional on the conservative within-question comparison rule; it does not demonstrate regional equivalence."
+  ],
+  "method_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4241138/"
+}

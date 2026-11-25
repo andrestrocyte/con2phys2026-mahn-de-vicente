@@ -1,0 +1,17 @@
+{
+  "figure": "waveforms_mouse_01",
+  "caption": "Mouse 1. Each colored line is a supplied unit-average waveform from that unit's own best detection channel. Top, baseline-centered amplitude in microvolts; bottom, each template divided by its own maximum absolute amplitude. Black is the pointwise median. Templates are 128 samples at 30 kHz. Physical channel IDs are unavailable. This shows average templates, not individual spike snippets.",
+  "style_source_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "style_overrides": "Helvetica Neue, black text, existing area palette; figure width 6.75 inches",
+  "plot_script_sha256": "dc0065bb83c5a545a1836b964ab883ce70ad8ef140e318a3fbb483c546b1c045",
+  "source_data": {
+    "waveforms_mouse_01_plot_data.csv": "1636987ca14ced2ee2512a1ac762e0b04b7b2fcc7e7267808ecce9226206d2db"
+  },
+  "outputs": {
+    "waveforms_mouse_01.png": "3fc8c18a469d8ddef1d1cc1956838b0447460922751045055f037b7d854b870a",
+    "waveforms_mouse_01.svg": "459e100662cc868b5483fd266cadc3aae77d0f254453ea825b4073d397dfd246",
+    "waveforms_mouse_01.pdf": "78a1e6f748aa0755c45209597fd3a4cd6b04421d98df2882866c50b8fbd46631"
+  },
+  "unit_inclusion": "all released units",
+  "extra_qc_filter": false
+}

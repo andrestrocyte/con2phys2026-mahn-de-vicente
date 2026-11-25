@@ -1,0 +1,25 @@
+{
+  "mice": 18,
+  "accepted_fits": [
+    18,
+    13,
+    18
+  ],
+  "total_baseline_windows": 8639,
+  "reconstructed_r2_max_error": 1.4432899320127035e-15,
+  "regional_estimates_and_intervals_match": true,
+  "paired_estimates_and_intervals_match": true,
+  "area3_shorter_than_area1_mice": 13,
+  "area3_shorter_than_area2_mice": 13,
+  "paired_median_area1_minus_area3_ms": 34.10808651799384,
+  "leave_mouse14_out_mean_difference_ms": 32.027843213348795,
+  "area2_excluded_mice": [
+    2,
+    4,
+    10,
+    11,
+    13
+  ],
+  "exclusions_are_all_upper_bound_fits": true,
+  "scope": "Recomputed cohort statistics from saved mouse fits; reconstructed saved fit amplitudes and R2; no fresh spike-level estimation"
+}

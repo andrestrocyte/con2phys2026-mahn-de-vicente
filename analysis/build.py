@@ -1,0 +1,66 @@
+"""Build the joint answer sheet and execute its fifteen companion notebooks."""
+import argparse
+from pathlib import Path
+import nbformat as nb
+from nbclient import NotebookClient
+from evidence import ROOT, QUESTIONS, estimates
+
+M, C = nb.v4.new_markdown_cell, nb.v4.new_code_cell
+SETUP = """from pathlib import Path
+import sys
+root = next(p for p in [Path.cwd(), *Path.cwd().parents] if (p/'data/questions.json').exists())
+sys.path.insert(0, str(root/'analysis'))
+from evidence import QUESTIONS, estimates, cohort_plot
+from recording import raw_trial
+from publication import use_style
+from IPython.display import Image, display
+import matplotlib.pyplot as plt
+use_style()"""
+
+def notebook(item):
+    q = item['q']
+    lead = next(m['name'] for m in item['methods'] if m['source']==item['form_source'])
+    steps = '\n\n'.join('**'+m['name']+'**  \n'+' → '.join(m['steps']) for m in item['methods'])
+    equations = '\n\n'.join('$$'+eq+'$$' for eq in item['equations'])
+    links = ' · '.join('['+m['name']+'](../'+m['script']+')' for m in item['methods'])
+    cells = [
+        M(f"# Q{q} · {item['title']}\n\n{item['question']}\n\n**Our answer · {item['answer']}**\n\n{item['reason']}"),
+        M('## From the recording to the measurement\n\n'+steps+'\n\n'+item['guide']+'\n\n'+equations),
+        M('## Inspect one trial\n\nWe show six seconds around stimulus delivery. Vertical lines mark trial events. The bottom panel shows spikes from the units recorded at the same time. Change the mouse (1–18) or excerpt (0–2) to inspect another trial.'),
+        C(SETUP+f"\nitem = QUESTIONS[{q-1}]\nraw_trial(mouse=1, window=1)\nplt.show()"),
+        M('## Follow the measurement\n\n'+item['caption']),
+        C("display(Image(filename=str(root/item['example']), width=800))"),
+        M('## Compare the cohort\n\nPoints and whiskers give the reported estimates and 95% intervals. Gray lines connect measurements from the same mouse where mouse estimates are available.' + (' The pooled decoder intervals summarize resampling units and trial folds.' if q in (11,12) else '')),
+        C('cohort_plot(item)\nplt.show()\ndisplay(estimates(item).round(4).reset_index(drop=True))'),
+        M('## Decide what the difference supports\n\n'+item['check']+'\n\n| Method and interval | Paired difference or resampled contrast | Interval | Units |\n|---|---|---|---|\n'+'\n'.join(item['contrasts'])),
+    ]
+    if q==12:
+        cells += [M('### Move the window across the trial\n\nIn the left panel the same 9,840 trials support every position. The 200 ms window starts at the beginning of each segment at 0% and ends at the final event at 100%. On the right we move in 50 ms steps. Later points require longer segments, so progressively fewer trials qualify. Shading shows pointwise 95% mouse intervals.'),
+                  C("display(Image(filename=str(root/'docs/figures/questions/q12_rolling.png'), width=830))"),
+                  M('Next we align to outcome and move the window in 25 ms steps. Only the endpoints keep the whole window on one side. The highest mean includes spikes from both sides of outcome.'),
+                  C("display(Image(filename=str(root/'docs/figures/questions/q12_outcome_rolling.png'), width=750))")]
+    cells += [M(f"**Confidence · {item['confidence']}/10.** {item['rating_reason']}\n\nThe questionnaire table uses {lead.lower()}. [Joint answers](../ANSWERS.md) · "+links)]
+    return nb.v4.new_notebook(cells=cells)
+
+def sheet():
+    lines=['# Con2Phys 2026 · Joint answers','', 'Mathias Mahn and Andrés de Vicente · Working draft for joint review','',
+           '[Completed questionnaire](docs/questionnaire.pdf) · [How we ran the analyses](docs/methods.md)','']
+    for x in QUESTIONS:
+        q=x['q']
+        lines.extend([f"## Q{q} · {x['title']}",'',x['question'],'',f"**{x['answer']} · confidence {x['confidence']}/10**",'',x['reason'],'',x['check'],'',
+                      f"[Recording, equations and estimates](notebooks/q{q:02d}.ipynb)",''])
+    (ROOT/'ANSWERS.md').write_text('\n'.join(lines))
+
+if __name__ == '__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--question',type=int,choices=range(1,16))
+    args=parser.parse_args()
+    sheet()
+    for item in QUESTIONS:
+        q=item['q']
+        if args.question and q!=args.question:
+            continue
+        doc=notebook(item)
+        NotebookClient(doc,kernel_name='python3',timeout=120,resources={'metadata':{'path':str(ROOT/'notebooks')}}).execute()
+        nb.write(doc,ROOT/f'notebooks/q{q:02d}.ipynb')
+        print(f'Q{q} executed',flush=True)

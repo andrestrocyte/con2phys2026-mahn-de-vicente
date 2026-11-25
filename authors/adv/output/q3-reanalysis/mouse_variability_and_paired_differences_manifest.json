@@ -1,0 +1,20 @@
+{
+  "figure": "mouse_variability_and_paired_differences",
+  "caption": "All 18 mice, primary-band LFP-only screen. A: within-mouse paired area rates, black diamonds equal-mouse means with 95% mouse-bootstrap intervals; high Area 1 recordings are labeled. B\u2013C: each mouse\u2019s paired difference and the cohort mean with 98.33% interval, correcting for three possible regional comparisons. Both intervals cross zero. A consistent highest mean under parameter changes does not establish a regional winner or physiological event identity.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "width_in": 6.75,
+  "height_in": 3.1,
+  "plot_script_sha256": "37a6212b5435353fcf19c29e908bd8b8fad85ef0f3a5967ff4af4c5b824d505f",
+  "analysis_script_sha256": "e3d6ea88547d150e117cb3637b4595d212762e01470d2eb19f892b8b09a6ba54",
+  "configuration_sha256": "6a546cc8e130de50cc39ebe6f57645cf1de9f91f9127b96eb9803c8ae7708b99",
+  "tables_sha256": {
+    "per_mouse_summary.csv": "ac9bad22fd7f62079e7079272fb33717aa2bb79873681d83cf6d82290bc985bd",
+    "paired_mouse_plot_data.csv": "93b7937327eb9a577e06f87d8ef434a188773169574e7eb438e71ebdf692c782"
+  },
+  "outputs_sha256": {
+    "mouse_variability_and_paired_differences.png": "18d09a59e26418d4ae380801918a048594b7e3fd6baf7114664a10c9167a2e1b",
+    "mouse_variability_and_paired_differences.pdf": "8042361d206f8da66755caa8b426fafeadcb3e05160596db8fb869895508d4e7",
+    "mouse_variability_and_paired_differences.svg": "56fa344b9f9ba8d25cc422155d5666dcc3c0b5cc13b2f0f5e6299fd590e7d08d"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "interpretation": "A descriptive, post hoc flag for a whole-record 200 Hz/40 Hz power ratio below \u221260 dB. This does not identify the cause or prove corruption. No recording is excluded from the primary analysis.",
+  "flagged": [
+    {
+      "mouse": 6,
+      "area": 2,
+      "psd_200_to_40_hz_db": -89.22627147763924,
+      "strong_attenuation_flag": true
+    },
+    {
+      "mouse": 17,
+      "area": 2,
+      "psd_200_to_40_hz_db": -85.33609775828964,
+      "strong_attenuation_flag": true
+    }
+  ],
+  "possible_causes": "Acquisition/preprocessing transfer functions, recording differences or true signal differences cannot be resolved from these spectra alone."
+}

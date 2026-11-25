@@ -1,0 +1,17 @@
+{
+  "figure": "firing_rates_mice_10_18",
+  "caption": "Mice 10 to 18. Each curve is the unit-level empirical cumulative firing-rate distribution within an area. Titles give counts in Area 1/2/3 order. Identical log-rate and cumulative-fraction axes across all mice.",
+  "style_source_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "style_overrides": "Helvetica Neue, black text, existing area palette; figure width 6.75 inches",
+  "plot_script_sha256": "dc0065bb83c5a545a1836b964ab883ce70ad8ef140e318a3fbb483c546b1c045",
+  "source_data": {
+    "unit_firing_rates.csv": "f0bfca26f2da7e7d6f2eb797bb5d2951af0cc264995ce6a7a48054d9b9f35fde"
+  },
+  "outputs": {
+    "firing_rates_mice_10_18.png": "7658f5e8047d0627e22d6cf82d4c20c9a8c7353eaf6c9436f4d03e321e6c1b6e",
+    "firing_rates_mice_10_18.svg": "13f534a3ea848e08e0f19c7101a150df78b551fe870268fdb06d98fd2a54d9eb",
+    "firing_rates_mice_10_18.pdf": "e939f083d64dc99092f5965e4f636c4fa468d0ee851be38058e88c935c2d6890"
+  },
+  "unit_inclusion": "all released units",
+  "extra_qc_filter": false
+}

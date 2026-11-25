@@ -1,0 +1,22 @@
+{
+  "figure": "independent_spike_recruitment",
+  "caption": "Primary 80\u2013200 Hz screen; dots are mice, diamonds equal-mouse means with 95% mouse-bootstrap intervals. A: fraction of accepted LFP events having at least eight controls exactly matched on task labels A/B/C, epoch, within-epoch position tercile, and pre-event activity quartile, within \u00b1300 s and at least 1 s away. B: 50 ms spike-count difference, divided by window width and local unit yield; events and units receive equal weights within mouse. C: difference in the fraction of units firing at least once in that 50 ms interval. D: mean per-unit PPC minus 100 within-event circular-time-shift surrogates; units require at least 20 event spikes, then units and mice receive equal weight. Phase values are exploratory because LFP is sampled at 500 Hz. Unmatched events and unestimable units are missing, never zero; n is the number of contributing mice.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "width_in": 6.75,
+  "height_in": 5.6,
+  "plot_script_sha256": "37a6212b5435353fcf19c29e908bd8b8fad85ef0f3a5967ff4af4c5b824d505f",
+  "analysis_script_sha256": "e3d6ea88547d150e117cb3637b4595d212762e01470d2eb19f892b8b09a6ba54",
+  "configuration_sha256": "6a546cc8e130de50cc39ebe6f57645cf1de9f91f9127b96eb9803c8ae7708b99",
+  "tables_sha256": {
+    "recruitment_per_mouse.csv": "0ba269840a0adc89919e809819b8021fb3831a840b888ee0b4caa7dac3948b37",
+    "recruitment_estimates.csv": "02f3e77b56fd1625a3fc860f83323126ba76859b2be0b0cc8743ded8deae16fa",
+    "matched_event_recruitment.csv": "c26112ce4b09fb403e4364a43a2ea180c08df26eb6c055a08d1c6fdaa0eca032",
+    "unit_responses.csv": "403378156c7c4feb60149805a9c028a6cc22bf99d69e0ca03fec836855b203e7"
+  },
+  "outputs_sha256": {
+    "independent_spike_recruitment.png": "7d6fd7f90f70286cc2a8f178dcb7329a5a7e34a56360f569bc168f03416cd0fe",
+    "independent_spike_recruitment.pdf": "b1c818e3285895550d06618b3cf9f262c16b9b62c3c0c772c04a9a4daf3d322c",
+    "independent_spike_recruitment.svg": "ba735bbc9681dd2941d319ed0c1cfefd2b6126d2d4808f866c16c65c0806bb5b"
+  }
+}

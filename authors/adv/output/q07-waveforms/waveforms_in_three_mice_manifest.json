@@ -1,0 +1,45 @@
+{
+  "figure": "waveforms_in_three_mice",
+  "caption": "All classifiable units in fixed example mice 1, 9 and 18. Waveforms are trough-aligned, baseline-centered and divided by the absolute trough amplitude. Rows are sorted by the same width feature used for classification; sorting is not evidence of a natural two-class partition. Dashed boundaries mark the \u22640.35 ms proxy. Each panel displays narrow/classifiable counts; pooled unit displays do not set cohort weights.",
+  "size_inches": [
+    7.6,
+    7.3
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "script_sha256": "e93f7c3dd344d2471e24cd2511cba2dc38476f05586944899a91909ce0eee857",
+  "inputs_sha256": {
+    "source/derived_inputs/m01.npz": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+    "source/derived_inputs/m02.npz": "bc7a4dac05c447487b7b034d567128261e64b3eb968c0322c6bde2150535dfb7",
+    "source/derived_inputs/m03.npz": "469fa1755aaf7cd35919d0cf28c533f19ae528949f1fdd0047301c8135b9540a",
+    "source/derived_inputs/m04.npz": "f99cd3fef3a1c08e6408269e194cd5b6a697ad2cd79d25d497caa49bcf0a65d0",
+    "source/derived_inputs/m05.npz": "98244598dbd8595f80ae8e7770c1682b5159f6714b933b52b253dd1cd8915a20",
+    "source/derived_inputs/m06.npz": "63ed1ffaf7b64820258008564191ec4b6dc7cb6249293f3f7d9037523859caae",
+    "source/derived_inputs/m07.npz": "6fd9c0535158fa3b6f95531c296571d0dfe96d3d8047f954ea7c7464b029480b",
+    "source/derived_inputs/m08.npz": "9c683948a5df4b5e91e32e7c00637279ddaa22dd9ff775a4387a0065938bdf3f",
+    "source/derived_inputs/m09.npz": "ffb661154aa29061a4b1637ed5c90690f65aa64dba3aeb075157d1fe9c2c95f1",
+    "source/derived_inputs/m10.npz": "e38728e774b35a3811db45a3f241234364ef835212ff7dd31c37b089dd496f98",
+    "source/derived_inputs/m11.npz": "e12fca33967862ec5849e1b6bb263dfb7056459b05a62196f398de2b27955529",
+    "source/derived_inputs/m12.npz": "921627e7862342fba74909eeb77021fe1d659a076541be0e9cce31f269550540",
+    "source/derived_inputs/m13.npz": "4534fbcc29ee5177c36c3dd93c34804878359d274cf6648e2ae4ecb72b1029c3",
+    "source/derived_inputs/m14.npz": "66fc6a7ad8444302dd438b3d3f870ed4f552face48ac39666190f83bfea9bda9",
+    "source/derived_inputs/m15.npz": "b14d2d1ede257d141875127bc009f64955b2f42d44429baa4afea59a171d74a5",
+    "source/derived_inputs/m16.npz": "81e02a016a6183efe9e83a0ab76eb6a22060ec7f9d679d70cdad39de1e8d1ab7",
+    "source/derived_inputs/m17.npz": "944fdba1fd06fb9469cb0db616c11ec8560f49f83ad87193f86f56600f54d25b",
+    "source/derived_inputs/m18.npz": "b8992959b86804db10c780ee93ee7c29637060d1ff46c0ca54eaa48138c5919b",
+    "analysis/spikes.py": "903418caace5956d9c02d3203440b89445b7ef821a1f26b43ddfe07b7f7ea125",
+    "analysis/summarize.py": "d41f384d07e22f9f1089a112d43f5617d45fa63c297bb6fcaecddd1fd1182ff3",
+    "results/summary.json": "17c0e803cf7d6ae87ee17832032e8bd5a53a42692b8df0da0908d26ffa7fb32b"
+  },
+  "tables_sha256": {
+    "unit_features.csv": "2453d467cdba7eb01ae2397dc44fb867846d277c14fd9d49e201450531cc63b0",
+    "example_mouse_waveform_heatmaps.csv": "ebf6f34861395444f65a491d78a94612a66a86b2551ffa1dbf3e108aeb6a1955"
+  },
+  "outputs_sha256": {
+    "waveforms_in_three_mice.png": "e1253a38ccdf49e98650a101b2b9e4cf7d2fe80b62997f3366296f3ed9888402",
+    "waveforms_in_three_mice.pdf": "2fcc5b1ac3bfdc2b79ade1b096494d1aae2a3ee49b49e2c8ebce8fafd776112a",
+    "waveforms_in_three_mice.svg": "8960c1fc22c1bb5682f963a01d87d1872137cdb0189de91de4c807670d0aa11e"
+  },
+  "inference": "Mouse receives 1/18 weight; 95% mouse-bootstrap intervals for means and 98.33% paired intervals for three regional contrasts at each cutoff.",
+  "class_label": "Narrow-waveform proxy; transmitter identity unvalidated."
+}

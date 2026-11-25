@@ -1,0 +1,21 @@
+{
+  "figure": "frequency_structure_and_possible_harmonics",
+  "caption": "Top: original whole-record Welch PSD averaged across the three retained depth channels within each mouse; thin curves are mice and black is their pointwise median. Frequency points are 2 Hz apart in the retained overview (underlying Welch grid 0.5 Hz). Bottom: raw-event spectral peak frequencies for revised, middle-channel accepted primary-band candidates; each mouse histogram is normalized before the equal-mouse average. Dashed guides mark possible 50/60 Hz mains harmonics at 100/120/150/180/200 Hz. Proximity to a guide is not proof of contamination, and no harmonic veto is imposed. These diagnostics show why band-limited power and a local spectral peak alone cannot establish a physiological ripple source.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black text",
+  "width_in": 6.75,
+  "height_in": 5.0,
+  "plot_script_sha256": "37a6212b5435353fcf19c29e908bd8b8fad85ef0f3a5967ff4af4c5b824d505f",
+  "analysis_script_sha256": "e3d6ea88547d150e117cb3637b4595d212762e01470d2eb19f892b8b09a6ba54",
+  "configuration_sha256": "6a546cc8e130de50cc39ebe6f57645cf1de9f91f9127b96eb9803c8ae7708b99",
+  "tables_sha256": {
+    "whole_record_spectra.csv": "6a129f4c9d15afabff24554ae01dfc7979982ac0e7be01bee35db138be635e2c",
+    "accepted_peak_histograms.csv": "97bc62334bb010e34bc2ca04821fca886761c852b90ce1364fab74b4def4ffe5",
+    "frequency_quality_flags.csv": "9bafee9940fffb6fa3a8c169fd78ea489e1e308b432438d6f8a54bedf0cc4f4d"
+  },
+  "outputs_sha256": {
+    "frequency_structure_and_possible_harmonics.png": "2f4867edc5675817670ab77d285dd4c0c6d2620f2e5dd05a41a34b944b15d546",
+    "frequency_structure_and_possible_harmonics.pdf": "dad745cebee692720c5093dc067d510db74754619dbbdf59268fa59d546ed5b0",
+    "frequency_structure_and_possible_harmonics.svg": "c893bbedeeeaabf768eb13f750ed4744d1d334b43668b7990f282a38f427e45e"
+  }
+}

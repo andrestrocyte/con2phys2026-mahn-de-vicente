@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Individual mice and cohort means",
+      "x": "",
+      "y": "debiased squared wPLI"
+    },
+    "panel2": {
+      "title": "Paired differences and 98.33% intervals",
+      "x": "debiased squared wPLI",
+      "y": ""
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.75
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q05_paired_evidence.pdf": "5e31200a4aaf2c6e21af15573590a22092269204d9bc34d389cc32683854f687",
+    "q05_paired_evidence.png": "bf091e5d4856d6a3ce30a9ec86c7f43817c27ac9830e91f578729f8c7f915bd0",
+    "q05_paired_evidence.svg": "4a027f4c28845be442134e4000d34adaf800d05453d84a697533d2ae64eb0dc7",
+    "q05_paired_evidence_plot_data.npz": "7c779005134c5c4e569ea04af8851e814482038d5ce4f7ba3ece35a6d4b66af1"
+  }
+}

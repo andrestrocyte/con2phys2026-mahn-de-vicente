@@ -1,0 +1,4 @@
+area,mean,ci_low,ci_high,n_resamples,units
+1,85.60000000000001,81.2375,90.22,20,balanced accuracy (%)
+2,92.38,82.8625,97.82499999999999,20,balanced accuracy (%)
+3,85.21500000000002,79.6275,90.2525,20,balanced accuracy (%)

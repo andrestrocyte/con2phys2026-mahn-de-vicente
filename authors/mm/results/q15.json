@@ -1,0 +1,115 @@
+{
+  "question": 15,
+  "answer": 1,
+  "top": 1,
+  "runner_up": 3,
+  "diff_ci_top_vs_runner_up": [
+    0.08274049639791327,
+    0.1620049270939803
+  ],
+  "p_top_ranked_first": 1.0,
+  "units": "normalized LZc (LZc / shuffled LZc)",
+  "table": [
+    {
+      "area": 1.0,
+      "mean": 0.5561510361575016,
+      "ci_low": 0.5214302401131589,
+      "ci_high": 0.5889669440894248
+    },
+    {
+      "area": 2.0,
+      "mean": 0.30024604742663297,
+      "ci_low": 0.2797992395822589,
+      "ci_high": 0.3211522769373923
+    },
+    {
+      "area": 3.0,
+      "mean": 0.4337899681378652,
+      "ci_low": 0.41214349471556927,
+      "ci_high": 0.45474783487302983
+    }
+  ],
+  "method": "Hilbert amplitude of each LFP channel, computed per trial on the stimulus -> trial-end segment padded by 1 s; trials longer than 3 s (slow / disengaged responses: the stimulus -> outcome time is long, outcome -> end is ~1-2 s in every trial) were excluded (221-961 trials per mouse kept); the segment was binarized per channel at its median. Lempel-Ziv (LZ76) complexity of the channels x time binary matrix (time-major, Schartner et al. 2015) for 10 random sets of 10 channels, each divided by the LZc of the same symbols randomly shuffled; averaged over draws and trials. Mean over mice, bootstrap 95% CI over mice. Checks: long trials cut at 3 s instead of excluded; per-channel LZc (each channel's binary sequence alone, up to 20 channels per area; not lowered by redundancy between channels); same on binary spike matrices of 10 well-isolated units (5 ms bins, duplicates removed). LFP after a quality screen: channels whose spectrum deviates from their probe neighbours or that correlate poorly with them were removed (robust z beyond 5), mouse 2 (all areas) and area 1 of mouse 13 were excluded (poor neighbour correlation throughout), and each mouse's own mains peaks (50/100 Hz or 60/120 Hz) were removed with a zero-phase notch (Q = 30). Three mouse-areas with fewer than 10 clean channels (5, 9 and 9) used all their channels.",
+  "checks": {
+    "cap3s_answer": 1,
+    "cap3s_means": {
+      "1": 0.543,
+      "2": 0.2902,
+      "3": 0.4246
+    },
+    "trials_kept_per_mouse": {
+      "1": 353,
+      "3": 355,
+      "4": 504,
+      "5": 285,
+      "6": 432,
+      "7": 287,
+      "8": 566,
+      "9": 497,
+      "10": 510,
+      "11": 479,
+      "12": 221,
+      "13": 511,
+      "14": 468,
+      "15": 394,
+      "16": 531,
+      "17": 961,
+      "18": 528
+    },
+    "per_channel_answer": 1,
+    "per_channel_means": {
+      "1": 0.5383,
+      "2": 0.4131,
+      "3": 0.432
+    },
+    "spikes_answer": "Not enough data / no differences",
+    "spikes_means": {
+      "1": 0.9768,
+      "2": 0.9784,
+      "3": 0.98
+    },
+    "pairwise": [
+      {
+        "a": 1,
+        "b": 2,
+        "diff": 0.25601,
+        "ci_low": 0.22541,
+        "ci_high": 0.28573,
+        "p_boot": 0.0
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "diff": 0.12227,
+        "ci_low": 0.08274,
+        "ci_high": 0.162,
+        "p_boot": 0.0
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "diff": -0.13374,
+        "ci_low": -0.1666,
+        "ci_high": -0.10209,
+        "p_boot": 0.0
+      }
+    ],
+    "lmm": {
+      "contrast": "1 - 3",
+      "estimate": 0.12162605720870454,
+      "ci": [
+        0.08633183906613301,
+        0.15692027535127606
+      ],
+      "p": 1.4366808047030015e-11,
+      "answer": 1,
+      "group_means": {
+        "3": 0.43378996813786547,
+        "1": 0.55541602534657,
+        "2": 0.30024604742663286
+      },
+      "nested_mouse_x_group": false,
+      "converged": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Output rates and putative waveform class",
+      "x": "Waveform width (ms)",
+      "y": "Spikes/s"
+    },
+    "panel2": {
+      "title": "Per-channel slopes from 30\u201370 Hz",
+      "x": "Released channel index",
+      "y": "Log\u2013log PSD slope"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q09_mouse01_intermediate.pdf": "d6f0bd5d74bf5a3d55967a7bd35071beb0afcb5b94c3f1331eb5f9fb34fb368d",
+    "q09_mouse01_intermediate.png": "5379554ec7aefc3fa7ab13e4ddceaf5e293d89eaafa84251ef13a456d88fde02",
+    "q09_mouse01_intermediate.svg": "ec2a610dc785b6ab2c27fe29c58be4dcefb87569fe5c373be0c437b0d054985e",
+    "q09_mouse01_intermediate_plot_data.npz": "36492ac3511513f4fd921c116c37120639c8b94bc2f332bbef278828d830feff"
+  }
+}

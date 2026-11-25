@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Individual mice and cohort means",
+      "x": "",
+      "y": "normalized entropy"
+    },
+    "panel2": {
+      "title": "Paired differences and 98.33% intervals",
+      "x": "normalized entropy",
+      "y": ""
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.75
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q15_paired_evidence.pdf": "4786a1c5d8bff94ea8d4ca5b0d27bd4f79ad667f48353ff77799fdc82048e809",
+    "q15_paired_evidence.png": "6244a7d2971e9b96a13b0b66cb1912fc02e19035dd83b8988d9245b79973980e",
+    "q15_paired_evidence.svg": "d93c7da79a261a54e1e91dd97c10d0f093a4ed82a96da48e6daf97c9db40998e",
+    "q15_paired_evidence_plot_data.npz": "32fa18c25dc09c959ecd2168bde0b8f74a5ad0d75040b186cbb4dfc39d6fcbd8"
+  }
+}

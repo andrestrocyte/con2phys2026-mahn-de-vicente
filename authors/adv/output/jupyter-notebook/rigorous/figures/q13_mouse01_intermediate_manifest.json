@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Area 1 stimulus-to-outcome count matrix",
+      "x": "Successive eligible 100 ms bins",
+      "y": "Unit"
+    },
+    "panel2": {
+      "title": "Matched example covariance spectra",
+      "x": "Eigenvalue rank",
+      "y": "Fraction of total variance"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q13_mouse01_intermediate.pdf": "3b2b7412920f2774267df1acead3b26a58f74a96cc3a7d17f3f8cd3a3cc48d00",
+    "q13_mouse01_intermediate.png": "5598c4ad40f039367aebf6de83bda3f2da89399bcf6ceca33c441090b2d89cf5",
+    "q13_mouse01_intermediate.svg": "86f572768be0807812e56860bfdb330de62c06d697be3939dca4611f4ee99e73",
+    "q13_mouse01_intermediate_plot_data.npz": "4d9c7c9300ef9b8fa182c1529004ecf709a34b2880c505d7c15d6949dc14be67"
+  }
+}

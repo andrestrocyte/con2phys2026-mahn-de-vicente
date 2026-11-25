@@ -1,0 +1,20 @@
+{
+  "offline": true,
+  "externalRequests": [],
+  "errors": [],
+  "desktopOverflow": false,
+  "mobileOverflow": false,
+  "primaryReadout": "Before stimulus\t47.12%\t42.98–50.96%\nStimulus to outcome\t67.82%\t61.65–73.53%\nAfter outcome\t61.44%\t55.59–66.87%",
+  "selectorCombinationsChecked": 378,
+  "singletonLabelCorrect": true,
+  "chanceChangesWithClassCount": true,
+  "decodedFigureImages": 6,
+  "desktopViewport": [
+    1100,
+    1000
+  ],
+  "mobileViewport": [
+    375,
+    1000
+  ]
+}

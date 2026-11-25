@@ -1,0 +1,27 @@
+{
+  "mouse": 1,
+  "selected_examples": [
+    {
+      "event_time_s": 40.428,
+      "central_count": 27,
+      "active_units": 15,
+      "maximum_spikes_from_one_unit": 4,
+      "control_mean": 20.28125,
+      "control_q90": 25.900000000000002,
+      "passes": true
+    },
+    {
+      "event_time_s": 17.548,
+      "central_count": 19,
+      "active_units": 10,
+      "maximum_spikes_from_one_unit": 7,
+      "control_mean": 15.46875,
+      "control_q90": 21.0,
+      "passes": false
+    }
+  ],
+  "selection": "Earliest passing and earliest failing candidate in Area 1, no selection by waveform appearance",
+  "exact_replication": "All three area LFP and spike-gated event rates match original results/m01.json",
+  "sampling_caveat": "500 Hz LFP: 2 ms samples; 120\u2013200 Hz gives 4.17\u20132.5 samples/cycle; Nyquist 250 Hz; fast ripples extending to 600 Hz cannot be assessed",
+  "status": "All three final PNGs visually inspected. Raster counts independently checked against the 50 ms gate; figure/table hashes verified. No layout clipping observed."
+}

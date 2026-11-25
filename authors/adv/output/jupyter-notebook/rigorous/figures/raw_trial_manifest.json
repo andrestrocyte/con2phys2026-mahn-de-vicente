@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "",
+      "x": "",
+      "y": "Released unit"
+    },
+    "panel2": {
+      "title": "",
+      "x": "Recording clock (s)",
+      "y": ""
+    }
+  },
+  "figure_inches": [
+    8.1,
+    3.2
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "raw_trial.pdf": "54fb06577c5925002cd297aa406c502d22a0d564474618235f85895a81443871",
+    "raw_trial.png": "64bc66acbb7476f9476d79a6e72692d0df1fd811f54cc180522c3f0752e8301a",
+    "raw_trial.svg": "e8944344a696aac5015ce42bd7bb0da86692509c3cd1a9d66c39a17836785d32",
+    "raw_trial_plot_data.npz": "3abbf58ccf9c7be223763b6397e6f8371114314da8fc7497f7837b90643bf34d"
+  }
+}

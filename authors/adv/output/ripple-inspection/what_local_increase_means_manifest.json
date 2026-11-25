@@ -1,0 +1,25 @@
+{
+  "figure": "what_local_increase_means",
+  "caption": "The unchanged sensitivity gate compares the 50 ms pooled same-area spike count centered at the LFP peak with 32 local control counts. Control centers are \u2212950,\u2212900,\u2026,\u2212200 and +200,+250,\u2026,+950 ms. Gray spans are controls, rust span is the tested \u00b125 ms interval. Pass requires strictly greater than the 90th percentile. The percentile is an operational cutoff, not a formal p-value, synchrony statistic, or a burst classification for each neuron. Top traces are overlapping rolling counts; the 32 sampled controls below are discrete 50 ms windows.",
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "font": "Helvetica Neue, black labels",
+  "width_in": 6.75,
+  "height_in": 4.8,
+  "data_tables": {
+    "local_control_windows.csv": "b98a85afd3b3a8b5b03f4537841d015642d4e0c6a521c0d28480858fc9c4ad7f",
+    "local_control_count_traces.csv": "e2c55cf9840e85998835af5447fb808ba3e086c06bf0c92a627376067d78ec44"
+  },
+  "source_sha256": {
+    "m01.npz": "a245b7004e9de3d4e5ab4040217f948b947808f502a26d55e958018a42659b1e",
+    "m01_lfp.npz": "34da926e0490b42d56f38800e60c72cbda116802eecb8dfd04f7b344f4c5a042",
+    "fields.py": "8988eabdc92c28f46c51210bc5554be5678d2dfa1e34a2b06d5fba305468cb5d"
+  },
+  "plot_script_sha256": "eeaed97ad386af46ede63f0ea6dc86599099e415e4b83589345262869d9fab82",
+  "outputs_sha256": {
+    "what_local_increase_means.png": "10b44f27bb1054b8be79be5c4019a8fdc18a649c88200e377674bd0f24288138",
+    "what_local_increase_means.pdf": "029219e094a5b965c6989dea2b2b0d697e080b3c3d5f7491d8be2ce2020de3fd",
+    "what_local_increase_means.svg": "505c9ae2b81a1cf102d071161b3cc2940680611765c157febba5c661e8471f52"
+  },
+  "inclusion": "All released units in the same anonymous area; no new quality filter",
+  "scope": "Mouse 1, descriptive candidate inspection; no claim of anatomical or physiological ripple identity"
+}

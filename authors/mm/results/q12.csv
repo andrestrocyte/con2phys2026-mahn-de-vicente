@@ -1,0 +1,4 @@
+segment,mean,ci_low,ci_high,n_resamples,units
+Trial start => Stim start,57.2,52.995000000000005,61.50749999999999,20,balanced accuracy (%)
+Stim start => Outcome,69.48,60.455000000000005,75.52,20,balanced accuracy (%)
+Outcome => Trial end,83.495,76.28500000000001,89.75,20,balanced accuracy (%)

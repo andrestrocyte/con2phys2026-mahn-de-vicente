@@ -1,0 +1,27 @@
+{
+  "panels": {
+    "panel1": {
+      "title": "Rates over consecutive 60 s windows",
+      "x": "Recording time (min)",
+      "y": "Hz/unit"
+    },
+    "panel2": {
+      "title": "Distribution of released unit rates",
+      "x": "Whole-recording unit rate (Hz)",
+      "y": "Cumulative unit fraction"
+    }
+  },
+  "figure_inches": [
+    8.1,
+    2.65
+  ],
+  "style_commit": "c14203a983e49e7926003b2dac9ffe45ec2e8ede",
+  "plotting_source_sha256": "032a9dda63a9341dd499a0f39b8a629b37565ea6b555e644138684748540e8e5",
+  "cohort_provenance_sha256": "7dad550ed0681abbc651ef24c54f0045d1195dc306a6dc53dae39831d12a14ab",
+  "outputs": {
+    "q01_mouse01_intermediate.pdf": "9fd1bcf952d017cc82e2955ecc5cf52a00ee3d0388cf6777e416b764d0b9573b",
+    "q01_mouse01_intermediate.png": "31c570da7ec5b4ace4b8477c3305c322f48d16e8f316eeb7094c33d70f93ab3a",
+    "q01_mouse01_intermediate.svg": "8baf12775e55584090bcbb6870c7dd32b7d1d6ca05a947cbecdec481732f06fa",
+    "q01_mouse01_intermediate_plot_data.npz": "1981a7238c00e0adfc22e49c6e9ee6788c57601b3f32dbcc09249907ff454faa"
+  }
+}
