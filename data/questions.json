@@ -95,7 +95,7 @@
     "guide": "The spectrum describes how much voltage variation lies at each frequency. Adding up its area from 1 to 100 Hz gives power in squared microvolts.",
     "rating_reason": "The lead survives contact screening, rereferencing and line-frequency checks.",
     "caption": "This plot distinguishes a contact with high total power from a frequency band that contributes that power. The broadband estimate is the area under the spectrum.",
-    "detail": "We split each contact’s recording into overlapping 2 s windows, took the median spectrum and summed its power from 1 to 100 Hz. We averaged contacts within each mouse before comparing mice. Area 3 had 52,792 µV², Area 2 had 8,632 and Area 1 had 1,156. Using 4 s windows and averaging all released contacts gave higher absolute values, but Area 3 still had 58,537 µV² against 11,383 in Area 2.",
+    "detail": "We split each contact’s recording into 2 s Hann windows with 50% overlap, took the median Welch spectrum and integrated it from 1 to 100 Hz using the trapezoid rule. We averaged contacts within each mouse before comparing mice. Area 3 had 52,792 µV², Area 2 had 8,632 and Area 1 had 1,156. Using 4 s windows and averaging all released contacts gave higher absolute values, but Area 3 still had 58,537 µV² against 11,383 in Area 2.",
     "experience": 5,
     "consensus": 9
   },
@@ -117,7 +117,7 @@
       }
     ],
     "reason": "The first question for us was whether the released field recordings contained the frequencies needed to recognize a ripple. Around 150–200 Hz, the three areas had reached a similar noise floor. We therefore looked in the lower, still detectable 110–140 Hz band and required a sharp wave on a second contact.",
-    "check": "We counted 1.84 events/min in Area 3, 1.10 in Area 1 and 0.48 in Area 2. Across the 16 mice contributing to both Areas 3 and 1, the difference was 0.75 events/min (paired 95% interval 0.24 to 1.24). That is why we chose Area 3. Our confidence is 1/10 because much of the usual rodent ripple band, roughly 150–250 Hz, was filtered out before release. A slower burst accompanied by a sharp wave is suggestive, but its hippocampal origin remains uncertain.",
+    "check": "We counted 1.84 events/min in Area 3, 1.10 in Area 1 and 0.48 in Area 2. Across the 16 mice contributing to both Areas 3 and 1, the difference was 0.75 events/min (paired 95% interval 0.24 to 1.24). That is why we chose Area 3. Our confidence is 1/10 because the released signal was strongly attenuated across much of the usual rodent ripple band, roughly 150–250 Hz. A slower burst accompanied by a sharp wave is suggestive, but its hippocampal origin remains uncertain.",
     "equations": [
       "R=\\frac{\\sum_e \\mathbf{1}\\{\\text{event }e\\text{ passes the detector}\\}}{T_{\\mathrm{usable}}\\;(\\mathrm{min})}"
     ],
@@ -130,10 +130,10 @@
     "mm_unit": "candidates/min",
     "confidence": 1,
     "form_source": "MM",
-    "guide": "We selected the usable contact with the strongest 110–140 Hz power. A candidate exceeded three standard deviations for at least 15 ms. We required over three times as much power as at 70–90 Hz and an accompanying slow deflection exceeding three standard deviations. We divided accepted events by exposure in minutes.",
+    "guide": "The burst threshold and the sharp-wave threshold apply to different signals. We look for at least a 5 SD peak in the normalized band amplitude. To validate it we look on the fifth and tenth retained contacts on either side, where available, for a 1–30 Hz deflection above 3 SD in absolute value. Those offsets are nominally 100 and 200 µm at the release spacing and can span farther when contacts have been removed. We divide the accepted event count by recording minutes.",
     "rating_reason": "Filtering removed much of the usual ripple band, leaving event identity uncertain.",
     "caption": "The detector summary shows the accepted sharp-wave-associated events. Read the frequency band and event definition alongside the regional rates.",
-    "detail": "We screened contacts against their neighbors, excluded mouse 2 and Area 1 of mouse 13, and notched each mouse’s mains peaks before selecting the contact with the strongest 110–140 Hz power. A burst had to exceed three standard deviations for at least 15 ms, carry over three times as much power as at 70–90 Hz, and coincide with a slow deflection exceeding three standard deviations 100–200 µm away.",
+    "detail": "We screened contacts against their neighbors, excluded mouse 2 and Area 1 of mouse 13, and notched each mouse’s mains peaks. On the contact with the strongest 110–140 Hz power, we estimated superlet power and divided each frequency’s power by its recording median. The band amplitude was the square root of the mean normalized power. A burst started and ended at 2 SD above the mean amplitude, needed a peak of at least 5 SD, and lasted 15–500 ms after merging gaps of 15 ms or less. We required normalized 110–140 Hz power to exceed three times the normalized 70–90 Hz power and a nearby contact’s 1–30 Hz deflection to exceed 3 SD in absolute value within 25 ms of the burst peak.",
     "experience": 3,
     "consensus": 4
   },
@@ -415,7 +415,7 @@
         "source": "AdV"
       }
     ],
-    "reason": "We chose Area 1 on the spectral evidence. For this estimate we screened contacts against their neighbors, excluded mouse 2 and Area 1 of mouse 13, and notched each mouse’s mains peaks. We fitted log power against log frequency from 30 to 50 Hz, leaving out bins near those peaks. Area 1 had the flattest slope (−0.92, compared with −1.60 and −1.39). Under the spectral proxy, a flatter slope indicates greater relative excitation.",
+    "reason": "We chose Area 1 on the spectral evidence. For this estimate we screened contacts against their neighbors, excluded mouse 2 and Area 1 of mouse 13, and notched each mouse’s mains peaks. We fitted log power against log frequency from 30 to 50 Hz, leaving out bins within 2 Hz of the notched peaks. Area 1 had the flattest slope (−0.92, compared with −1.60 and −1.39). Under the spectral proxy, a flatter slope indicates greater relative excitation.",
     "check": "The spike ratio therefore adds little evidence about synaptic inhibition. The theta-envelope check required long-range correlations (DFA exponent above 0.6). Only about 45% of contacts passed, and that estimate gave no clear winner. We are confident about the flatter recorded spectrum in Area 1 and much less confident about translating it into a ratio of excitatory and inhibitory synaptic currents.",
     "equations": [
       "\\log_{10} S_{xx}(f)=c+\\beta\\log_{10} f",
@@ -435,7 +435,7 @@
     "guide": "The slope is the change in log power per unit change in log frequency. A less negative value is flatter. For the spike check we sum firing rates separately for broad and narrow units and add 1 Hz to each sum before taking the log ratio.",
     "rating_reason": "The field proxy separates areas while its biological calibration and the spike denominator remain uncertain.",
     "caption": "This plot puts firing rate against waveform width beside slopes from individual channels. The two panels measure different things in the same area.",
-    "detail": "On the same 16 mice, the slope in Area 1 exceeded that in Area 3 by 0.46 over 30–50 Hz and by 0.84 over 30–70 Hz. We then asked whether the cells’ firing gave independent support. We summed the firing rates of broad and narrow units separately and added 1 Hz to each total before dividing. Area 1 again ranked first, but 11 of 18 mice yielded no narrow unit there. In those mice, every ratio had a denominator of exactly 1 Hz regardless of how active the unsampled cells were.",
+    "detail": "On the same 16 mice, the slope in Area 1 exceeded that in Area 3 by 0.46 over 30–50 Hz and by 0.84 over 30–70 Hz. We then asked whether the cells’ firing gave independent support. We classified widths up to 0.35 ms as narrow, summed firing rates in each class, added 1 Hz to each total and took the base-2 log of the broad-to-narrow ratio. Area 1 again ranked first, but 11 of 18 mice yielded no narrow unit there. In those mice, every ratio had a denominator of exactly 1 Hz regardless of how active the unsampled cells were.",
     "experience": 5,
     "consensus": 3
   },
@@ -536,7 +536,7 @@
     "guide": "Balanced accuracy weights both A labels equally. The within-mouse model concatenates the three segments and scores the probability given to the correct label above its training-set prior. Doubling that probability adds one bit for that trial.",
     "rating_reason": "The two decoding designs put different areas first.",
     "caption": "Follow the gray trial blocks in this example. The running gain uses only held-out predictions. A positive average can coexist with an uncertain difference between areas.",
-    "detail": "Area 2 reached 92.4%, compared with about 85% in the other areas, but resampling the cells and trials left the lead uncertain. Pooling lets us compare equally large populations across areas. It also combines cells from different recordings. We therefore repeated the prediction within individual mice, matching cell counts across areas and using firing rates from all three trial segments. We held out contiguous trial blocks and measured how much probability the spikes added for the correct label above its frequency in training.",
+    "detail": "Area 2 reached 92.4%, compared with about 85% in the other areas, but resampling the cells and trials left the lead uncertain. Pooling lets us compare equally large populations across areas. It also combines cells from different recordings. We therefore repeated the prediction within individual mice, matching cell counts across areas and using log-transformed firing rates from all three trial segments. We fit logistic regression with its regularization chosen within training folds, then tested on five contiguous held-out blocks. For each trial we took the base-2 log of the model probability of the true label divided by the training-fold label prior, then averaged the gain in bits.",
     "experience": 8,
     "consensus": 4
   },
@@ -567,7 +567,7 @@
         "source": "AdV"
       }
     ],
-    "reason": "Using each complete trial segment, we decoded C best from stimulus to outcome. Within each mouse we kept the simultaneously recorded cells, trained on separate trial blocks and gave each observed C label equal weight. In trial order, mean recall was 47.1%, 68.1% and 61.0%. Yet using the first 200 ms of each segment gave a different answer. The pooled decoder used 150 units after duplicate removal, estimated contamination of 0.10 or less and activity in at least 90% of minutes. It compared C=0 with C=2, dropping a trial for a segment if 200 ms did not fit. It scored 57.2%, 69.5% and 83.5%.",
+    "reason": "Using each complete trial segment, we decoded C best from stimulus to outcome. Within each mouse we kept the simultaneously recorded cells, fit shrinkage linear discriminant analysis to log(1 + spikes/s) in each segment, and tested on five contiguous trial blocks. We averaged recall equally across the observed C labels within each mouse, then averaged across mice. In trial order, mean recall was 47.1%, 68.1% and 61.0%. Yet using the first 200 ms of each segment gave a different answer. The pooled decoder used 150 units after duplicate removal, estimated contamination of 0.10 or less and activity in at least 90% of minutes. It compared C=0 with C=2, dropping a trial for a segment if 200 ms did not fit. It scored 57.2%, 69.5% and 83.5%.",
     "check": "Sliding that window showed why. Recall rose from 55.2% to 69.2% as the window approached outcome and fell from 66.8% to 49.2% as it moved toward trial end. The 200 ms immediately before and after outcome were close (paired difference +2.3 points, 95% interval −0.4 to +4.9). We chose stimulus to outcome for the whole-segment question. For a window starting at each event, we would choose outcome to trial end.",
     "equations": [
       "\\mathrm{BA}=\\frac{1}{K}\\sum_{k=1}^K\\frac{M_{kk}}{\\sum_j M_{kj}}"
