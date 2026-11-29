@@ -1,6 +1,6 @@
 # Con2Phys 2026 · Mahn & de Vicente
 
-Mathias Mahn and Andrés de Vicente · Private working draft
+Mathias Mahn and Andrés de Vicente · Final CON²PHYS submission
 
 We asked what the field recordings and spikes tell us about three brain areas across 18 mice. Each question has one joint answer. Each notebook follows that answer from a recording through the calculation to the comparison across animals.
 

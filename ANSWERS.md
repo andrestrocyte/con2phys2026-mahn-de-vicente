@@ -1,6 +1,6 @@
 # Con2Phys 2026 · Joint answers
 
-Mathias Mahn and Andrés de Vicente · Working draft for joint review
+Mathias Mahn and Andrés de Vicente · Final CON²PHYS submission
 
 We worked through the same recordings using field and spike measurements. Where the initial answers differed, we asked what changed when we held the cells or trials fixed. Each page gives our joint choice and the evidence behind it.
 

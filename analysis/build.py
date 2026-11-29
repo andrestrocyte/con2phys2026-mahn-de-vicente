@@ -80,7 +80,7 @@ display(summary.assign(timescale_ms=10**summary['mean'])
     return nb.v4.new_notebook(cells=cells)
 
 def sheet():
-    lines=['# Con2Phys 2026 · Joint answers','', 'Mathias Mahn and Andrés de Vicente · Working draft for joint review','',
+    lines=['# Con2Phys 2026 · Joint answers','', 'Mathias Mahn and Andrés de Vicente · Final CON²PHYS submission','',
            'We worked through the same recordings using field and spike measurements. Where the initial answers differed, we asked what changed when we held the cells or trials fixed. Each page gives our joint choice and the evidence behind it.', '',
            '[Completed questionnaire](docs/questionnaire.pdf) · [How we ran the analyses](docs/methods.md)','']
     for x in QUESTIONS:
