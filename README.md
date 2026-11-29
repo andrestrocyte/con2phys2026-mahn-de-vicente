@@ -49,6 +49,8 @@ For pause and single-frame controls, open `docs/movies/player.html` from your lo
 | [Q14 · Whole-recording modularity](notebooks/q14.ipynb) | Not enough data / no differences | 4 |
 | [Q15 · Signal complexity during the task](notebooks/q15.ipynb) | Area 1 | 8 |
 
+For Q5, we crossed two frequency ranges with two contact groupings on the same mice. [See the connectivity follow-up](docs/q05-followup.md)
+
 ## When in the trial can we read out C?
 
 We slid a 200 ms window across outcome using the same 9,840 trials. Each point marks the center of a window. The leftmost window ends at outcome and the rightmost begins there. The windows between them contain spikes from both sides.

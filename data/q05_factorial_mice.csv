@@ -1,0 +1,295 @@
+mouse,pair,grouping,band,metric,score,n_pairs
+1,1-2,Individual contacts,1-100 Hz,wPLI²,0.2351881294310551,672
+1,1-2,Individual contacts,4-30 Hz,wPLI²,0.2525321088013131,672
+1,1-2,Three depth means,1-100 Hz,wPLI²,0.0665410504658808,9
+1,1-2,Three depth means,4-30 Hz,wPLI²,0.180947365677914,9
+1,1-2,Three depth means,1-100 Hz,Coherence,0.3426417759484513,9
+1,1-2,Three depth means,4-30 Hz,Coherence,0.5728846195141452,9
+1,1-3,Individual contacts,1-100 Hz,wPLI²,0.166836392725318,1176
+1,1-3,Individual contacts,4-30 Hz,wPLI²,0.2379867890056918,1176
+1,1-3,Three depth means,1-100 Hz,wPLI²,0.1543402637098319,9
+1,1-3,Three depth means,4-30 Hz,wPLI²,0.2513422118812322,9
+1,1-3,Three depth means,1-100 Hz,Coherence,0.2103145377230146,9
+1,1-3,Three depth means,4-30 Hz,Coherence,0.2775995884692447,9
+1,2-3,Individual contacts,1-100 Hz,wPLI²,0.1278604670984702,1008
+1,2-3,Individual contacts,4-30 Hz,wPLI²,0.2306027938917658,1008
+1,2-3,Three depth means,1-100 Hz,wPLI²,0.1228750123533444,9
+1,2-3,Three depth means,4-30 Hz,wPLI²,0.2552558635575427,9
+1,2-3,Three depth means,1-100 Hz,Coherence,0.2561768171372636,9
+1,2-3,Three depth means,4-30 Hz,Coherence,0.3572573964127311,9
+3,1-2,Individual contacts,1-100 Hz,wPLI²,0.2357801106781006,870
+3,1-2,Individual contacts,4-30 Hz,wPLI²,0.1831411065934709,870
+3,1-2,Three depth means,1-100 Hz,wPLI²,0.0349393268533571,9
+3,1-2,Three depth means,4-30 Hz,wPLI²,0.1012200431101861,9
+3,1-2,Three depth means,1-100 Hz,Coherence,0.3362347718180532,9
+3,1-2,Three depth means,4-30 Hz,Coherence,0.5623332883226762,9
+3,1-3,Individual contacts,1-100 Hz,wPLI²,0.1622304663507687,1334
+3,1-3,Individual contacts,4-30 Hz,wPLI²,0.2139613210853778,1334
+3,1-3,Three depth means,1-100 Hz,wPLI²,0.1257298218153877,9
+3,1-3,Three depth means,4-30 Hz,wPLI²,0.1624137664303885,9
+3,1-3,Three depth means,1-100 Hz,Coherence,0.2113392896723778,9
+3,1-3,Three depth means,4-30 Hz,Coherence,0.3043776490056246,9
+3,2-3,Individual contacts,1-100 Hz,wPLI²,0.1171586428552721,1380
+3,2-3,Individual contacts,4-30 Hz,wPLI²,0.1736265844165326,1380
+3,2-3,Three depth means,1-100 Hz,wPLI²,0.0917404031635529,9
+3,2-3,Three depth means,4-30 Hz,wPLI²,0.1432201302049643,9
+3,2-3,Three depth means,1-100 Hz,Coherence,0.2763808031627634,9
+3,2-3,Three depth means,4-30 Hz,Coherence,0.4022285808314536,9
+4,1-2,Individual contacts,1-100 Hz,wPLI²,0.1510164493615689,945
+4,1-2,Individual contacts,4-30 Hz,wPLI²,0.1022985689943746,945
+4,1-2,Three depth means,1-100 Hz,wPLI²,0.0486400531425678,9
+4,1-2,Three depth means,4-30 Hz,wPLI²,0.0628540825023545,9
+4,1-2,Three depth means,1-100 Hz,Coherence,0.2691010849715811,9
+4,1-2,Three depth means,4-30 Hz,Coherence,0.4265720001757779,9
+4,1-3,Individual contacts,1-100 Hz,wPLI²,0.1521921306035041,1242
+4,1-3,Individual contacts,4-30 Hz,wPLI²,0.1782732999992967,1242
+4,1-3,Three depth means,1-100 Hz,wPLI²,0.1428480253658224,9
+4,1-3,Three depth means,4-30 Hz,wPLI²,0.1939377742111941,9
+4,1-3,Three depth means,1-100 Hz,Coherence,0.2095363561933187,9
+4,1-3,Three depth means,4-30 Hz,Coherence,0.2571833915678028,9
+4,2-3,Individual contacts,1-100 Hz,wPLI²,0.1209030275473418,1610
+4,2-3,Individual contacts,4-30 Hz,wPLI²,0.1368755140310439,1610
+4,2-3,Three depth means,1-100 Hz,wPLI²,0.1142602945048937,9
+4,2-3,Three depth means,4-30 Hz,wPLI²,0.1520972518966573,9
+4,2-3,Three depth means,1-100 Hz,Coherence,0.277175144327255,9
+4,2-3,Three depth means,4-30 Hz,Coherence,0.3390061195465341,9
+5,1-2,Individual contacts,1-100 Hz,wPLI²,0.1513589869843467,832
+5,1-2,Individual contacts,4-30 Hz,wPLI²,0.1749246812922428,832
+5,1-2,Three depth means,1-100 Hz,wPLI²,0.0664627644003558,9
+5,1-2,Three depth means,4-30 Hz,wPLI²,0.1602429889936812,9
+5,1-2,Three depth means,1-100 Hz,Coherence,0.2555916015419081,9
+5,1-2,Three depth means,4-30 Hz,Coherence,0.4110710100652308,9
+5,1-3,Individual contacts,1-100 Hz,wPLI²,0.1289194379934764,988
+5,1-3,Individual contacts,4-30 Hz,wPLI²,0.1916123321226943,988
+5,1-3,Three depth means,1-100 Hz,wPLI²,0.1231178489003761,9
+5,1-3,Three depth means,4-30 Hz,wPLI²,0.2003253564573285,9
+5,1-3,Three depth means,1-100 Hz,Coherence,0.1684719604290863,9
+5,1-3,Three depth means,4-30 Hz,Coherence,0.2224765973185393,9
+5,2-3,Individual contacts,1-100 Hz,wPLI²,0.1188452972918315,1216
+5,2-3,Individual contacts,4-30 Hz,wPLI²,0.1802468257492283,1216
+5,2-3,Three depth means,1-100 Hz,wPLI²,0.0981933872420163,9
+5,2-3,Three depth means,4-30 Hz,wPLI²,0.1873369502952871,9
+5,2-3,Three depth means,1-100 Hz,Coherence,0.2481171329244864,9
+5,2-3,Three depth means,4-30 Hz,Coherence,0.3482147490281595,9
+6,1-2,Individual contacts,1-100 Hz,wPLI²,0.0979737401930383,754
+6,1-2,Individual contacts,4-30 Hz,wPLI²,0.162194921847939,754
+6,1-2,Three depth means,1-100 Hz,wPLI²,0.0747803356379932,9
+6,1-2,Three depth means,4-30 Hz,wPLI²,0.1810136931945535,9
+6,1-2,Three depth means,1-100 Hz,Coherence,0.0840721873201722,9
+6,1-2,Three depth means,4-30 Hz,Coherence,0.1159316697021079,9
+6,1-3,Individual contacts,1-100 Hz,wPLI²,0.1242936597855947,1014
+6,1-3,Individual contacts,4-30 Hz,wPLI²,0.1340785854604208,1014
+6,1-3,Three depth means,1-100 Hz,wPLI²,0.0837282701387421,9
+6,1-3,Three depth means,4-30 Hz,wPLI²,0.1220836256000876,9
+6,1-3,Three depth means,1-100 Hz,Coherence,0.1592971299195375,9
+6,1-3,Three depth means,4-30 Hz,Coherence,0.1628196563032853,9
+6,2-3,Individual contacts,1-100 Hz,wPLI²,0.0650488349786071,1131
+6,2-3,Individual contacts,4-30 Hz,wPLI²,0.1147519524701271,1131
+6,2-3,Three depth means,1-100 Hz,wPLI²,0.0448856819889922,9
+6,2-3,Three depth means,4-30 Hz,wPLI²,0.1066881910826085,9
+6,2-3,Three depth means,1-100 Hz,Coherence,0.1570622349284738,9
+6,2-3,Three depth means,4-30 Hz,Coherence,0.2498904687888922,9
+7,1-2,Individual contacts,1-100 Hz,wPLI²,0.1472484124667961,323
+7,1-2,Individual contacts,4-30 Hz,wPLI²,0.1199907533814312,323
+7,1-2,Three depth means,1-100 Hz,wPLI²,0.1163279240561963,9
+7,1-2,Three depth means,4-30 Hz,wPLI²,0.1141453187212007,9
+7,1-2,Three depth means,1-100 Hz,Coherence,0.4329447271049503,9
+7,1-2,Three depth means,4-30 Hz,Coherence,0.6245658058485737,9
+7,1-3,Individual contacts,1-100 Hz,wPLI²,0.1510804786448311,663
+7,1-3,Individual contacts,4-30 Hz,wPLI²,0.1612764311422837,663
+7,1-3,Three depth means,1-100 Hz,wPLI²,0.1472912270890311,9
+7,1-3,Three depth means,4-30 Hz,wPLI²,0.1698751570212864,9
+7,1-3,Three depth means,1-100 Hz,Coherence,0.2057476549712949,9
+7,1-3,Three depth means,4-30 Hz,Coherence,0.2487262247497693,9
+7,2-3,Individual contacts,1-100 Hz,wPLI²,0.145072633656824,741
+7,2-3,Individual contacts,4-30 Hz,wPLI²,0.2146121500024458,741
+7,2-3,Three depth means,1-100 Hz,wPLI²,0.1297023077395219,9
+7,2-3,Three depth means,4-30 Hz,wPLI²,0.2355515577696245,9
+7,2-3,Three depth means,1-100 Hz,Coherence,0.2688072099579458,9
+7,2-3,Three depth means,4-30 Hz,Coherence,0.2964447118685245,9
+8,1-2,Individual contacts,1-100 Hz,wPLI²,0.099482121845367,620
+8,1-2,Individual contacts,4-30 Hz,wPLI²,0.0823439681212237,620
+8,1-2,Three depth means,1-100 Hz,wPLI²,0.0603845933576001,9
+8,1-2,Three depth means,4-30 Hz,wPLI²,0.0623703177228137,9
+8,1-2,Three depth means,1-100 Hz,Coherence,0.2701181946834026,9
+8,1-2,Three depth means,4-30 Hz,Coherence,0.4628808175873416,9
+8,1-3,Individual contacts,1-100 Hz,wPLI²,0.1211086584069387,1040
+8,1-3,Individual contacts,4-30 Hz,wPLI²,0.1878134577679958,1040
+8,1-3,Three depth means,1-100 Hz,wPLI²,0.1126418934489648,9
+8,1-3,Three depth means,4-30 Hz,wPLI²,0.1885868936020123,9
+8,1-3,Three depth means,1-100 Hz,Coherence,0.1910008359779139,9
+8,1-3,Three depth means,4-30 Hz,Coherence,0.2786780182320462,9
+8,2-3,Individual contacts,1-100 Hz,wPLI²,0.1155907529197229,1612
+8,2-3,Individual contacts,4-30 Hz,wPLI²,0.1592703163338129,1612
+8,2-3,Three depth means,1-100 Hz,wPLI²,0.1007048681370815,9
+8,2-3,Three depth means,4-30 Hz,wPLI²,0.1644103630486779,9
+8,2-3,Three depth means,1-100 Hz,Coherence,0.2939763499973588,9
+8,2-3,Three depth means,4-30 Hz,Coherence,0.385688204133145,9
+9,1-2,Individual contacts,1-100 Hz,wPLI²,0.2340364785525642,406
+9,1-2,Individual contacts,4-30 Hz,wPLI²,0.169084877694525,406
+9,1-2,Three depth means,1-100 Hz,wPLI²,0.1009753929728814,9
+9,1-2,Three depth means,4-30 Hz,wPLI²,0.1275895016448783,9
+9,1-2,Three depth means,1-100 Hz,Coherence,0.3804040772158741,9
+9,1-2,Three depth means,4-30 Hz,Coherence,0.5469698763253127,9
+9,1-3,Individual contacts,1-100 Hz,wPLI²,0.174716395187815,1247
+9,1-3,Individual contacts,4-30 Hz,wPLI²,0.1844216707226824,1247
+9,1-3,Three depth means,1-100 Hz,wPLI²,0.156430067645358,9
+9,1-3,Three depth means,4-30 Hz,wPLI²,0.1533440576049286,9
+9,1-3,Three depth means,1-100 Hz,Coherence,0.2432840343189929,9
+9,1-3,Three depth means,4-30 Hz,Coherence,0.3271318331604008,9
+9,2-3,Individual contacts,1-100 Hz,wPLI²,0.1599366363170259,602
+9,2-3,Individual contacts,4-30 Hz,wPLI²,0.209105235962555,602
+9,2-3,Three depth means,1-100 Hz,wPLI²,0.0898263618082933,9
+9,2-3,Three depth means,4-30 Hz,wPLI²,0.1728954276558326,9
+9,2-3,Three depth means,1-100 Hz,Coherence,0.3313158162091303,9
+9,2-3,Three depth means,4-30 Hz,Coherence,0.4356683548304885,9
+10,1-2,Individual contacts,1-100 Hz,wPLI²,0.154910720602227,675
+10,1-2,Individual contacts,4-30 Hz,wPLI²,0.1695703659098699,675
+10,1-2,Three depth means,1-100 Hz,wPLI²,0.0912660100359199,9
+10,1-2,Three depth means,4-30 Hz,wPLI²,0.1570232268308359,9
+10,1-2,Three depth means,1-100 Hz,Coherence,0.3196590884506912,9
+10,1-2,Three depth means,4-30 Hz,Coherence,0.5067210398836881,9
+10,1-3,Individual contacts,1-100 Hz,wPLI²,0.1822077759470843,925
+10,1-3,Individual contacts,4-30 Hz,wPLI²,0.2090439765537018,925
+10,1-3,Three depth means,1-100 Hz,wPLI²,0.2134093811730745,9
+10,1-3,Three depth means,4-30 Hz,wPLI²,0.1792432718914812,9
+10,1-3,Three depth means,1-100 Hz,Coherence,0.2011521118928513,9
+10,1-3,Three depth means,4-30 Hz,Coherence,0.256485474770264,9
+10,2-3,Individual contacts,1-100 Hz,wPLI²,0.1265879820989557,999
+10,2-3,Individual contacts,4-30 Hz,wPLI²,0.1719171339267967,999
+10,2-3,Three depth means,1-100 Hz,wPLI²,0.1186592399698917,9
+10,2-3,Three depth means,4-30 Hz,wPLI²,0.1465988393252337,9
+10,2-3,Three depth means,1-100 Hz,Coherence,0.2819014153093711,9
+10,2-3,Three depth means,4-30 Hz,Coherence,0.3694912437967899,9
+11,1-2,Individual contacts,1-100 Hz,wPLI²,0.2736984681924165,884
+11,1-2,Individual contacts,4-30 Hz,wPLI²,0.2206272829291947,884
+11,1-2,Three depth means,1-100 Hz,wPLI²,0.1197452893566417,9
+11,1-2,Three depth means,4-30 Hz,wPLI²,0.1529678973855188,9
+11,1-2,Three depth means,1-100 Hz,Coherence,0.4238748518190179,9
+11,1-2,Three depth means,4-30 Hz,Coherence,0.6519086884581736,9
+11,1-3,Individual contacts,1-100 Hz,wPLI²,0.2184409043405862,1014
+11,1-3,Individual contacts,4-30 Hz,wPLI²,0.2208990257874432,1014
+11,1-3,Three depth means,1-100 Hz,wPLI²,0.166068460828094,9
+11,1-3,Three depth means,4-30 Hz,wPLI²,0.1865304940105895,9
+11,1-3,Three depth means,1-100 Hz,Coherence,0.3287193328127317,9
+11,1-3,Three depth means,4-30 Hz,Coherence,0.4330030071708197,9
+11,2-3,Individual contacts,1-100 Hz,wPLI²,0.1463850850357637,1326
+11,2-3,Individual contacts,4-30 Hz,wPLI²,0.1830934155554488,1326
+11,2-3,Three depth means,1-100 Hz,wPLI²,0.087973421349742,9
+11,2-3,Three depth means,4-30 Hz,wPLI²,0.1659314274996036,9
+11,2-3,Three depth means,1-100 Hz,Coherence,0.3658673741216824,9
+11,2-3,Three depth means,4-30 Hz,Coherence,0.4935415768024669,9
+12,1-2,Individual contacts,1-100 Hz,wPLI²,0.1192348922235127,1312
+12,1-2,Individual contacts,4-30 Hz,wPLI²,0.1115252435065379,1312
+12,1-2,Three depth means,1-100 Hz,wPLI²,0.0653740713264249,9
+12,1-2,Three depth means,4-30 Hz,wPLI²,0.09951436907147,9
+12,1-2,Three depth means,1-100 Hz,Coherence,0.3121250501104856,9
+12,1-2,Three depth means,4-30 Hz,Coherence,0.5195196974143724,9
+12,1-3,Individual contacts,1-100 Hz,wPLI²,0.1690284453259026,1152
+12,1-3,Individual contacts,4-30 Hz,wPLI²,0.264325144105227,1152
+12,1-3,Three depth means,1-100 Hz,wPLI²,0.2036294553109902,9
+12,1-3,Three depth means,4-30 Hz,wPLI²,0.3027685125151099,9
+12,1-3,Three depth means,1-100 Hz,Coherence,0.1827578413776246,9
+12,1-3,Three depth means,4-30 Hz,Coherence,0.2552303360054107,9
+12,2-3,Individual contacts,1-100 Hz,wPLI²,0.1510014697832082,1476
+12,2-3,Individual contacts,4-30 Hz,wPLI²,0.2414111075235274,1476
+12,2-3,Three depth means,1-100 Hz,wPLI²,0.1495234935679545,9
+12,2-3,Three depth means,4-30 Hz,wPLI²,0.2684742970053155,9
+12,2-3,Three depth means,1-100 Hz,Coherence,0.2780405759126039,9
+12,2-3,Three depth means,4-30 Hz,Coherence,0.3600792168045987,9
+13,2-3,Individual contacts,1-100 Hz,wPLI²,0.1102648518035356,190
+13,2-3,Individual contacts,4-30 Hz,wPLI²,0.1251719413125327,190
+13,2-3,Three depth means,1-100 Hz,wPLI²,0.087343214333316,9
+13,2-3,Three depth means,4-30 Hz,wPLI²,0.0932973358987726,9
+13,2-3,Three depth means,1-100 Hz,Coherence,0.2680982653204534,9
+13,2-3,Three depth means,4-30 Hz,Coherence,0.395905626811526,9
+14,1-2,Individual contacts,1-100 Hz,wPLI²,0.0637449519585186,504
+14,1-2,Individual contacts,4-30 Hz,wPLI²,0.0553228157715858,504
+14,1-2,Three depth means,1-100 Hz,wPLI²,0.0319695780063132,9
+14,1-2,Three depth means,4-30 Hz,wPLI²,0.0377845478610996,9
+14,1-2,Three depth means,1-100 Hz,Coherence,0.229391220636317,9
+14,1-2,Three depth means,4-30 Hz,Coherence,0.4697986684097053,9
+14,1-3,Individual contacts,1-100 Hz,wPLI²,0.0781261166801162,616
+14,1-3,Individual contacts,4-30 Hz,wPLI²,0.1252765913537293,616
+14,1-3,Three depth means,1-100 Hz,wPLI²,0.065406664688959,9
+14,1-3,Three depth means,4-30 Hz,wPLI²,0.1141401540826137,9
+14,1-3,Three depth means,1-100 Hz,Coherence,0.2089090373504488,9
+14,1-3,Three depth means,4-30 Hz,Coherence,0.3435975768213459,9
+14,2-3,Individual contacts,1-100 Hz,wPLI²,0.1250605839131414,1584
+14,2-3,Individual contacts,4-30 Hz,wPLI²,0.173625427399509,1584
+14,2-3,Three depth means,1-100 Hz,wPLI²,0.1118116569502372,9
+14,2-3,Three depth means,4-30 Hz,wPLI²,0.1752713835694319,9
+14,2-3,Three depth means,1-100 Hz,Coherence,0.3690985999676286,9
+14,2-3,Three depth means,4-30 Hz,Coherence,0.5128288571646559,9
+15,1-2,Individual contacts,1-100 Hz,wPLI²,0.1062901529593682,333
+15,1-2,Individual contacts,4-30 Hz,wPLI²,0.0574539532310215,333
+15,1-2,Three depth means,1-100 Hz,wPLI²,0.0339351446453419,9
+15,1-2,Three depth means,4-30 Hz,wPLI²,0.023342583386082,9
+15,1-2,Three depth means,1-100 Hz,Coherence,0.3771023508659501,9
+15,1-2,Three depth means,4-30 Hz,Coherence,0.5894485584300653,9
+15,1-3,Individual contacts,1-100 Hz,wPLI²,0.1221991881572019,261
+15,1-3,Individual contacts,4-30 Hz,wPLI²,0.1046716951358768,261
+15,1-3,Three depth means,1-100 Hz,wPLI²,0.1139085597219281,9
+15,1-3,Three depth means,4-30 Hz,wPLI²,0.0791911210173339,9
+15,1-3,Three depth means,1-100 Hz,Coherence,0.2229520544055793,9
+15,1-3,Three depth means,4-30 Hz,Coherence,0.2865712419414381,9
+15,2-3,Individual contacts,1-100 Hz,wPLI²,0.1170413800426998,1073
+15,2-3,Individual contacts,4-30 Hz,wPLI²,0.1265788446209697,1073
+15,2-3,Three depth means,1-100 Hz,wPLI²,0.0834818439695473,9
+15,2-3,Three depth means,4-30 Hz,wPLI²,0.0989547057242685,9
+15,2-3,Three depth means,1-100 Hz,Coherence,0.3198486241663386,9
+15,2-3,Three depth means,4-30 Hz,Coherence,0.373436227506082,9
+16,1-2,Individual contacts,1-100 Hz,wPLI²,0.1204440358626151,1120
+16,1-2,Individual contacts,4-30 Hz,wPLI²,0.1656773052031848,1120
+16,1-2,Three depth means,1-100 Hz,wPLI²,0.0487266282495431,9
+16,1-2,Three depth means,4-30 Hz,wPLI²,0.1392245292057332,9
+16,1-2,Three depth means,1-100 Hz,Coherence,0.2246003217608686,9
+16,1-2,Three depth means,4-30 Hz,Coherence,0.4235894732290619,9
+16,1-3,Individual contacts,1-100 Hz,wPLI²,0.1427149604950564,1056
+16,1-3,Individual contacts,4-30 Hz,wPLI²,0.2324908567560915,1056
+16,1-3,Three depth means,1-100 Hz,wPLI²,0.120869183457842,9
+16,1-3,Three depth means,4-30 Hz,wPLI²,0.2170713183316222,9
+16,1-3,Three depth means,1-100 Hz,Coherence,0.2626762330940693,9
+16,1-3,Three depth means,4-30 Hz,Coherence,0.324757153956022,9
+16,2-3,Individual contacts,1-100 Hz,wPLI²,0.1210097615235247,1155
+16,2-3,Individual contacts,4-30 Hz,wPLI²,0.2008909332065077,1155
+16,2-3,Three depth means,1-100 Hz,wPLI²,0.119209360240231,9
+16,2-3,Three depth means,4-30 Hz,wPLI²,0.2144481188180411,9
+16,2-3,Three depth means,1-100 Hz,Coherence,0.2808581936008785,9
+16,2-3,Three depth means,4-30 Hz,Coherence,0.4734361058964094,9
+17,1-2,Individual contacts,1-100 Hz,wPLI²,0.0482554259055203,624
+17,1-2,Individual contacts,4-30 Hz,wPLI²,0.0428915521659993,624
+17,1-2,Three depth means,1-100 Hz,wPLI²,0.0504433698314612,9
+17,1-2,Three depth means,4-30 Hz,wPLI²,0.0401292350560415,9
+17,1-2,Three depth means,1-100 Hz,Coherence,0.0605344421925678,9
+17,1-2,Three depth means,4-30 Hz,Coherence,0.082910214772635,9
+17,1-3,Individual contacts,1-100 Hz,wPLI²,0.1690916949959736,1056
+17,1-3,Individual contacts,4-30 Hz,wPLI²,0.1814177314240417,1056
+17,1-3,Three depth means,1-100 Hz,wPLI²,0.1736376641110501,9
+17,1-3,Three depth means,4-30 Hz,wPLI²,0.1393178344121114,9
+17,1-3,Three depth means,1-100 Hz,Coherence,0.1435061642943255,9
+17,1-3,Three depth means,4-30 Hz,Coherence,0.1754065350772315,9
+17,2-3,Individual contacts,1-100 Hz,wPLI²,0.0405648665944782,1144
+17,2-3,Individual contacts,4-30 Hz,wPLI²,0.060035585227673,1144
+17,2-3,Three depth means,1-100 Hz,wPLI²,0.0185986431531165,9
+17,2-3,Three depth means,4-30 Hz,wPLI²,0.0432559481508412,9
+17,2-3,Three depth means,1-100 Hz,Coherence,0.1085921617493521,9
+17,2-3,Three depth means,4-30 Hz,Coherence,0.1197363582725352,9
+18,1-2,Individual contacts,1-100 Hz,wPLI²,0.1015693591740015,333
+18,1-2,Individual contacts,4-30 Hz,wPLI²,0.048016170402359,333
+18,1-2,Three depth means,1-100 Hz,wPLI²,0.0468285471610517,9
+18,1-2,Three depth means,4-30 Hz,wPLI²,0.0296120554482346,9
+18,1-2,Three depth means,1-100 Hz,Coherence,0.0996587804798268,9
+18,1-2,Three depth means,4-30 Hz,Coherence,0.1674471499035803,9
+18,1-3,Individual contacts,1-100 Hz,wPLI²,0.0581791486339045,261
+18,1-3,Individual contacts,4-30 Hz,wPLI²,0.0396751743144926,261
+18,1-3,Three depth means,1-100 Hz,wPLI²,0.0331313999705988,9
+18,1-3,Three depth means,4-30 Hz,wPLI²,0.0346971099375617,9
+18,1-3,Three depth means,1-100 Hz,Coherence,0.0555099081432032,9
+18,1-3,Three depth means,4-30 Hz,Coherence,0.0506299027599802,9
+18,2-3,Individual contacts,1-100 Hz,wPLI²,0.0963173375781752,1073
+18,2-3,Individual contacts,4-30 Hz,wPLI²,0.0661263533530469,1073
+18,2-3,Three depth means,1-100 Hz,wPLI²,0.0825805540135459,9
+18,2-3,Three depth means,4-30 Hz,wPLI²,0.0588777025123345,9
+18,2-3,Three depth means,1-100 Hz,Coherence,0.2701678351375607,9
+18,2-3,Three depth means,4-30 Hz,Coherence,0.3046570886141981,9

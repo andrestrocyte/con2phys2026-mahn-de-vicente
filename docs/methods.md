@@ -14,7 +14,7 @@ The filters below belong to the original screened-unit and clean-field analyses.
 |---|---|
 | Q1 | Full-session rate uses the contamination and duplicate screens. We deliberately kept intermittent units. The 90% presence rule is a sensitivity check. |
 | Q2, Q3 | Broadband power and the sharp-wave detector use the clean field. For Q3, the second contact and narrowband threshold determine which bursts count. |
-| Q4, Q5 | Signed spike correlations use screened units. The same pair calculations feed the inter-area spike check in Q5. Q5’s broadband lag index uses the clean field. |
+| Q4, Q5 | Signed spike correlations use screened units. The same pair calculations feed the inter-area spike check in Q5. Q5’s broadband lag index uses the clean field. The [follow-up](q05-followup.md) holds the contact screen and mice fixed while crossing frequency range and contact grouping. |
 | Q6 | Field prediction uses the clean field. The paired spike model has its own cell-count matching and held-out time blocks. |
 | Q7 | The waveform mixture uses screened units with classifiable, non-inverted waveforms. The direct comparison of classifiers further restricts both to shared units. |
 | Q8 | The strongest-theta measurement uses both screens and requires at least 50 spikes in a unit. |

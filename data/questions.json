@@ -214,16 +214,16 @@
         "source": "AdV"
       }
     ],
-    "reason": "For each pair of areas we asked whether their fields maintained a consistent lag across 2 s stretches. We used the debiased squared weighted phase-lag index. A strong out-of-phase signal contributes more than a weak one, and exchanging the two areas gives the same score.",
-    "check": "We then averaged nearby contacts into three traces per area and examined the nine cross-area combinations over 4–30 Hz. This time the close pair of scores was 1–3 at 0.1605 and 2–3 at 0.1607. Frequency range and contact grouping changed together, so we cannot attribute the shift to either one alone. Ordinary coherence, which also counts simultaneous fluctuations, put 1–2 first. A single pair did not lead consistently.",
+    "reason": "We used three measurements. First, we calculated debiased squared wPLI on individual LFP contact pairs to measure consistent nonzero phase lags. Second, we repeated wPLI after averaging neighboring contacts into three depth traces per area to see whether the ranking depended on contact grouping. Third, we used ordinary coherence on those depth traces to see what changed when we also counted fluctuations shared at zero lag.",
+    "check": "We chose the fourth option. The original contact-level analysis had no clear winner, and the two checks with a clear lead favored different pairs. The table reports the original 1–100 Hz individual-contact wPLI.",
     "equations": [
       "\\widehat{\\mathrm{wPLI}^2}(f)=\n\\frac{(\\sum_k I_k)^2-\\sum_k I_k^2}{(\\sum_k |I_k|)^2-\\sum_k I_k^2}"
     ],
     "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q05_mouse01_intermediate.png",
     "contrasts": [
-      "| Clean-contact wPLI² · 95% | 1 ↔ 2 minus 1 ↔ 3 | −0.02391 to 0.02554 | debiased wPLI (dimensionless) |",
-      "| Depth-group wPLI² · 98.33% | 2 ↔ 3 minus 1 ↔ 2 | 0.01675 to 0.08215 | debiased squared wPLI · 18 paired mice |",
-      "| Depth-group wPLI² · 98.33% | 2 ↔ 3 minus 1 ↔ 3 | −0.02459 to 0.02326 | debiased squared wPLI · 18 paired mice |"
+      "| Original clean-contact wPLI² · 95% | 1 ↔ 2 minus 1 ↔ 3 | −0.02391 to 0.02554 | debiased wPLI (dimensionless) |",
+      "| Original depth-group wPLI² · 98.33% | 2 ↔ 3 minus 1 ↔ 2 | 0.01675 to 0.08215 | debiased squared wPLI · 18 paired mice |",
+      "| Original depth-group wPLI² · 98.33% | 2 ↔ 3 minus 1 ↔ 3 | −0.02459 to 0.02326 | debiased squared wPLI · 18 paired mice |"
     ],
     "mm_control": "spike_count_r",
     "mm_measure": "Across-area spike-count correlation",
@@ -233,7 +233,7 @@
     "guide": "For each 2 s window we take the imaginary part of the cross-spectrum. The sign tells us which field leads at that frequency. Large imaginary components get more weight. Reversing the order of the two areas gives the same squared index.",
     "rating_reason": "Contact selection and frequency band change the leading pair, and our experience with this measure is limited.",
     "caption": "The filtered traces in this example can look alike even at zero lag. Follow them to the frequency-resolved lag measure before ranking any pair.",
-    "detail": "For the 1–100 Hz analysis we compared individual contacts after screening their spectra and agreement with neighbors, excluding mouse 2 and Area 1 of mouse 13, and notching each mouse’s mains peaks. The two leading scores were 0.146 for 1–2 and 0.145 for 1–3.",
+    "detail": "We tested both 1–100 Hz and 4–30 Hz for both wPLI groupings on the same 16 mice, using 2 s Hann windows throughout. We removed contacts with poor neighbor agreement or unusual spectra, excluded mouse 2 and Area 1 of mouse 13, and notched each mouse’s mains peaks. With individual contacts, 1–2 and 1–3 were nearly tied at 1–100 Hz, and 1–3 led on average at 4–30 Hz. With depth averages, 1–3 led in both bands. It exceeded both alternatives only at 1–100 Hz (98.33% paired intervals). For ordinary coherence, 1–2 was higher than both alternatives at 4–30 Hz. At 1–100 Hz, it was close to 2–3.",
     "experience": 5,
     "consensus": 5
   },
@@ -466,14 +466,15 @@
         "source": "AdV"
       }
     ],
-    "reason": "We asked how long a fluctuation in firing persisted during baseline. For the single-cell fit we used 50 ms counts in the first second of long inter-trial gaps. We removed duplicates and required estimated contamination of 0.10 or less, activity in at least 90% of minutes, a mean rate of at least 1 Hz and a significantly positive first-lag correlation.",
-    "check": "Allowing the average curve to settle above or below zero gave mean timescales of 383, 561 and 227 ms. Fixing its long-lag baseline at zero made Area 1 shortest. Because the position of the baseline and the cells contributing to the fit both matter, we could not pick a shortest area.",
+    "reason": "For the table, we estimated a timescale for each neuron with abcTau. We counted spikes in 50 ms bins during the first second of each inter-trial gap of at least 1 s. After screening units for contamination, duplicates and presence, we fit cells firing at least 1 Hz with a first-lag autocorrelation above the shuffled baseline. We estimated each cell’s decay time by matching its autocorrelation to simulated spike counts. Area 3 had the shortest geometric mean (150 ms), close to Area 1 (155 ms). The fraction of tested cells that yielded no estimate was 7%, 62% and 23% in Areas 1, 2 and 3.",
+    "check": "In a second pooled-curve check using the last second before the next trial, Area 3 was shortest when the curve could level off above or below zero, and Area 1 was shortest when it had to decay to zero. The ranking depended on how we estimated decay, so we could not choose a shortest area.",
     "equations": [
       "C(\\Delta)\\approx A\\exp(-\\Delta/\\tau)+B"
     ],
     "example": "authors/adv/output/jupyter-notebook/rigorous/figures/q10_mouse01_intermediate.png",
     "contrasts": [
       "| Single-cell decay · 95% | Area 3 minus Area 1 | −0.1883 to 0.1556 | log₁₀ milliseconds |",
+      "| First-second pooled curves · 95% | Area 1 minus Area 3 | −0.4487 to 0.0878 | log₁₀ milliseconds |",
       "| Mouse-area decay · 98.33% | Area 3 minus Area 1 | −432 to 4.984 | ms · 12 paired mice |",
       "| Mouse-area decay · 98.33% | Area 3 minus Area 2 | −613.1 to −123.5 | ms · 11 paired mice |"
     ],
@@ -482,10 +483,10 @@
     "mm_unit": "ms",
     "confidence": 5,
     "form_source": "MM",
-    "guide": "We correlate spike counts at different time lags. After one decay time the exponential part has fallen to about 37% of its initial size. One fit compares each cell with simulated activity in the first second of eligible gaps. The other fits a mouse-area average in the last second.",
+    "guide": "A decay time tells us how long spike counts stay related across bins. After one decay time, the exponential part has fallen to about 37% of where it started. In the pooled-curve checks, the constant B sets the level at which that curve can flatten. The timing of the gaps and the units entering a fit differ across the analyses.",
     "rating_reason": "Cell selection and the decay baseline affect the ranking.",
     "caption": "In the example raster, each row is a different inter-trial gap aligned to the next trial. The adjacent autocorrelation curve shows which lags actually constrain a fit.",
-    "detail": "We fitted each qualifying cell by comparing its autocorrelation with simulated decays. The geometric mean timescales were 155, 264 and 150 ms in Areas 1, 2 and 3. Areas 1 and 3 were close, and the first-lag criterion excluded 62% of tested cells in Area 2 versus 7% in Area 1. To see the decay without selecting each cell on the quality of its own fit, we averaged correlations within a mouse and area first, using the final second of eligible gaps.",
+    "detail": "We checked whether the result depended on fitting cells one at a time. Using the first second of the gaps again, we calculated each cell’s correlation curve, averaged those curves within each mouse and area, and fit one exponential to that average. A cell could contribute correlations without passing the single-cell fit criterion. Area 1 had the shortest mean (200 ms versus 298 ms in Area 3), but the comparison was uncertain.",
     "experience": 6,
     "consensus": 5
   },

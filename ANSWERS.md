@@ -68,13 +68,13 @@ Which brain area pair has the strongest undirected functional connectivity?
 
 **Not enough data / no differences · confidence 2/10**
 
-For each pair of areas we asked whether their fields maintained a consistent lag across 2 s stretches. We used the debiased squared weighted phase-lag index. A strong out-of-phase signal contributes more than a weak one, and exchanging the two areas gives the same score.
+We used three measurements. First, we calculated debiased squared wPLI on individual LFP contact pairs to measure consistent nonzero phase lags. Second, we repeated wPLI after averaging neighboring contacts into three depth traces per area to see whether the ranking depended on contact grouping. Third, we used ordinary coherence on those depth traces to see what changed when we also counted fluctuations shared at zero lag.
 
-For the 1–100 Hz analysis we compared individual contacts after screening their spectra and agreement with neighbors, excluding mouse 2 and Area 1 of mouse 13, and notching each mouse’s mains peaks. The two leading scores were 0.146 for 1–2 and 0.145 for 1–3.
+We tested both 1–100 Hz and 4–30 Hz for both wPLI groupings on the same 16 mice, using 2 s Hann windows throughout. We removed contacts with poor neighbor agreement or unusual spectra, excluded mouse 2 and Area 1 of mouse 13, and notched each mouse’s mains peaks. With individual contacts, 1–2 and 1–3 were nearly tied at 1–100 Hz, and 1–3 led on average at 4–30 Hz. With depth averages, 1–3 led in both bands. It exceeded both alternatives only at 1–100 Hz (98.33% paired intervals). For ordinary coherence, 1–2 was higher than both alternatives at 4–30 Hz. At 1–100 Hz, it was close to 2–3.
 
-We then averaged nearby contacts into three traces per area and examined the nine cross-area combinations over 4–30 Hz. This time the close pair of scores was 1–3 at 0.1605 and 2–3 at 0.1607. Frequency range and contact grouping changed together, so we cannot attribute the shift to either one alone. Ordinary coherence, which also counts simultaneous fluctuations, put 1–2 first. A single pair did not lead consistently.
+We chose the fourth option. The original contact-level analysis had no clear winner, and the two checks with a clear lead favored different pairs. The table reports the original 1–100 Hz individual-contact wPLI.
 
-[Recording, equations and estimates](notebooks/q05.ipynb)
+[Recording, equations and estimates](notebooks/q05.ipynb) · [Frequency-by-grouping follow-up](docs/q05-followup.md)
 
 ## Q6 · Directed functional connectivity
 
@@ -138,11 +138,11 @@ Which brain area has the shortest intrinsic neuronal timescale during baseline a
 
 **Not enough data / no differences · confidence 5/10**
 
-We asked how long a fluctuation in firing persisted during baseline. For the single-cell fit we used 50 ms counts in the first second of long inter-trial gaps. We removed duplicates and required estimated contamination of 0.10 or less, activity in at least 90% of minutes, a mean rate of at least 1 Hz and a significantly positive first-lag correlation.
+For the table, we estimated a timescale for each neuron with abcTau. We counted spikes in 50 ms bins during the first second of each inter-trial gap of at least 1 s. After screening units for contamination, duplicates and presence, we fit cells firing at least 1 Hz with a first-lag autocorrelation above the shuffled baseline. We estimated each cell’s decay time by matching its autocorrelation to simulated spike counts. Area 3 had the shortest geometric mean (150 ms), close to Area 1 (155 ms). The fraction of tested cells that yielded no estimate was 7%, 62% and 23% in Areas 1, 2 and 3.
 
-We fitted each qualifying cell by comparing its autocorrelation with simulated decays. The geometric mean timescales were 155, 264 and 150 ms in Areas 1, 2 and 3. Areas 1 and 3 were close, and the first-lag criterion excluded 62% of tested cells in Area 2 versus 7% in Area 1. To see the decay without selecting each cell on the quality of its own fit, we averaged correlations within a mouse and area first, using the final second of eligible gaps.
+We checked whether the result depended on fitting cells one at a time. Using the first second of the gaps again, we calculated each cell’s correlation curve, averaged those curves within each mouse and area, and fit one exponential to that average. A cell could contribute correlations without passing the single-cell fit criterion. Area 1 had the shortest mean (200 ms versus 298 ms in Area 3), but the comparison was uncertain.
 
-Allowing the average curve to settle above or below zero gave mean timescales of 383, 561 and 227 ms. Fixing its long-lag baseline at zero made Area 1 shortest. Because the position of the baseline and the cells contributing to the fit both matter, we could not pick a shortest area.
+In a second pooled-curve check using the last second before the next trial, Area 3 was shortest when the curve could level off above or below zero, and Area 1 was shortest when it had to decay to zero. The ranking depended on how we estimated decay, so we could not choose a shortest area.
 
 [Recording, equations and estimates](notebooks/q10.ipynb)
 
